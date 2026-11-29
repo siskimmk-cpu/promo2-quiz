@@ -7006,7 +7006,7 @@ const QUESTIONS = [
  "exp": "출구전략의 수단으로 테이퍼링·금리 인상 등이 있다.",
  "ref": "시사 경제 용어",
  "reviewedAt": "2026-11-06",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "G41",
@@ -10818,7 +10818,7 @@ const QUESTIONS = [
  "ref": "대한민국헌법 제53조",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.nepla.ai/wiki/국가와-민주주의/헌법과-국가-인권/대통령의-법률안-거부권-mo59yy2d91vj",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "G48",
@@ -11700,7 +11700,7 @@ const QUESTIONS = [
  "ref": "상법 제665조·제682조 / 대법원 판례(손해보험의 피보험자 확정)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%EC%86%90%ED%95%B4%EB%B3%B4%ED%97%98%EC%9D%98%20%ED%94%BC%EB%B3%B4%ED%97%98%EC%9E%90%20%ED%99%95%EC%A0%95/",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "E105",
@@ -11724,7 +11724,7 @@ const QUESTIONS = [
  "ref": "손해사정이론 / 대법원 판례(일실수입의 가동일수)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%EC%9D%BC%EC%8B%A4%EC%88%98%EC%9E%85%EC%9D%98%20%EA%B0%80%EB%8F%99%EC%9D%BC%EC%88%98/",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "E106",
@@ -11738,17 +11738,17 @@ const QUESTIONS = [
  "rel": "2026-11-15",
  "q": "기왕장해율 공제와 기왕증 기여도의 관계에 관한 판례의 태도는?",
  "opts": [
-  "기왕장해율을 빼면 기여도는 고려 불가",
-  "별개 개념으로 기여도도 참작할 수 있다",
-  "기여도만 고려",
-  "둘 다 고려 불가"
+  "기왕장해율을 공제하면 기여도는 참작할 수 없다",
+  "별개 개념이므로 기여도도 참작할 수 있다",
+  "기여도를 참작하면 기왕장해율은 고려할 수 없다",
+  "기왕증은 손해액 산정에서 고려하지 않는다"
  ],
  "ans": 1,
  "exp": "기왕장해율 공제와 기왕증 기여도는 별개 개념이다. 같은 장해가 중복 평가되면 중한 장해만 인정할 수 있다.",
- "ref": "손해사정이론 / 대법원 판례(노동능력상실률)",
+ "ref": "손해사정이론 / 대법원 2008. 7. 24. 선고 2007다52294 판결",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%EB%85%B8%EB%8F%99%EB%8A%A5%EB%A0%A5%EC%83%81%EC%8B%A4%EB%A5%A0/",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "E107",
@@ -11771,7 +11771,7 @@ const QUESTIONS = [
  "ref": "손해사정이론 / 대법원 판례(손익상계)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%EC%86%90%EC%9D%B5%EC%83%81%EA%B3%84/",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "E108",
@@ -11795,7 +11795,7 @@ const QUESTIONS = [
  "ref": "손해사정이론 / 민법 제396조·제763조 / 대법원 판례(교통사고 과실상계)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%EA%B5%90%ED%86%B5%EC%82%AC%EA%B3%A0%20%EA%B3%BC%EC%8B%A4%EC%83%81%EA%B3%84/",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "E109",
@@ -11810,7 +11810,7 @@ const QUESTIONS = [
  "q": "향후치료비 산정에 관한 설명으로 옳지 않은 것은?(판례에 의함)",
  "opts": [
   "장래 치료가 필요하면 손해로 인정한다.",
-  "일시금이면 중간이자를 공제한다.",
+  "필요성과 비용은 신체감정 등을 토대로 정한다.",
   "사고 당시 현가로 하면 사고일부터 지연손해금이 붙는다.",
   "성질상 중간이자를 공제하지 않는다."
  ],
@@ -11819,7 +11819,7 @@ const QUESTIONS = [
  "ref": "손해사정이론 / 대법원 판례(향후치료비)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%ED%96%A5%ED%9B%84%EC%B9%98%EB%A3%8C%EB%B9%84/",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "C58",
@@ -11843,7 +11843,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제·무보험차상해공제 지급기준(용어풀이)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "C59",
@@ -11866,7 +11866,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제·무보험차상해공제 지급기준(부상 치료관계비)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "D142",
@@ -11889,7 +11889,7 @@ const QUESTIONS = [
  "ref": "상법 제652조·제679조 / 대법원 판례(보험목적의 양도)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%EB%B3%B4%ED%97%98%EB%AA%A9%EC%A0%81%EC%9D%98%20%EC%96%91%EB%8F%84/",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "E111",
@@ -11936,7 +11936,7 @@ const QUESTIONS = [
  "ref": "손해사정이론 / 대법원 판례(중간이자 공제)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%EC%A4%91%EA%B0%84%EC%9D%B4%EC%9E%90%20%EA%B3%B5%EC%A0%9C/",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "E116",
@@ -11959,7 +11959,7 @@ const QUESTIONS = [
  "exp": "손해경감조치 의무로 그런 수술은 받아야 하며, 수술 후 잔존 장해 기준으로 산정하고 수술비는 향후치료비로 인정한다.",
  "ref": "손해사정이론 / 대법원 판례(손해경감조치 의무)",
  "reviewedAt": "2026-11-07",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "F116",
@@ -11982,7 +11982,7 @@ const QUESTIONS = [
  "ref": "민법 제751조 / 대법원 판례(위자료 산정)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%EC%9C%84%EC%9E%90%EB%A3%8C/",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "B53",
@@ -12029,7 +12029,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 지급기준【후유장애】 3. 가정간호비 가.(1)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "C62",
@@ -12052,7 +12052,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 지급기준【사망】 3.나. 현실소득액(사업소득자)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "B54",
@@ -12076,7 +12076,7 @@ const QUESTIONS = [
  "ref": "공제약관 14 차량공제 1.(2)① 나~라",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "B55",
@@ -12100,7 +12100,7 @@ const QUESTIONS = [
  "ref": "공제약관 17 2. 손해배상청구권자의 직접청구 (1)·(2)⑤~⑦",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "B56",
@@ -12124,7 +12124,7 @@ const QUESTIONS = [
  "ref": "공제약관 10 용어정의⑦, 13 무보험차상해공제 1.(1)·(2)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "D146",
@@ -12149,7 +12149,7 @@ const QUESTIONS = [
  "ref": "상법 제682조·제724조 제2항, 대법원 2024. 7. 11. 선고 2020다246913 판결",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/2020%eb%8b%a4246913/",
- "verifiedAt": "2026-11-14",
+ "verifiedAt": "2026-11-29",
  "fmtAt": "2026-11-18"
 },
 {
@@ -12174,7 +12174,7 @@ const QUESTIONS = [
  "ref": "상법 제737조·제739조·제739조의3",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c739%ec%a1%b0/",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "E121",
@@ -12196,7 +12196,7 @@ const QUESTIONS = [
  "exp": "제750조는 과실책임주의가 원칙이고, 사용자책임은 보상책임, 공작물 소유자 책임은 위험책임에 근거한다.",
  "ref": "손해사정이론(배상책임의 귀책원리), 민법 제750조·제756조·제758조, 자배법 제3조",
  "reviewedAt": "2026-11-07",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "F120",
@@ -12220,7 +12220,7 @@ const QUESTIONS = [
  "ref": "자배법 시행령 제3조, 대법원 2025. 3. 13. 선고 2024다238217 판결",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/2024%eb%8b%a4238217/",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "F121",
@@ -12244,7 +12244,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조, 대법원 1993. 6. 8. 선고 92다27782 판결",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.nepla.ai/case/대법원/92다27782",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "B57",
@@ -12267,7 +12267,7 @@ const QUESTIONS = [
  "ref": "공제약관 14 차량공제 1.(1), 10 용어정의⑨⑩",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "C64",
@@ -12291,7 +12291,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 지급기준【후유장애】 1·2",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "A49",
@@ -12314,7 +12314,7 @@ const QUESTIONS = [
  "ref": "공제약관 6 조합원 등의 의무사항 3. 사고발생시의 의무",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14"
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "A50",
@@ -17047,7 +17047,7 @@ const QUESTIONS = [
  "exp": "청구서류를 받은 때부터 10일 이내에 거절·연기 이유를 서면(전자우편 등 포함)으로 알리지 않으면 정당한 사유 없이 가지급액 결정을 지연한 것으로 본다. 가지급금은 가지급액을 정한 날부터 7일 이내에 지급한다.",
  "ref": "공제약관 17 공제금 또는 손해배상의 청구 1.(4)②·④",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14",
+ "verifiedAt": "2026-11-29",
  "reviewedAt": "2026-11-14"
 },
 {
@@ -17093,7 +17093,7 @@ const QUESTIONS = [
  "exp": "견적서 발급 사항은 공제조합에 구두 또는 서면으로 위임할 수 있고, 공제조합은 견적서를 발급한 정비업자에게 검토 의견서를 수리 개시 전에 회신한다.",
  "ref": "공제약관 17 공제금 또는 손해배상의 청구 1.(3) 청구서류 9.",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14",
+ "verifiedAt": "2026-11-29",
  "reviewedAt": "2026-11-14"
 },
 {
@@ -27248,14 +27248,15 @@ const QUESTIONS = [
  "opts": [
   "대리운전기사 C는 과실로 인한 대인·대물 손해에 민법상 배상책임을 진다.",
   "대물사고에서는 과실 없는 차주 A도 자배법상 운행자로서 배상책임을 진다.",
-  "대물사고에는 자배법 제3조의 운행자책임이 적용되지 않는다.",
+  "대리운전을 맡긴 차주 A도 대인사고에 대해 자배법상 운행자책임을 질 수 있다.",
   "대리운전업체 B는 기사 C의 사용자로서 민법상 사용자책임을 질 수 있다."
  ],
  "ans": 1,
  "exp": "자배법 제3조의 운행자책임은 다른 사람의 사망·부상(대인)에만 적용되고, 대물사고는 민법(제750조·제756조)에 따르므로 과실 없는 차주 A는 대물 배상책임이 없다.",
  "ref": "자배법 제3조·제4조, 민법 제750조·제756조 · 레벨-업 교재 p.224 변형",
  "rel": "2026-12-05",
- "reviewedAt": "2026-11-29"
+ "reviewedAt": "2026-11-29",
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "F366",
