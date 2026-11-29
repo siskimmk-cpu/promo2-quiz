@@ -17115,7 +17115,7 @@ const QUESTIONS = [
  "exp": "타이어 교체는 예비타이어가 있는 경우에 한하고, 새 타이어가 필요하면 실비를 받고 교체한다. 전기차 등 고전압배터리 방전도 긴급견인 사유다.",
  "ref": "공제약관 15 긴급출동서비스 공제 2.(2)·(5), 3.(2)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14",
+ "verifiedAt": "2026-11-29",
  "reviewedAt": "2026-11-14"
 },
 {
@@ -17231,7 +17231,7 @@ const QUESTIONS = [
  "ref": "공제약관 4 공제분담금의 납입방법 1.(4) 공제계약의 부활",
  "rel": "2026-12-01",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14",
+ "verifiedAt": "2026-11-29",
  "reviewedAt": "2026-11-14"
 },
 {
@@ -17254,7 +17254,7 @@ const QUESTIONS = [
  "ref": "공제약관 10 용어 정의 18 평가대상기간",
  "rel": "2026-12-01",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14",
+ "verifiedAt": "2026-11-29",
  "reviewedAt": "2026-11-14"
 },
 {
@@ -17372,9 +17372,11 @@ const QUESTIONS = [
  "exp": "한쪽 다리가 5센티미터 이상 짧아지면 8급이다. 가관절로 뚜렷한 운동장애까지 남으면 7급이다.",
  "ref": "공제약관 26 대인공제 지급기준 [붙임] 자배법 시행령 별표2 후유장애 1급 1호·7급 13호·8급 5호·8급 8호",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14",
+ "verifiedAt": "2026-11-29",
  "rel": "2026-12-02",
- "reviewedAt": "2026-11-14"
+ "reviewedAt": "2026-11-14",
+ "off": 1,
+ "offReason": "2026-11-29 검증: 지엽(별표2 개별 장해 등급 맞히기 — 다리 단축 8급·고환 7급)"
 },
 {
  "style": "기출형",
@@ -17396,9 +17398,11 @@ const QUESTIONS = [
  "exp": "심의회는 심사청구 사실을 건강보험심사평가원에 통보하고, 심평원은 그 청구에 대한 의견을 심의회에 제출한다.",
  "ref": "자배법 시행령 제16조의2",
  "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290659&efYd=20261002&chrClsCd=010202&ancYnChk=0",
- "verifiedAt": "2026-11-14",
+ "verifiedAt": "2026-11-29",
  "rel": "2026-12-02",
- "reviewedAt": "2026-11-14"
+ "reviewedAt": "2026-11-14",
+ "off": 1,
+ "offReason": "2026-11-29 검증: 지엽(행정 절차 세부 — 진료수가분쟁심의회 심사청구 통보 대상)"
 },
 {
  "style": "기출형",
@@ -17421,9 +17425,11 @@ const QUESTIONS = [
  "exp": "6급으로 한도는 7,500만 원이다. 1개 관절을 제대로 못쓰게 되면 8급(4,500만 원)이다.",
  "ref": "자배법 시행령 별표2 후유장애 6급 7호·8급 7호",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-14",
+ "verifiedAt": "2026-11-29",
  "rel": "2026-12-02",
- "reviewedAt": "2026-11-14"
+ "reviewedAt": "2026-11-14",
+ "off": 1,
+ "offReason": "2026-11-29 검증: 지엽(별표2 개별 장해 등급 맞히기 — 한쪽 다리 2개 관절 6급)"
 },
 {
  "style": "기출형",
@@ -27519,10 +27525,11 @@ const QUESTIONS = [
  ],
  "ans": 0,
  "exp": "보험자대위로 취득하는 채권은 피보험자의 손해배상청구권이 그대로 이전된 것이므로 시효기간과 기산점도 그 채권을 기준으로 한다(민법 제766조 제1항, 안 날부터 3년). 보험자끼리의 직접 구상(5년)과 구별한다.",
- "ref": "상법 제682조, 민법 제766조 제1항, 판례(대법원 2010다67500 등) · 레벨-업 교재 p.228 변형",
+ "ref": "상법 제682조, 민법 제766조 제1항, 판례(대법원 1993. 6. 29. 선고 93다1770, 2010다67500 등) · 레벨-업 교재 p.228 변형",
  "rel": "2026-12-05",
  "sourceUrl": "https://korea.legal/qa/%ec%9e%90%eb%8f%99%ec%b0%a8%eb%b3%b4%ed%97%98%ec%9d%98-%ec%9e%90%ea%b8%b0%ec%b0%a8%eb%9f%89-%ec%86%90%ed%95%b4%eb%8b%b4%eb%b3%b4%ed%8a%b9%ec%95%bd%ec%97%90-%eb%94%b0%eb%9d%bc/",
- "reviewedAt": "2026-11-29"
+ "reviewedAt": "2026-11-29",
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "B140",
@@ -27591,7 +27598,8 @@ const QUESTIONS = [
  "ref": "손해사정이론(손해배상청구권자 — 상속) · 민법 제1009조, 공제약관 26 지급기준 【사망】 2. 위자료(민법 상속규정) · 레벨-업 교재 p.226 변형",
  "rel": "2026-12-06",
  "sourceUrl": "https://korea.legal/wiki/%EB%AF%BC%EB%B2%95-%EC%A0%9C1009%EC%A1%B0/",
- "reviewedAt": "2026-11-29"
+ "reviewedAt": "2026-11-29",
+ "verifiedAt": "2026-11-29"
 },
 {
  "id": "C184",
