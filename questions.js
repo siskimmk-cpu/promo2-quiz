@@ -7027,7 +7027,7 @@ const QUESTIONS = [
  "exp": "카니발리제이션은 자기잠식, 디마케팅은 수요를 의도적으로 줄이는 마케팅이다.",
  "ref": "시사 경제 용어",
  "reviewedAt": "2026-11-06",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "G42",
@@ -12337,7 +12337,7 @@ const QUESTIONS = [
  "ref": "공제약관 6 조합원 등의 의무사항 1·2",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "B58",
@@ -12361,7 +12361,7 @@ const QUESTIONS = [
  "ref": "공제약관 18 공제금의 분담 및 공제조합의 대위 2.(2)",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "C65",
@@ -12387,7 +12387,7 @@ const QUESTIONS = [
  "ref": "공제약관 27 대물공제 지급기준 4. 휴차료",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "F125",
@@ -12413,7 +12413,7 @@ const QUESTIONS = [
  "ref": "민법 제750조·제755조, 대법원 1994. 2. 8. 선고 93다13605 전원합의체 판결, 대법원 2022. 4. 14. 선고 2020다240021 판결",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.nepla.ai/case/%EB%8C%80%EB%B2%95%EC%9B%90/2020%EB%8B%A4240021",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "F126",
@@ -12439,7 +12439,7 @@ const QUESTIONS = [
  "ref": "민법 제761조·제765조",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c761%ec%a1%b0/",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "E123",
@@ -12464,7 +12464,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(손해배상의 방법), 민법 제397조·제399조",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c397%ec%a1%b0/",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "E124",
@@ -12489,7 +12489,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(과실상계·기왕증), 공제약관 29 과실상계 등",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "E125",
@@ -12515,7 +12515,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(호의동승 감액), 공제약관 29 3. 동승자에 대한 감액",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "E126",
@@ -12541,7 +12541,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(간병비), 공제약관 26 대인공제 지급기준【부상】4. 간병비",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "D148",
@@ -12567,7 +12567,7 @@ const QUESTIONS = [
  "ref": "상법 제651조·제652조, 대법원 2024. 6. 27. 선고 2024다219766 판결",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.easylaw.go.kr/CSP/SolomonRetrieve.laf?trialNo=2304&topMenu=serviceUl6&sortType=READ",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "fmtAt": "2026-11-18"
 },
 {
@@ -12582,17 +12582,17 @@ const QUESTIONS = [
  "rel": "2026-11-17",
  "q": "중복보험과 보험자대위에 관한 설명으로 옳지 않은 것은?(판례에 의함)",
  "opts": [
-  "지급한 금액 한도에서 대위한다.",
-  "분담금 받은 보험자는 (지급액 − 분담금) 기준",
+  "보험자는 피보험자에게 지급한 금액 한도에서 대위한다.",
+  "분담금을 받은 보험자는 지급액에서 분담금을 뺀 금액 기준으로 대위한다.",
   "분담금을 받았으면 대위권을 행사할 수 없다.",
-  "분담비율만 지급했으면 실제 지급액 기준"
+  "처음부터 분담비율만 지급한 보험자는 실제 지급액 기준으로 대위한다."
  ],
  "ans": 2,
  "exp": "분담금을 받았더라도 대위권을 행사할 수 있으며 범위만 줄어든다(2025다220815).",
  "ref": "상법 제672조·제682조, 대법원 2026. 5. 14. 선고 2025다220815 판결",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.insweek.co.kr/news/articleView.html?idxno=71328",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "D151",
@@ -12618,7 +12618,7 @@ const QUESTIONS = [
  "ref": "약관규제법 제5조 제2항, 대법원 2026. 4. 2. 선고 2025다211789 판결",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.mt.co.kr/society/2026/05/03/2026043016013070795",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "fmtAt": "2026-11-18"
 },
 {
@@ -12645,7 +12645,7 @@ const QUESTIONS = [
  "ref": "자배법 시행령 제3조 제1항 제2호, 대법원 2025. 5. 15. 선고 2022다246146 판결",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://scourt.go.kr/supreme/news/NewsViewAction2.work?gubun=4&seqnum=10409",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "fmtAt": "2026-11-18"
 },
 {
@@ -12670,7 +12670,7 @@ const QUESTIONS = [
  "ref": "공제약관 [붙임] 자배법 시행령 별표2 비고 3·5·7·8·9",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "C72",
@@ -12695,7 +12695,9 @@ const QUESTIONS = [
  "ref": "공제약관 [붙임] 자배법 시행령 별표2 비고 2·10·14·15",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30",
+ "off": 1,
+ "offReason": "2026-11-30 검증: 지엽(별표2 비고 세부 정의 — 흉복부 노동능력·보호기간)"
 },
 {
  "id": "D158",
@@ -12719,7 +12721,7 @@ const QUESTIONS = [
  "exp": "피보험자나 보험수익자가 보험료 지급·의사표시 의무를 지면 대리상 등의 권한 규정이 그들에게도 적용된다(제646조의2 제4항). 보험설계사는 영수증 교부 시 보험료 수령권과 증권 교부권만 있다.",
  "ref": "상법 제646조의2",
  "reviewedAt": "2026-11-08",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "D159",
@@ -12743,7 +12745,7 @@ const QUESTIONS = [
  "exp": "보험자가 파산선고를 받으면 보험계약자는 즉시 해지할 수 있고, 해지하지 않은 계약은 파산선고 후 3월이 지나면 효력을 잃는다(제654조). 이렇게 해지된 생명보험의 적립금은 반환한다(제736조).",
  "ref": "상법 제654조·제736조",
  "reviewedAt": "2026-11-08",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "E132",
@@ -12767,7 +12769,7 @@ const QUESTIONS = [
  "exp": "동태적 위험은 이익 가능성도 있는 투기위험 성격이 강하다.",
  "ref": "손해사정이론(위험의 분류 — 정태적·동태적 위험, 기본위험·특정위험)",
  "reviewedAt": "2026-11-08",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "E133",
@@ -12790,7 +12792,7 @@ const QUESTIONS = [
  "exp": "손실확률이 너무 높으면 보험료가 감당할 수 없을 만큼 비싸져 부적합하다.",
  "ref": "손해사정이론(보험가능위험의 요건)",
  "reviewedAt": "2026-11-08",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "E134",
@@ -12815,7 +12817,7 @@ const QUESTIONS = [
  "exp": "스프링클러와 응급처치는 손실심도를 줄이는 손실감소이며, 손실통제는 위험통제기법이다.",
  "ref": "손해사정이론(위험관리기법 — 손실예방·손실감소)",
  "reviewedAt": "2026-11-08",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "F134",
@@ -12839,7 +12841,7 @@ const QUESTIONS = [
  "exp": "도급인은 원칙적으로 수급인이 제3자에게 가한 손해를 배상할 책임이 없으나, 도급 또는 지시에 중대한 과실이 있으면 책임진다(민법 제757조). 구체적 지휘·감독 관계가 있으면 제756조 사용자책임이 문제된다.",
  "ref": "민법 제756조·제757조",
  "reviewedAt": "2026-11-08",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "C73",
@@ -12865,7 +12867,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제 지급기준 [부상] 1. 적극손해 나. 치료관계비 (1)(나)·(3)",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "C74",
@@ -12891,7 +12893,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제 지급기준 [부상] 3. 휴업손해 나.(2)·(3), 다.",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "C75",
@@ -12916,7 +12918,7 @@ const QUESTIONS = [
  "ref": "공제약관 27 대물공제 지급기준 5. 영업손실, 7. 견인비용",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "C76",
@@ -13042,7 +13044,7 @@ const QUESTIONS = [
  "ref": "상법 제682조·제724조 제2항 / 대법원 2024. 9. 27. 선고 2024다249729 판결",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://scourt.go.kr/sjudge/1728385995505_201315.pdf",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "id": "E137",
@@ -17622,7 +17624,7 @@ const QUESTIONS = [
  "exp": "부분품·부속품·부속기계장치만의 도난은 신고 여부와 관계없이 면책이다. 경찰관서는 타이어 손해 예외 중 '가해자가 확정된 사고'의 요건으로만 나온다.",
  "ref": "공제약관 16 공제조합이 보상하지 않는 사항 1.(6) 차량공제 ⑥·⑧·⑫",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "reviewedAt": "2026-11-15"
 },
 {
@@ -17668,7 +17670,7 @@ const QUESTIONS = [
  "exp": "판정에 다툼이 있으면 공제금 청구권자와 공제조합이 협의하여 정한 제3의 전문의료기관 전문의에게 의뢰할 수 있다(공제조합 단독 지정이 아님).",
  "ref": "손해사정이론(기왕증 감액) / 공제약관 29 과실상계 등 4. 기왕증",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "reviewedAt": "2026-11-15"
 },
 {
@@ -17692,7 +17694,7 @@ const QUESTIONS = [
  "exp": "사고 후 조치의무 위반 사고부담금에서 주·정차된 차만 손괴한 것이 분명한 경우에 인적사항을 제공하지 않은 경우는 제외한다.",
  "ref": "공제약관 16 공제조합이 보상하지 않는 사항 2. 사고부담금 (1)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "reviewedAt": "2026-11-15"
 },
 {
@@ -17717,7 +17719,7 @@ const QUESTIONS = [
  "exp": "청약서 기재사항의 서면 변경 신청·승인으로 해지가 막히는 것은 공제금을 지급할 사고가 발생하기 전에 신청한 경우뿐이다. 사고 후 신청은 해지 제한 사유가 아니다.",
  "ref": "공제약관 19 공제계약의 소멸과 분담금의 환급 1.(3)①가",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "reviewedAt": "2026-11-15"
 },
 {
