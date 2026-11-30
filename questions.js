@@ -17744,7 +17744,7 @@ const QUESTIONS = [
  "exp": "알릴 의무 위반으로 해지하면 해지 이전에 생긴 사고도 보상하지 않고 이미 지급한 공제금은 돌려받는다. 다만 위반 사실이 사고 발생에 영향을 미치지 않았음을 조합원이 증명하면 보상한다.",
  "ref": "공제약관 19 공제계약의 소멸과 분담금의 환급 1.(3)①·②·④",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "reviewedAt": "2026-11-15"
 },
 {
@@ -17768,7 +17768,7 @@ const QUESTIONS = [
  "exp": "자손공제는 원칙적으로 제3자에 대한 권리를 취득하지 않지만, 공제금을 '26 대인공제·무보험차상해공제 지급기준'에 의해 지급할 때는 조합원의 권리를 취득한다.",
  "ref": "공제약관 18 공제금의 분담 및 공제조합의 대위 2.",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "reviewedAt": "2026-11-15"
 },
 {
@@ -17843,7 +17843,7 @@ const QUESTIONS = [
  "exp": "일반인은 상법 제652조만으로 계속적 오토바이 운전을 알려야 한다는 것을 예상하기 어려워 그 조항은 법령을 되풀이한 것이 아니므로 설명의무 대상이다(2020다291449).",
  "ref": "상법 제638조의3·제652조 / 대법원 2021. 8. 26. 선고 2020다291449 판결",
  "sourceUrl": "https://law.go.kr/LSW/precInfoP.do?precSeq=226953",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "reviewedAt": "2026-11-15"
 },
 {
@@ -17942,7 +17942,7 @@ const QUESTIONS = [
  "exp": "사회통념상 취업가능연한이 65세 미만인 직종 종사자도 그 연한 이후 65세까지는 사망 또는 노동능력 상실 당시의 일용근로자 임금을 인정한다.",
  "ref": "공제약관 26 대인공제·무보험차상해공제 지급기준 사망 3. 상실수익액 가.·나.(1)3)·다.·라.(3)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "reviewedAt": "2026-11-15"
 },
 {
@@ -17967,7 +17967,7 @@ const QUESTIONS = [
  "exp": "가지급금 지연이자는 보험개발원이 공시한 보험계약대출이율로 연 단위 복리 계산한다. '보험금을 지급할 때의 적립이율'은 공제금 지급 지연 시의 이율이다.",
  "ref": "공제약관 17 1.(2)①②·(4)①~④",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "reviewedAt": "2026-11-15"
 },
 {
@@ -17992,7 +17992,7 @@ const QUESTIONS = [
  "exp": "조합원이 사용자의 업무에 종사하고 있을 때에는 조합원의 사용자뿐 아니라 그 사용자의 업무에 종사 중인 다른 피용인이 배상의무자인 경우에도 보상하지 않는다.",
  "ref": "공제약관 16 1.(5)②③⑨",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "reviewedAt": "2026-11-15"
 },
 {
@@ -18017,7 +18017,7 @@ const QUESTIONS = [
  "exp": "도난 신고 후 30일이 지나 공제금을 청구했으나 차량이 회수된 경우 공제금 지급과 차량 반환 여부는 조합원의 의사에 따른다.",
  "ref": "공제약관 17 1.(1)·(2)⑤, 2.(1)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "reviewedAt": "2026-11-15"
 },
 {
@@ -18042,7 +18042,7 @@ const QUESTIONS = [
  "exp": "공제조합이 피해물을 인수하지 않는다는 뜻을 표시하고 공제금을 지급하면 피해물에 대한 조합원의 권리는 공제조합에 이전되지 않는다.",
  "ref": "손해사정이론(잔존물대위), 공제약관 14 차량공제 1.(2)③·(4)·(5)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "reviewedAt": "2026-11-15"
 },
 {
@@ -18067,7 +18067,7 @@ const QUESTIONS = [
  "exp": "수리 가능한 경우 인정기간은 25일(실제 정비작업시간 160시간 초과 시 30일) 한도이며, 부당한 수리·출고지연으로 통상의 수리기간을 넘는 기간은 인정하지 않는다.",
  "ref": "공제약관 27 대물공제 지급기준 3.나.(1)·다.",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-15",
+ "verifiedAt": "2026-11-30",
  "reviewedAt": "2026-11-15"
 },
 {
@@ -18117,7 +18117,7 @@ const QUESTIONS = [
  "ref": "상법 제679조·제672조 / 대법원 1996. 5. 28. 선고 96다6998 판결, 대법원 1991. 8. 9. 선고 91다1158 판결",
  "sourceUrl": "https://www.nepla.ai/case/%EB%8C%80%EB%B2%95%EC%9B%90/96%EB%8B%A46998",
  "reviewedAt": "2026-11-15",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "style": "기출형",
@@ -18142,7 +18142,7 @@ const QUESTIONS = [
  "ref": "공제약관 28 자손공제 지급기준 2) 상해구분 및 급별 공제가입금액표 / 26 <표> 대인공제Ⅰ 상해구분 및 급별 공제가입금액표",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-15",
- "verifiedAt": "2026-11-15"
+ "verifiedAt": "2026-11-30"
 },
 {
  "style": "기출형",
