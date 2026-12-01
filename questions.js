@@ -6415,7 +6415,7 @@ const QUESTIONS = [
   "3,000만 원"
  ],
  "ans": 1,
- "exp": "부상 1급은 1,500만 원, 14급은 20만 원이며 후유장애 1급은 사망 가입금액과 같은 금액이다.",
+ "exp": "부상 1급은 1,500만 원, 14급은 20만 원이며 후유장애 1급은 선택한 후유장애 가입금액 전액이다.",
  "ref": "공제약관 28",
  "hot": {
   "t": "지급기준(사망·부상·후유장애)",
@@ -6424,7 +6424,7 @@ const QUESTIONS = [
  },
  "reviewedAt": "2026-11-06",
  "rev": 1,
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "C33",
@@ -6658,7 +6658,7 @@ const QUESTIONS = [
  },
  "reviewedAt": "2026-11-06",
  "rev": 1,
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "D76",
@@ -6734,7 +6734,7 @@ const QUESTIONS = [
  "ref": "자배법 제15조",
  "reviewedAt": "2026-11-06",
  "rev": 1,
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "E55",
@@ -6854,7 +6854,7 @@ const QUESTIONS = [
  "ref": "시사 경제 용어",
  "reviewedAt": "2026-11-06",
  "rev": 1,
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "G34",
@@ -6942,7 +6942,7 @@ const QUESTIONS = [
  "exp": "빅블러의 예로 금융과 IT가 결합한 핀테크가 있다.",
  "ref": "시사 경제 용어",
  "reviewedAt": "2026-11-06",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "G38",
@@ -9380,7 +9380,7 @@ const QUESTIONS = [
  "rel": "2026-11-10",
  "reviewedAt": "2026-11-06",
  "rev": 1,
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "EN14",
@@ -9403,7 +9403,7 @@ const QUESTIONS = [
  "rel": "2026-11-10",
  "reviewedAt": "2026-11-06",
  "rev": 2,
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "EN17",
@@ -9425,7 +9425,7 @@ const QUESTIONS = [
  "rel": "2026-11-11",
  "reviewedAt": "2026-11-06",
  "rev": 2,
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "EN18",
@@ -9448,7 +9448,7 @@ const QUESTIONS = [
  "rel": "2026-11-11",
  "reviewedAt": "2026-11-06",
  "rev": 2,
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "EN19",
@@ -9471,7 +9471,7 @@ const QUESTIONS = [
  "rel": "2026-11-11",
  "reviewedAt": "2026-11-06",
  "rev": 1,
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "EN20",
@@ -9494,7 +9494,7 @@ const QUESTIONS = [
  "rel": "2026-11-11",
  "reviewedAt": "2026-11-06",
  "rev": 1,
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "AN02",
@@ -10195,7 +10195,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(일실수입 산정), 손익상계의 법리(판례)",
  "reviewedAt": "2026-11-07",
  "rev": 2,
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "D111",
@@ -11911,7 +11911,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(보험사기)",
  "reviewedAt": "2026-11-07",
  "rev": 2,
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "E112",
@@ -12944,7 +12944,7 @@ const QUESTIONS = [
  "ref": "공제약관 27 대물공제 지급기준 1. 수리비용, 2. 교환가액",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "E135",
@@ -12958,16 +12958,16 @@ const QUESTIONS = [
  "rel": "2026-11-19",
  "q": "보험료 불가분의 원칙에 관한 설명으로 옳지 않은 것은?",
  "opts": [
-  "보험료기간 보험료 전부 취득",
-  "상법상 강행규정",
-  "보험료기간은 보험료 산출 단위",
-  "상법이 미경과보험료 반환으로 완화"
+  "보험자는 보험료기간 전체의 보험료를 취득한다.",
+  "상법에 명문으로 정한 강행규정이다.",
+  "보험료기간은 보험료를 산출하는 기간 단위다.",
+  "상법은 미경과보험료 반환 규정으로 이를 완화한다."
  ],
  "ans": 1,
  "exp": "상법에 명문 규정이 없는 이론상 원칙이며 미경과보험료 반환 약정도 유효하다.",
  "ref": "손해사정이론(보험료 불가분의 원칙), 상법 제649조",
  "reviewedAt": "2026-11-08",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "E136",
@@ -12992,7 +12992,7 @@ const QUESTIONS = [
  "exp": "부주의·무관심은 정신적 위태, 부정직한 성향은 도덕적 위태다.",
  "ref": "손해사정이론(손인·위태의 개념과 분류)",
  "reviewedAt": "2026-11-08",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "D160",
@@ -13016,7 +13016,7 @@ const QUESTIONS = [
  "exp": "자동차 양수인은 보험자의 승낙을 얻어야 승계한다(제726조의4). 일반 손해보험은 승계가 추정된다(제679조).",
  "ref": "상법 제679조·제726조의4",
  "reviewedAt": "2026-11-08",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "D162",
@@ -13069,7 +13069,7 @@ const QUESTIONS = [
  "ref": "상법 제682조 / 대법원 2019. 11. 14. 선고 2019다216589 판결",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://korea.legal/wiki/2019%eb%8b%a4216589/",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "E138",
@@ -13095,7 +13095,7 @@ const QUESTIONS = [
  "ref": "민법 제756조 / 대법원 2021. 3. 11. 선고 2018다285106 판결",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://korea.legal/wiki/2018%eb%8b%a4285106/",
- "verifiedAt": "2026-11-16",
+ "verifiedAt": "2026-12-01",
  "fmtAt": "2026-11-18"
 },
 {
@@ -13121,7 +13121,7 @@ const QUESTIONS = [
  "ref": "민법 제751조·제752조 / 대법원 1969. 4. 15. 선고 69다268 판결",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://korea.legal/wiki/69%eb%8b%a4268/",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "E140",
@@ -13146,7 +13146,7 @@ const QUESTIONS = [
  "ref": "민법 제760조 / 대법원 1997. 12. 23. 선고 97다42830 판결",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://korea.legal/wiki/%ea%b3%b5%eb%8f%99%eb%b6%88%eb%b2%95%ed%96%89%ec%9c%84%ec%9e%90-%ec%82%ac%ec%9d%b4%ec%9d%98-%ea%b5%ac%ec%83%81%ea%b3%bc-%eb%b3%b4%ed%97%98%ec%9e%90%ec%9d%98-%ec%a7%81%ec%a0%91/",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "F136",
@@ -13173,7 +13173,7 @@ const QUESTIONS = [
  "ref": "민법 제760조 / 대법원 2024. 6. 17. 선고 2024다221257 판결",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://korea.legal/wiki/2024%eb%8b%a4221257/",
- "verifiedAt": "2026-11-16",
+ "verifiedAt": "2026-12-01",
  "fmtAt": "2026-11-18"
 },
 {
@@ -13200,7 +13200,7 @@ const QUESTIONS = [
  "ref": "민법 제760조 / 대법원 2023. 6. 29. 선고 2022다309474 판결",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://korea.legal/wiki/2022%eb%8b%a4309474/",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "F138",
@@ -13225,7 +13225,7 @@ const QUESTIONS = [
  "ref": "민법 제760조 / 대법원 2026. 2. 26. 선고 2023다202099 판결",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.scourt.go.kr/sjudge/1772685088965_133128.pdf",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "F141",
@@ -13251,7 +13251,7 @@ const QUESTIONS = [
  "ref": "민법 제753조·제754조·제755조",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c754%ec%a1%b0/",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "A52",
@@ -13270,14 +13270,14 @@ const QUESTIONS = [
   "양도일부터 7일째 24시까지",
   "양도일부터 15일째 24시까지",
   "양도일부터 30일째 24시까지",
-  "이전등록 시까지"
+  "양도일부터 60일째 24시까지"
  ],
  "ans": 1,
  "exp": "양도일부터 15일째 24시까지 대인공제Ⅰ과 대물공제(의무 한도)를 일시 담보하며, 대물은 기명조합원 등 이외의 자 운전 시 제외된다.",
  "ref": "공제약관 20 공제계약의 승계 1.(4)",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "A53",
@@ -13291,7 +13291,7 @@ const QUESTIONS = [
   "핵심숫자"
  ],
  "rel": "2026-11-19",
- "q": "3월 2일 청약하고 3월 6일 공제증서를 받은 경우 청약 철회 기한은?",
+ "q": "3월 2일 청약하고 3월 6일 공제증서를 받은 경우 청약 철회 기한은?(임의공제, 계약기간 1년)",
  "opts": [
   "3월 16일",
   "3월 21일",
@@ -13303,7 +13303,7 @@ const QUESTIONS = [
  "ref": "공제약관 21 공제약관 등의 교부 및 설명, 22 청약 철회, 23 공제안내장 등의 효력",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "B59",
@@ -13329,7 +13329,7 @@ const QUESTIONS = [
  "ref": "공제약관 12 자손공제 1. 보상내용, 28 자손공제 지급기준",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "C77",
@@ -13356,7 +13356,7 @@ const QUESTIONS = [
  "ref": "공제약관 29 과실상계 등 1.가.(2)·1.나.·4.",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "C78",
@@ -13382,7 +13382,7 @@ const QUESTIONS = [
  "ref": "공제약관 27 대물공제 지급기준 3. 대차료",
  "reviewedAt": "2026-11-08",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-16"
+ "verifiedAt": "2026-12-01"
 },
 {
  "id": "C79",
