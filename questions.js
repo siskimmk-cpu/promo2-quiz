@@ -6278,7 +6278,7 @@ const QUESTIONS = [
  "ref": "공제약관 18 1.(1) / 상법 제672조",
  "reviewedAt": "2026-11-06",
  "rev": 1,
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "B41",
@@ -6300,7 +6300,7 @@ const QUESTIONS = [
  "ref": "공제약관 18 2.",
  "reviewedAt": "2026-11-06",
  "rev": 4,
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "A30",
@@ -9356,7 +9356,7 @@ const QUESTIONS = [
  "rel": "2026-11-10",
  "reviewedAt": "2026-11-06",
  "rev": 2,
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "EN13",
@@ -13434,7 +13434,7 @@ const QUESTIONS = [
  "ref": "민법 제750조 / 대법원 95다28700, 91다9169, 99다19346, 91다31227 판결(신뢰의 원칙)",
  "sourceUrl": "https://korea.legal/wiki/%ea%b5%90%ed%86%b5%ec%82%ac%ea%b3%a0-%ea%b3%bc%ec%8b%a4%ec%83%81%ea%b3%84-%ec%a4%91%ec%95%99%ec%84%a0-%ec%b9%a8%eb%b2%94%c2%b7%ea%b3%bc%ec%86%8d%c2%b7%ec%95%88%ec%a0%84/",
  "reviewedAt": "2026-11-09",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "F144",
@@ -13460,7 +13460,7 @@ const QUESTIONS = [
  "ref": "민법 제763조·제396조 / 대법원 2008다91180, 96다30113, 95다29369, 91다39306 판결",
  "sourceUrl": "https://korea.legal/wiki/%ea%b5%90%ed%86%b5%ec%82%ac%ea%b3%a0-%ea%b3%bc%ec%8b%a4%ec%83%81%ea%b3%84-%ec%a4%91%ec%95%99%ec%84%a0-%ec%b9%a8%eb%b2%94%c2%b7%ea%b3%bc%ec%86%8d%c2%b7%ec%95%88%ec%a0%84/",
  "reviewedAt": "2026-11-09",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "D170",
@@ -13486,7 +13486,7 @@ const QUESTIONS = [
  "ref": "상법 제650조 / 대법원 99다35379 판결",
  "sourceUrl": "https://korea.legal/wiki/%eb%b3%b4%ed%97%98%eb%a3%8c-%ec%97%b0%ec%b2%b4%ec%99%80-%eb%b3%b4%ed%97%98%ea%b3%84%ec%95%bd-%ed%95%b4%ec%a7%80/",
  "reviewedAt": "2026-11-09",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "F145",
@@ -13512,7 +13512,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조 / 대법원 1998. 7. 10. 선고 98다1072 판결 / 대법원 1999. 4. 23. 선고 98다61395 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/98다1072",
  "reviewedAt": "2026-11-09",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "F146",
@@ -13538,7 +13538,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조 / 대법원 1995. 2. 17. 선고 94다21856 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/94다21856",
  "reviewedAt": "2026-11-09",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "F147",
@@ -13563,7 +13563,7 @@ const QUESTIONS = [
  "ref": "자배법 제2조 제2호·제3조 / 대법원 1993. 4. 27. 선고 92다8101 판결 / 대법원 1999. 11. 12. 선고 98다30834 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/92다8101",
  "reviewedAt": "2026-11-09",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "F148",
@@ -13588,7 +13588,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조 / 대법원 1994. 9. 23. 선고 94다9085 판결 / 대법원 1989. 3. 28. 선고 88다카2134 판결 / 대법원 1996. 7. 26. 선고 96다13194 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/94다9085",
  "reviewedAt": "2026-11-09",
- "verifiedAt": "2026-11-17",
+ "verifiedAt": "2026-12-03",
  "fmtAt": "2026-11-18"
 },
 {
@@ -13615,7 +13615,7 @@ const QUESTIONS = [
  "ref": "상법 제659조·제726조의2 / 대법원 1999. 4. 23. 선고 98다61395 판결 / 대법원 1998. 7. 10. 선고 98다1072 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/98다61395",
  "reviewedAt": "2026-11-09",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "D172",
@@ -13641,7 +13641,7 @@ const QUESTIONS = [
  "ref": "상법 제729조 / 대법원 2022. 8. 31. 선고 2018다212740 판결",
  "sourceUrl": "https://www.nepla.ai/case/%EB%8C%80%EB%B2%95%EC%9B%90/2018%EB%8B%A4212740",
  "reviewedAt": "2026-11-09",
- "verifiedAt": "2026-11-17",
+ "verifiedAt": "2026-12-03",
  "fmtAt": "2026-11-18"
 },
 {
@@ -13668,7 +13668,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 공제조합이 보상하지 않는 사항 1.(6) 차량공제 ⑤·⑥·⑧·⑨",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-09",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "B61",
@@ -13694,7 +13694,7 @@ const QUESTIONS = [
  "ref": "공제약관 1 공제가입대상 자동차 및 기명조합원 3., 16 1.(1)·(2)⑧ / 대법원 1995. 2. 24. 선고 94다41232 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/94다41232",
  "reviewedAt": "2026-11-09",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "C80",
@@ -13721,7 +13721,9 @@ const QUESTIONS = [
  "ref": "공제약관 28 자손공제 지급기준 2)·3), 12 자손공제 1.(2)②·③",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-09",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03",
+ "off": 1,
+ "offReason": "2026-12-03 검증: 지엽(자손공제 상해 3급 가입금액 — 별표 개별 등급 금액 맞히기)"
 },
 {
  "id": "D176",
@@ -13843,7 +13845,9 @@ const QUESTIONS = [
  "ref": "공제약관 7 자동차공제 분담금의 계산방법 1.·3.",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03",
+ "off": 1,
+ "offReason": "2026-12-03 검증: 지엽(분담금 과오납 반환 기한 3일 — 분담금·행정 절차 기간 세부)"
 },
 {
  "id": "B62",
@@ -13868,7 +13872,7 @@ const QUESTIONS = [
  "ref": "공제약관 11 배상책임 1.(2)①~③",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "C81",
@@ -13893,7 +13897,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 지급기준【후유장애】3. 가정간호비",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "A56",
@@ -13917,7 +13921,9 @@ const QUESTIONS = [
  "ref": "공제약관 8 사고발생시 할증내용 (4) 할인·할증 적용등급의 결정",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03",
+ "off": 1,
+ "offReason": "2026-12-03 검증: 지엽(할인·할증 적용등급 27P/27Z — 분담금 요율 세부)"
 },
 {
  "id": "F149",
@@ -18847,7 +18853,7 @@ const QUESTIONS = [
  "exp": "자손공제에서 대인공제Ⅰ·Ⅱ·무보험차상해 공제액이 생기지 않으면 부상은 실제 소요된 치료비(성형수술비 포함)를, 사망·후유장애는 가입금액·등급별 공제금을 지급한다. 부상까지 급별 가입금액 전액으로 바꾼 것이 함정.",
  "ref": "공제약관 11 배상책임 1.(2)③, 12 자손공제 1.(6), 13 무보험차상해공제 1.(2)③",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-17",
+ "verifiedAt": "2026-12-03",
  "rel": "2026-12-06",
  "reviewedAt": "2026-11-17"
 },
@@ -18954,7 +18960,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/99다48245",
  "rel": "2026-12-07",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "F263",
@@ -18980,7 +18986,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/94다15332",
  "rel": "2026-12-07",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "F264",
@@ -19006,7 +19012,7 @@ const QUESTIONS = [
  "sourceUrl": "https://korea.legal/wiki/90%eb%8b%a420206/",
  "rel": "2026-12-07",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "F265",
@@ -19032,7 +19038,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/87다카376",
  "rel": "2026-12-07",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-17"
+ "verifiedAt": "2026-12-03"
 },
 {
  "id": "F266",
@@ -19059,7 +19065,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/91다2977",
  "rel": "2026-12-07",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-17",
+ "verifiedAt": "2026-12-03",
  "fmtAt": "2026-11-18"
 },
 {
@@ -19109,7 +19115,7 @@ const QUESTIONS = [
  "exp": "대물공제 일시 담보는 양도인의 공제증서에 적힌 기명조합원 또는 법정대리운전자 이외의 자가 운전 중 생긴 사고를 보상하지 않으므로, 양수인이 운전한 대물사고는 면책이다. 대인공제Ⅰ에는 이런 운전자 제한이 없다는 점이 짝 포인트.",
  "ref": "공제약관 20 공제계약의 승계 1.(4) ①·② 다.·라.",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-17",
+ "verifiedAt": "2026-12-03",
  "rel": "2026-12-07",
  "reviewedAt": "2026-11-17"
 },
@@ -19134,7 +19140,7 @@ const QUESTIONS = [
  "exp": "새 부분품으로 교환한 중요한 부분(엔진·미션·캐빈·적재함·바디, 전기차의 모터·감속기·구동용 배터리 등)은 교환된 기존 부분품의 감가상각액을 공제한다. 나머지는 손해액 결정 기준(가.·나.·라.) 그대로다.",
  "ref": "공제약관 14 차량공제 1.(2) ① 가.~라.",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-17",
+ "verifiedAt": "2026-12-03",
  "rel": "2026-12-07",
  "reviewedAt": "2026-11-17"
 },
@@ -19159,7 +19165,7 @@ const QUESTIONS = [
  "exp": "현실소득액이 일용근로자 임금에 미달하는 미성년자는 19세에 이르기까지는 현실소득액, 19세 이후에 일용근로자 임금을 인정한다. 증명 곤란한 유직자·군 복무해당자·외국인 무직자는 일용근로자 임금이다.",
  "ref": "공제약관 26 대인공제 지급기준【사망】3.나.(1)(나)2)·3), (4), (6)(나)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-17",
+ "verifiedAt": "2026-12-03",
  "rel": "2026-12-07",
  "reviewedAt": "2026-11-17"
 },
@@ -19521,7 +19527,7 @@ const QUESTIONS = [
  "exp": "증명된 소득과 증명이 곤란한 소득이 함께 있거나 증명 곤란한 소득이 두 가지 이상이면 이 기준에 따라 인정하는 소득 중 많은 금액을 인정한다. 합산은 세법상 증빙으로 증명된 소득이 두 가지 이상일 때만이다.",
  "ref": "공제약관 26 대인공제·무보험차상해공제 지급기준 【사망】 3.나.(1)(나)·(5)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-17",
+ "verifiedAt": "2026-12-03",
  "rel": "2026-12-08",
  "reviewedAt": "2026-11-17"
 },
@@ -19547,7 +19553,7 @@ const QUESTIONS = [
  "exp": "적법한 취업활동자라도 사고 당시 남은 적법 체류기간이 3년 미만이면 사고일부터 3년간 국내 소득기준을 적용한다. 일시체류자가 국내에서 취업활동을 했다면 '그 밖의 경우'로 사고일부터 3년 국내, 그 후 본국 기준이다.",
  "ref": "공제약관 26 대인공제·무보험차상해공제 지급기준 【사망】 3.라.(5) 외국인",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-17",
+ "verifiedAt": "2026-12-03",
  "rel": "2026-12-08",
  "reviewedAt": "2026-11-17"
 },
