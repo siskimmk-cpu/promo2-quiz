@@ -14022,7 +14022,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조 / 대법원 1994. 8. 26. 선고 93다47394 판결",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.nepla.ai/case/대법원/93다47394",
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "A57",
@@ -14046,7 +14046,7 @@ const QUESTIONS = [
  "ref": "공제약관 17 공제금 또는 손해배상의 청구 1.(2)③",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "C82",
@@ -14093,7 +14093,7 @@ const QUESTIONS = [
  "ref": "공제약관 10 용어정의 ⑦ 무보험자동차",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "B64",
@@ -14116,7 +14116,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 1.(3) 대물공제 ⑤·⑦·⑧·⑩",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "B65",
@@ -14139,7 +14139,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 1.(4) 자손공제 ①·③·⑤·⑦, 12 2.",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "B66",
@@ -14163,7 +14163,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 1.(1)·(2)⑧·(4)⑧·(5)⑧·(6)⑮",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "A58",
@@ -14187,7 +14187,7 @@ const QUESTIONS = [
  "ref": "공제약관 17 1.(2)⑥, 2.(2)③·(4)⑤⑥",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "A59",
@@ -14210,7 +14210,7 @@ const QUESTIONS = [
  "ref": "공제약관 17 1.(3) 제출서류, 1.(4)⑦",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "A60",
@@ -19580,7 +19580,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 1.(6) 차량공제 ⑥·⑪·⑫",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-18",
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "B107",
@@ -19605,7 +19605,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 1.(3) 대물공제 ⑧~⑪",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-18",
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "F274",
@@ -19628,7 +19628,7 @@ const QUESTIONS = [
  "ref": "자배법 제24조 제1항, 자배법 시행령 제17조",
  "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290659&efYd=20261002&chrClsCd=010202&ancYnChk=0",
  "reviewedAt": "2026-11-18",
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "E277",
@@ -19653,7 +19653,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(일실수입 현가 산정 — 호프만식·라이프니츠식), 공제약관 26 지급기준 사망 3.마.",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-18",
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "C147",
@@ -19678,7 +19678,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제 지급기준 부상 1.나.·(3), 5. 그 밖의 손해배상금",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-18",
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "A86",
@@ -19702,7 +19702,7 @@ const QUESTIONS = [
  "ref": "공제약관 23 공제안내장 등의 효력, 25 기타사항 1.·2.·4.",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-18",
- "verifiedAt": "2026-11-18"
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "A87",
@@ -31845,7 +31845,8 @@ const QUESTIONS = [
  "exp": "감독의무자는 감독의무를 게을리하지 않았음을 스스로 증명해야 면책되므로 증명책임은 감독의무자에게 있다(민법 제755조 제1항 단서). 책임무능력자 본인은 배상책임이 없다(제753조).",
  "ref": "민법 제753조·제755조 · 레벨-업 교재 p.223 변형",
  "rel": "2026-12-14",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "F417",
@@ -31932,7 +31933,8 @@ const QUESTIONS = [
  "exp": "손해액 산정에 관한 비용은 보험자가 부담한다(상법 제676조 제2항). 미지급 보험료 잔액은 지급기일이 도래하지 않았어도 보상액에서 공제할 수 있다(제677조).",
  "ref": "상법 제676조·제677조",
  "rel": "2026-12-14",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "D424",
@@ -31953,7 +31955,8 @@ const QUESTIONS = [
  "exp": "보험자가 부담할 손해가 생긴 뒤 그 목적이 보험자가 부담하지 않는 보험사고로 멸실되어도 보험자는 이미 생긴 손해를 보상할 책임을 면하지 못한다(상법 제675조).",
  "ref": "상법 제675조",
  "rel": "2026-12-14",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "D425",
@@ -31977,7 +31980,8 @@ const QUESTIONS = [
  "ref": "상법 제725조의2·제672조·제673조 · 레벨-업 교재 p.234 변형",
  "rel": "2026-12-14",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c725%ec%a1%b0%ec%9d%982/",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "D426",
@@ -31999,7 +32003,8 @@ const QUESTIONS = [
  "ref": "상법 제656조",
  "rel": "2026-12-14",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c656%ec%a1%b0/",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "D427",
@@ -32020,7 +32025,8 @@ const QUESTIONS = [
  "exp": "보험사고 발생 후 고지의무 위반으로 해지해도 보험자는 보험금 지급책임이 없고 이미 지급한 보험금의 반환을 청구할 수 있다. 다만 위반사실이 사고 발생에 영향을 미치지 않았음이 증명되면 지급한다(상법 제655조).",
  "ref": "상법 제655조",
  "rel": "2026-12-14",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "E434",
@@ -32041,7 +32047,8 @@ const QUESTIONS = [
  "exp": "상속인이 될 직계비속이 상속개시 전에 사망하거나 결격자가 된 경우 모두 대습상속이 일어난다(민법 제1001조). 그 배우자도 대습상속인이 된다(제1003조 제2항).",
  "ref": "손해사정이론(손해배상청구권자 — 상속) · 민법 제1001조·제1003조·제1010조, 공제약관 26 지급기준 【사망】 2. 위자료(민법 상속규정) · 레벨-업 교재 p.226 변형",
  "rel": "2026-12-14",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "E435",
@@ -32062,7 +32069,8 @@ const QUESTIONS = [
  "exp": "미성년자가 혼인하면 성년자로 보므로(민법 제826조의2) 혼인한 만 18세 피해자 본인과 합의한다. 양자는 양부모가 친권자가 된다(제909조 제1항).",
  "ref": "손해사정이론(손해배상청구권자 — 법정대리인) · 민법 제826조의2·제909조·제928조·제9조 · 레벨-업 교재 p.227 변형",
  "rel": "2026-12-14",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "E436",
@@ -32083,7 +32091,8 @@ const QUESTIONS = [
  "exp": "배우자는 직계비속이 없으면 직계존속과 공동상속하고 그 상속분은 직계존속의 상속분에 5할을 가산한다(민법 제1003조 제1항, 제1009조 제2항).",
  "ref": "손해사정이론(손해배상청구권자 — 상속) · 민법 제1003조·제1009조, 공제약관 26 지급기준 【사망】 2. 위자료(민법 상속규정) · 레벨-업 교재 p.226 변형",
  "rel": "2026-12-14",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "E437",
@@ -32104,7 +32113,8 @@ const QUESTIONS = [
  "exp": "과실상계의 피해자 과실은 사리변식능력이 있으면 족하고 책임능력까지 필요하지 않다. 과실상계 사유는 법원이 직권으로 심리·판단한다(판례).",
  "ref": "손해사정이론(과실상계) · 민법 제763조·제396조 · 판례(과실상계 사리변식능력)",
  "rel": "2026-12-14",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "E438",
@@ -32357,7 +32367,8 @@ const QUESTIONS = [
  "exp": "과실이 없는 자는 공동불법행위자가 아니어서 내부 부담부분이 없으므로 배상한 금액 전액을 과실 있는 가해자에게 구상할 수 있다(판례). 과실 있는 공동불법행위자끼리는 과실비율만큼만 구상한다.",
  "ref": "민법 제760조 · 판례(공동불법행위자 구상권) · 레벨-업 교재 p.223 변형",
  "rel": "2026-12-15",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "D428",
@@ -32378,7 +32389,8 @@ const QUESTIONS = [
  "exp": "초과보험의 경우 보험자 또는 보험계약자가 보험료와 보험금액의 감액을 청구할 수 있다(상법 제669조 제1항). 미평가보험은 사고발생 때의 가액이 보험가액이다(제671조).",
  "ref": "상법 제669조·제670조·제671조",
  "rel": "2026-12-15",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "D429",
@@ -32398,9 +32410,11 @@ const QUESTIONS = [
  ],
  "ans": 2,
  "exp": "보험금청구권과 보험료 또는 적립금의 반환청구권은 3년, 보험료청구권은 2년이다(상법 제662조). 중복보험 분담금 청구권은 상사채권으로 5년이다(판례).",
- "ref": "상법 제662조 · 판례(중복보험 분담금 청구권 상사시효) · 레벨-업 교재 p.227 변형",
+ "ref": "상법 제662조 · 대법원 2006. 11. 10. 선고 2005다35516 판결(중복보험 분담금 청구권 상사시효) · 레벨-업 교재 p.227 변형",
  "rel": "2026-12-15",
- "reviewedAt": "2026-12-04"
+ "sourceUrl": "https://www.nepla.ai/case/대법원/2005다35516",
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "E439",
@@ -32420,7 +32434,8 @@ const QUESTIONS = [
  "exp": "부보 가능 위험은 동질적 위험의 대량성, 우연적 손실, 손실의 확정·측정 가능성 등을 갖추어야 하며, 다수가 동시에 손실을 입는 대재해성 위험은 보험으로 인수하기 어렵다.",
  "ref": "손해사정이론(보험의 원리 — 부보 가능 위험의 요건)",
  "rel": "2026-12-15",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "E440",
@@ -32440,7 +32455,8 @@ const QUESTIONS = [
  "exp": "불법행위 손해배상에는 채무불이행의 손해배상 범위(제393조)·금전배상(제394조)·과실상계(제396조) 규정이 준용된다(민법 제763조).",
  "ref": "손해사정이론(손해배상의 범위) · 민법 제763조·제393조·제394조",
  "rel": "2026-12-15",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 },
 {
  "id": "G78",
@@ -32461,6 +32477,7 @@ const QUESTIONS = [
  "ref": "금융소비자 보호에 관한 법률 제17조~제22조(6대 판매원칙)",
  "rel": "2026-12-15",
  "sourceUrl": "https://toss.im/tossfeed/article/protection-law-of-finance-consumer",
- "reviewedAt": "2026-12-04"
+ "reviewedAt": "2026-12-04",
+ "verifiedAt": "2026-12-04"
 }
 ];
