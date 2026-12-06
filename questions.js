@@ -8379,7 +8379,7 @@ const QUESTIONS = [
  "rel": "2026-11-07",
  "reviewedAt": "2026-11-06",
  "rev": 2,
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "F70",
@@ -8402,7 +8402,7 @@ const QUESTIONS = [
  "rel": "2026-11-07",
  "reviewedAt": "2026-11-06",
  "rev": 2,
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "F71",
@@ -8425,7 +8425,7 @@ const QUESTIONS = [
  "rel": "2026-11-07",
  "reviewedAt": "2026-11-06",
  "rev": 2,
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "F72",
@@ -8449,7 +8449,7 @@ const QUESTIONS = [
  "rel": "2026-11-07",
  "reviewedAt": "2026-11-06",
  "rev": 3,
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "F73",
@@ -8472,7 +8472,7 @@ const QUESTIONS = [
  "rel": "2026-11-07",
  "reviewedAt": "2026-11-06",
  "rev": 3,
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "F74",
@@ -8495,7 +8495,7 @@ const QUESTIONS = [
  "rel": "2026-11-07",
  "reviewedAt": "2026-11-06",
  "rev": 1,
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "E75",
@@ -8518,7 +8518,7 @@ const QUESTIONS = [
  "rel": "2026-11-07",
  "reviewedAt": "2026-11-06",
  "rev": 3,
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "E76",
@@ -14233,7 +14233,7 @@ const QUESTIONS = [
  "ref": "공제약관 18 공제금의 분담 및 공제조합의 대위 1.(2), 2.(1)·(2)②③",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "B67",
@@ -14256,7 +14256,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 1.(6) 차량공제 ⑤·⑥·⑨·⑪",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "D183",
@@ -14281,7 +14281,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://korea.legal/wiki/2001%eb%8b%a449630/",
  "fmtAt": "2026-11-18",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "D184",
@@ -14305,7 +14305,7 @@ const QUESTIONS = [
  "ref": "상법 제680조, 대법원 2016. 1. 14. 선고 2015다6302 판결",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://korea.legal/wiki/2015%eb%8b%a46302/",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "D185",
@@ -14330,7 +14330,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.lawtimes.co.kr/news/articleViewAmp.html?idxno=215447",
  "fmtAt": "2026-11-18",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "E157",
@@ -14353,7 +14353,7 @@ const QUESTIONS = [
  "ref": "민법 제763조·제396조, 대법원 2026. 9. 3. 선고 2025다218393 판결",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.scourt.go.kr/sjudge/1788509851144_171731.pdf",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "E158",
@@ -14376,7 +14376,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(손익상계), 대법원 2025. 6. 12. 선고 2021다256696 판결, 대법원 2025. 12. 11. 선고 2020다270947 판결",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.scourt.go.kr/sjudge/1749949295380_100135.pdf",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "E159",
@@ -14399,7 +14399,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(손해의 개념), 민법 제750조, 대법원 2026. 2. 12. 선고 2023다249449 판결",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.scourt.go.kr/sjudge/1771810550327_103550.pdf",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "F159",
@@ -14420,12 +14420,12 @@ const QUESTIONS = [
   "후행 운전자의 책임만 감경"
  ],
  "ans": 2,
- "exp": "안전조치 없이 정차한 사정은 후행사고와 특별한 사정이 없는 한 후행사고와의 인과관계가 인정되고, 선행차량 운전자의 과실은 분담범위에서 참작된다.",
+ "exp": "과실로 선행사고를 내고 안전조치 없이 정차한 경우 특별한 사정이 없는 한 후행사고와의 인과관계가 인정되어 후행차량 운전자와 공동불법행위책임을 지고, 선행차량 운전자의 과실은 분담범위에서 참작된다.",
  "ref": "민법 제760조, 대법원 2026. 4. 30. 선고 2025다220081 판결",
  "reviewedAt": "2026-11-10",
  "sourceUrl": "https://www.scourt.go.kr/sjudge/1778491572318_182612.pdf",
  "fmtAt": "2026-11-18",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "E160",
@@ -14450,7 +14450,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(과실상계), 민법 제763조, 대법원 2026. 9. 10. 선고 2026다203472 판결",
  "reviewedAt": "2026-11-10",
  "sourceUrl": "https://www.scourt.go.kr/sjudge/1790570216730_133656.pdf",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "E162",
@@ -14475,7 +14475,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(손해의 개념), 민법 제750조, 대법원 2026. 3. 12. 선고 2020다288436 판결",
  "reviewedAt": "2026-11-10",
  "sourceUrl": "https://korea.legal/wiki/2020%eb%8b%a4288436/",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "C83",
@@ -14500,7 +14500,9 @@ const QUESTIONS = [
  "ref": "공제약관 [붙임] 자배법 시행령 별표1 1. 상해 구분별 한도금액(3급 15·5급 19·6급 25·8급 17)",
  "reviewedAt": "2026-11-10",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06",
+ "off": 1,
+ "offReason": "2026-12-06 검증: 지엽(별표1 개별 상병 등급 맞히기 — 십자인대 파열 등급)"
 },
 {
  "id": "C86",
@@ -14525,7 +14527,9 @@ const QUESTIONS = [
  "ref": "공제약관 [붙임] 자배법 시행령 별표1 1. 상해 구분별 한도금액(6급 4·7·8급 6·7·9급 2·5·13급 3)",
  "reviewedAt": "2026-11-10",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06",
+ "off": 1,
+ "offReason": "2026-12-06 검증: 지엽(별표1 개별 상병 등급 맞히기 — 다발성 늑골골절 등급)"
 },
 {
  "id": "C87",
@@ -14550,7 +14554,7 @@ const QUESTIONS = [
  "ref": "공제약관 [붙임] 자배법 시행령 별표1 1. 상해 구분별 한도금액(2급 5·3급 8·5급 4·7급 4·9급 6·12급 3)",
  "reviewedAt": "2026-11-10",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "D190",
@@ -20416,7 +20420,7 @@ const QUESTIONS = [
  "ref": "공제약관 22 청약 철회 2.·3.·6.",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "A92",
@@ -20438,7 +20442,7 @@ const QUESTIONS = [
  "ref": "공제약관 9 분쟁, 합의, 관할법원 4. 관할법원",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "A93",
@@ -20461,7 +20465,7 @@ const QUESTIONS = [
  "ref": "공제약관 3 공제계약의 성립 1.·3.·4., 23 공제안내장 등의 효력",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "B111",
@@ -20485,7 +20489,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 공제조합이 보상하지 않는 사항 1.(1) 대인공제Ⅰ",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "B112",
@@ -20508,7 +20512,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 공제조합이 보상하지 않는 사항 1.(4) 자손공제 ①·③·⑦·⑧",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "B113",
@@ -20531,7 +20535,9 @@ const QUESTIONS = [
  "ref": "공제약관 16 공제조합이 보상하지 않는 사항 1.(6) 차량공제 ⑤·⑥·⑨·⑪",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06",
+ "off": 1,
+ "offReason": "2026-12-06 검증: 복제(B67과 정답 쟁점 동일, 차량공제 소방·피난 조치 파괴 보상)"
 },
 {
  "id": "D314",
@@ -20576,7 +20582,7 @@ const QUESTIONS = [
  "ref": "상법 제648조, 제662조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c648%ec%a1%b0/",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "D316",
@@ -20621,7 +20627,7 @@ const QUESTIONS = [
  "ref": "상법 제726조의4",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c726%ec%a1%b0%ec%9d%984/",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "D318",
@@ -20689,7 +20695,7 @@ const QUESTIONS = [
  "ref": "상법 제681조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c681%ec%a1%b0/",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-06"
 },
 {
  "id": "E294",
