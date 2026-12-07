@@ -20740,7 +20740,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(일부보험 — 비례보상), 상법 제674조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c674%ec%a1%b0/",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "F289",
@@ -20756,14 +20756,14 @@ const QUESTIONS = [
   "기명보험가입자에 한정",
   "법률상 손해배상책임이 있는 자",
   "사고 피해자와 그 상속인",
-  "사고 자동차의 제작자"
+  "사고를 낸 운전자에 한정"
  ],
  "ans": 1,
  "exp": "무면허·음주·약물운전, 사고 후 미조치 사고로 보험금등을 지급한 보험회사등은 해당 금액을 법률상 손해배상책임이 있는 자에게 구상할 수 있다(자배법 제29조 제1항).",
  "ref": "자배법 제29조 제1항",
  "sourceUrl": "https://korea.legal/wiki/%ec%9e%90%eb%8f%99%ec%b0%a8%ec%86%90%ed%95%b4%eb%b0%b0%ec%83%81-%eb%b3%b4%ec%9e%a5%eb%b2%95-%ec%a0%9c29%ec%a1%b0/",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "F290",
@@ -20787,7 +20787,9 @@ const QUESTIONS = [
  "ref": "자배법 제30조 제1항, 자배법 시행령 제20조 제1항~제3항·제5항",
  "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290659&efYd=20261002&chrClsCd=010202&ancYnChk=0",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07",
+ "off": 1,
+ "offReason": "2026-12-07 검증: 지엽(보장사업 청구 서류 추가제출 기한 등 행정 절차·기간 세부)"
 },
 {
  "id": "G66",
@@ -20833,7 +20835,7 @@ const QUESTIONS = [
  "ref": "공제약관 1 공제가입대상 자동차 및 기명조합원",
  "reviewedAt": "2026-11-19",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "C152",
@@ -20857,7 +20859,7 @@ const QUESTIONS = [
  "ref": "공제약관 28 자손공제 지급기준 4)",
  "reviewedAt": "2026-11-19",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "C153",
@@ -20880,7 +20882,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제 지급기준 후유장애 3. 가정간호비",
  "reviewedAt": "2026-11-19",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "C154",
@@ -20904,7 +20906,7 @@ const QUESTIONS = [
  "ref": "공제약관 28 자손공제 지급기준 1)",
  "reviewedAt": "2026-11-19",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D319",
@@ -20927,7 +20929,7 @@ const QUESTIONS = [
  "ref": "상법 제666조, 상법 제728조",
  "reviewedAt": "2026-11-19",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c666%ec%a1%b0/",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "E296",
@@ -20950,7 +20952,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(위험관리기법 - 위험전가와 위험보유)",
  "reviewedAt": "2026-11-19",
  "sourceUrl": "https://www.mokwon.ac.kr/_prog/bbs/?mode=D&site_dvs_cd=refic&menu_dvs_cd=0502&code=refic_0502&no=abe1765d7dbfccf5a8362f78ad745483&file_id=734840",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "E298",
@@ -20973,7 +20975,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(위험관리기법 선택 - 빈도·심도)",
  "reviewedAt": "2026-11-19",
  "sourceUrl": "https://www.mokwon.ac.kr/_prog/bbs/?mode=D&site_dvs_cd=refic&menu_dvs_cd=0502&code=refic_0502&no=abe1765d7dbfccf5a8362f78ad745483&file_id=734840",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "E299",
@@ -20996,7 +20998,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(보험의 기능과 사회적 비용)",
  "reviewedAt": "2026-11-19",
  "sourceUrl": "https://www.mokwon.ac.kr/_prog/bbs/?mode=D&site_dvs_cd=refic&menu_dvs_cd=0502&code=refic_0502&no=abe1765d7dbfccf5a8362f78ad745483&file_id=734840",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "F291",
@@ -21020,7 +21022,7 @@ const QUESTIONS = [
  "ref": "민법 제752조",
  "reviewedAt": "2026-11-19",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c752%ec%a1%b0/",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "F292",
@@ -21043,7 +21045,7 @@ const QUESTIONS = [
  "ref": "민법 제761조",
  "reviewedAt": "2026-11-19",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c761%ec%a1%b0/",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "F293",
@@ -21066,7 +21068,7 @@ const QUESTIONS = [
  "ref": "민법 제755조",
  "reviewedAt": "2026-11-19",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c755%ec%a1%b0/",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "C155",
@@ -21089,7 +21091,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제 지급기준 부상 1. 적극손해 나. 치료관계비 (1) 입원료",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D320",
@@ -21112,7 +21114,7 @@ const QUESTIONS = [
  "ref": "상법 제641조, 제642조",
  "sourceUrl": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=54525",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D321",
@@ -21134,7 +21136,7 @@ const QUESTIONS = [
  "ref": "상법 제659조, 제660조, 제678조",
  "sourceUrl": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=54525",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D322",
@@ -21157,7 +21159,7 @@ const QUESTIONS = [
  "ref": "상법 제647조",
  "sourceUrl": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=54525",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D323",
@@ -21180,7 +21182,7 @@ const QUESTIONS = [
  "ref": "상법 제724조",
  "sourceUrl": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=54525",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D324",
@@ -21203,7 +21205,7 @@ const QUESTIONS = [
  "ref": "상법 제650조 제1항",
  "sourceUrl": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=54525",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D325",
@@ -21225,7 +21227,7 @@ const QUESTIONS = [
  "ref": "상법 제726조의2, 제726조의3, 제726조의4",
  "sourceUrl": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=54525",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D326",
@@ -21248,7 +21250,7 @@ const QUESTIONS = [
  "ref": "상법 제733조, 제734조",
  "sourceUrl": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=54525",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D327",
@@ -21272,7 +21274,7 @@ const QUESTIONS = [
  "ref": "상법 제727조, 제729조, 제737조, 제739조의3",
  "sourceUrl": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=54525",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "E300",
@@ -21295,7 +21297,7 @@ const QUESTIONS = [
  "ref": "판례: 대법원 1983. 6. 28. 선고 83다191 판결, 대법원 1994. 2. 25. 선고 93다38444 판결 / 손해사정이론(손해배상액 산정)",
  "sourceUrl": "https://www.nepla.ai/wiki/민사/계약/채무불이행-손해배상의-방법-금전배상과-원상회복-gy3807kep9rx",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "E302",
@@ -21319,7 +21321,7 @@ const QUESTIONS = [
  "ref": "판례: 대법원 2014. 3. 27. 선고 2012다87263 판결 / 손해사정이론(배상액의 감경)",
  "sourceUrl": "https://korea.legal/wiki/2012%eb%8b%a487263/",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "G68",
@@ -21365,7 +21367,7 @@ const QUESTIONS = [
  "ref": "상법 제731조 제2항",
  "sourceUrl": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=54525",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D329",
@@ -21388,7 +21390,7 @@ const QUESTIONS = [
  "ref": "상법 제679조, 제726조의4",
  "sourceUrl": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=54525",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "E303",
@@ -21412,7 +21414,7 @@ const QUESTIONS = [
  "ref": "판례: 대법원 1997. 11. 14. 선고 97다35344 판결 / 손해사정이론(과실상계·배상액 감경)",
  "sourceUrl": "https://korea.legal/wiki/97%eb%8b%a435344/",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "C156",
@@ -21434,7 +21436,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제 지급기준 부상 2. 위자료",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D330",
@@ -21457,7 +21459,7 @@ const QUESTIONS = [
  "ref": "상법 제639조 제1항·제2항",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c639%ec%a1%b0/",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D331",
