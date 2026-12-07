@@ -3931,7 +3931,7 @@ const QUESTIONS = [
 },
 {
  "id": "G26",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "G",
  "style": "기출형",
  "tags": [
@@ -3952,7 +3952,7 @@ const QUESTIONS = [
 },
 {
  "id": "G27",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "G",
  "style": "기출형",
  "level": "고난도",
@@ -3974,7 +3974,7 @@ const QUESTIONS = [
 },
 {
  "id": "G28",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "G",
  "style": "기출형",
  "tags": [
@@ -4041,7 +4041,7 @@ const QUESTIONS = [
 },
 {
  "id": "F20",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "F",
  "style": "기출형",
  "tags": [
@@ -4068,7 +4068,7 @@ const QUESTIONS = [
 },
 {
  "id": "F21",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "F",
  "style": "기출형",
  "tags": [
@@ -4090,7 +4090,7 @@ const QUESTIONS = [
 },
 {
  "id": "F22",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "F",
  "style": "기출형",
  "tags": [
@@ -4112,7 +4112,7 @@ const QUESTIONS = [
 },
 {
  "id": "F23",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "F",
  "style": "기출형",
  "tags": [
@@ -4137,7 +4137,7 @@ const QUESTIONS = [
 },
 {
  "id": "F25",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "F",
  "style": "기출형",
  "tags": [
@@ -4158,7 +4158,7 @@ const QUESTIONS = [
 },
 {
  "id": "F26",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "F",
  "style": "기출형",
  "level": "고난도",
@@ -4180,7 +4180,7 @@ const QUESTIONS = [
 },
 {
  "id": "F27",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "F",
  "style": "기출형",
  "level": "고난도",
@@ -4234,7 +4234,7 @@ const QUESTIONS = [
 },
 {
  "id": "F29",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "F",
  "style": "기출형",
  "tags": [
@@ -4255,7 +4255,7 @@ const QUESTIONS = [
 },
 {
  "id": "F32",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "F",
  "style": "기출형",
  "tags": [
@@ -4281,7 +4281,7 @@ const QUESTIONS = [
 },
 {
  "id": "F33",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "F",
  "style": "기출형",
  "level": "고난도",
@@ -4300,7 +4300,7 @@ const QUESTIONS = [
 },
 {
  "id": "F34",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "F",
  "style": "기출형",
  "tags": [
@@ -4321,7 +4321,7 @@ const QUESTIONS = [
 },
 {
  "id": "F35",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-07",
  "sec": "F",
  "style": "기출형",
  "tags": [
@@ -21507,7 +21507,7 @@ const QUESTIONS = [
  "ref": "상법 제660조",
  "sourceUrl": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=54525",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D332",
@@ -21530,7 +21530,7 @@ const QUESTIONS = [
  "ref": "상법 제651조의2",
  "sourceUrl": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=54525",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D333",
@@ -21553,7 +21553,7 @@ const QUESTIONS = [
  "ref": "상법 제724조 제1항",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c724%ec%a1%b0/",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D334",
@@ -21577,7 +21577,7 @@ const QUESTIONS = [
  "ref": "상법 제638조의2",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c638%ec%a1%b0%ec%9d%982/",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "E304",
@@ -21600,7 +21600,7 @@ const QUESTIONS = [
  "ref": "판례: 대법원 1979. 2. 13. 선고 78다1491 전원합의체 판결 / 손해사정이론(일실수입 산정)",
  "sourceUrl": "https://www.nepla.ai/case/대법원/78다1491",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "E305",
@@ -21623,7 +21623,7 @@ const QUESTIONS = [
  "ref": "판례: 대법원 1984. 11. 13. 선고 84다카722 판결, 대법원 2004. 11. 12. 선고 2002다53865 판결 / 손해사정이론(정신적 손해)",
  "sourceUrl": "https://www.nepla.ai/case/대법원/84다카722",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "E306",
@@ -21646,7 +21646,7 @@ const QUESTIONS = [
  "ref": "판례: 대법원 1996. 2. 23. 선고 95다29383 판결 / 손해사정이론(일실수입 산정)",
  "sourceUrl": "https://www.nepla.ai/case/대법원/95다29383",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "E307",
@@ -21668,7 +21668,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(피보험이익) / 상법 제668조",
  "sourceUrl": "https://www.nepla.ai/wiki/금융-투자-외국환/은행-보험/피보험이익-6349gory8zx5",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "E308",
@@ -21691,7 +21691,7 @@ const QUESTIONS = [
  "ref": "판례: 대법원 2002. 9. 10. 선고 2002다34581 판결 / 손해사정이론(손해의 개념)",
  "sourceUrl": "https://www.nepla.ai/case/대법원/2002다34581",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "F298",
@@ -21714,7 +21714,7 @@ const QUESTIONS = [
  "ref": "자배법 제2조",
  "sourceUrl": "https://korea.legal/wiki/%ec%9e%90%eb%8f%99%ec%b0%a8%ec%86%90%ed%95%b4%eb%b0%b0%ec%83%81-%eb%b3%b4%ec%9e%a5%eb%b2%95-%ec%a0%9c2%ec%a1%b0/",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D335",
@@ -21737,7 +21737,7 @@ const QUESTIONS = [
  "ref": "상법 제720조, 제721조, 제725조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c725%ec%a1%b0/",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "D336",
@@ -21760,7 +21760,7 @@ const QUESTIONS = [
  "ref": "상법 제725조의2",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c725%ec%a1%b0%ec%9d%982/",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "B114",
@@ -21783,7 +21783,7 @@ const QUESTIONS = [
  "ref": "공제약관 10 용어 정의(9 물체·10 침수·16 음주운전)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "C157",
@@ -21806,7 +21806,7 @@ const QUESTIONS = [
  "ref": "공제약관 28 자손공제 지급기준",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "C158",
@@ -21830,7 +21830,7 @@ const QUESTIONS = [
  "ref": "공제약관 29 과실상계 등",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-19",
- "verifiedAt": "2026-11-19"
+ "verifiedAt": "2026-12-07"
 },
 {
  "id": "F299",
