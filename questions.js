@@ -4342,7 +4342,7 @@ const QUESTIONS = [
 },
 {
  "id": "F36",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-08",
  "sec": "F",
  "style": "기출형",
  "tags": [
@@ -4363,7 +4363,7 @@ const QUESTIONS = [
 },
 {
  "id": "F38",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-08",
  "sec": "F",
  "style": "기출형",
  "tags": [
@@ -4384,7 +4384,7 @@ const QUESTIONS = [
 },
 {
  "id": "D26",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-08",
  "sec": "D",
  "style": "기출형",
  "level": "고난도",
@@ -4407,7 +4407,9 @@ const QUESTIONS = [
 },
 {
  "id": "D28",
- "verifiedAt": "2026-11-20",
+ "off": 1,
+ "offReason": "2026-12-08 검증: 복제(D39와 정답 쟁점 동일 — 고지의무 위반·인과관계 부존재 시 해지 가능·보험금 지급)",
+ "verifiedAt": "2026-12-08",
  "sec": "D",
  "style": "기출형",
  "tags": [
@@ -4428,7 +4430,7 @@ const QUESTIONS = [
 },
 {
  "id": "E32",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-08",
  "sec": "E",
  "style": "기출형",
  "tags": [
@@ -4453,7 +4455,7 @@ const QUESTIONS = [
 },
 {
  "id": "E33",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-08",
  "sec": "E",
  "style": "기출형",
  "tags": [
@@ -4478,7 +4480,7 @@ const QUESTIONS = [
 },
 {
  "id": "E34",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-08",
  "sec": "E",
  "style": "기출형",
  "tags": [
@@ -4503,7 +4505,7 @@ const QUESTIONS = [
 },
 {
  "id": "E35",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-08",
  "sec": "E",
  "style": "기출형",
  "tags": [
@@ -4528,7 +4530,7 @@ const QUESTIONS = [
 },
 {
  "id": "E37",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-08",
  "sec": "E",
  "style": "기출형",
  "tags": [
@@ -4553,7 +4555,7 @@ const QUESTIONS = [
 },
 {
  "id": "E38",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-08",
  "sec": "E",
  "style": "기출형",
  "tags": [
@@ -4573,7 +4575,7 @@ const QUESTIONS = [
 },
 {
  "id": "D29",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-08",
  "sec": "D",
  "style": "기출형",
  "tags": [
@@ -4598,7 +4600,7 @@ const QUESTIONS = [
 },
 {
  "id": "D30",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-08",
  "sec": "D",
  "style": "기출형",
  "tags": [
@@ -4623,7 +4625,7 @@ const QUESTIONS = [
 },
 {
  "id": "D31",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-08",
  "sec": "D",
  "style": "기출형",
  "tags": [
@@ -4648,7 +4650,7 @@ const QUESTIONS = [
 },
 {
  "id": "D32",
- "verifiedAt": "2026-11-20",
+ "verifiedAt": "2026-12-08",
  "sec": "D",
  "style": "기출형",
  "tags": [
@@ -4690,7 +4692,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 3,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "D34",
@@ -4738,7 +4740,7 @@ const QUESTIONS = [
  "exp": "집합물이 수시로 교체되면 사고 발생 시 현존한 물건이 보험의 목적이 된다(제687조).",
  "ref": "상법 제683조·제684조·제686조·제687조",
  "rev": 4,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "D38",
@@ -4763,7 +4765,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 3,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "D39",
@@ -4789,7 +4791,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 1,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "D40",
@@ -4814,7 +4816,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 1,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "D41",
@@ -4839,7 +4841,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 1,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "D43",
@@ -4864,7 +4866,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 4,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "D44",
@@ -4884,7 +4886,7 @@ const QUESTIONS = [
  "exp": "판례는 보험금 부정취득 목적의 다수 계약을 선량한 풍속 기타 사회질서에 반하여 무효로 보고, 목적은 간접사실로도 인정한다.",
  "ref": "민법 제103조 / 대법원 판례",
  "rev": 3,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "D45",
@@ -4907,7 +4909,7 @@ const QUESTIONS = [
  "exp": "보험금액이 정하여진 날부터 10일 내에 지급하여야 한다(제658조).",
  "ref": "상법 제638조의2·제638조의3·제650조·제658조",
  "rev": 3,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "D46",
@@ -4933,7 +4935,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 1,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "D47",
@@ -4953,7 +4955,7 @@ const QUESTIONS = [
  "exp": "보험계약은 불요식 낙성계약이며 보험증권은 증거증권일 뿐이다.",
  "ref": "상법 제638조·제640조 / 보험계약법 총론",
  "rev": 2,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "D48",
@@ -4973,7 +4975,7 @@ const QUESTIONS = [
  "exp": "손해보험에서는 피보험자가 보험금을 받으며 보험수익자 개념은 인보험에만 있다.",
  "ref": "상법 제639조·제733조 / 보험계약법 총론",
  "rev": 2,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "E39",
@@ -4998,7 +5000,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 2,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "E40",
@@ -5023,7 +5025,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 1,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "E41",
@@ -5048,7 +5050,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 2,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "E42",
@@ -5073,7 +5075,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 4,
- "verifiedAt": "2026-11-20"
+ "verifiedAt": "2026-12-08"
 },
 {
  "id": "E46",
