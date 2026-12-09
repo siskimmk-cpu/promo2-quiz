@@ -23,6 +23,7 @@ const PASTX=(()=>{ const p=(typeof window!=='undefined'&&window.PAST)||null; if(
   const f=a=>(a||[]).filter(id=>byId[id]); const sets=(p.sets||[]).map(x=>Object.assign({},x,{ids:f(x.ids)})).filter(x=>x.ids.length); return sets.length?Object.assign({},p,{sets,uniqA:f(p.uniqA),uniqL:f(p.uniqL)}):null; })();
 const YESX=(()=>{ const y=(typeof window!=='undefined'&&window.YESANG)||null; if(!y||!SCOPE) return y; // 예상문제지(yesang.js): 과목별 세트 — 범위 밖 문항·빈 세트는 뺀다
   const sets=y.sets.map(x=>Object.assign({},x,{ids:x.ids.filter(id=>byId[id])})).filter(x=>x.ids.length); return sets.length?Object.assign({},y,{sets}):null; })();
+const G8X=(()=>{ const g=(typeof window!=='undefined'&&window.G8)||null; if(!g) return null; const ids=g.ids.filter(id=>byId[id]); return ids.length?Object.assign({},g,{ids}):null; })(); // 기출문제(경상환자 8주초과 관련): 범위 밖이면 숨김
 // 2026. 11. 18. 개정: 실제 시험은 간결한 기본 문제 — 계산 문항·해상/운송보험 문항은 연습·모의고사·통계에서 뺀다(기록은 보존)
 const HIDE_RE=/해상|운송보험|운송인|선박|적하|공동해손|선하증권/;
 // 기출 형식(발문 한 줄·짧은 보기·사례/<보기> 없음·판례 번호 없는 발문)에 맞지 않는 문항도 고쳐 쓰기 전까지 숨긴다(tools/fmtcheck.js와 같은 기준)
@@ -207,6 +208,8 @@ const ACTS={
   paper:b=>{introPaper=b.dataset.id;go('intro');},
   drill:b=>{const x=DRILLX&&DRILLX.sets.find(t=>t.id===b.dataset.id); if(x) start(x.ids.slice(),'연습 문제집 · '+x.name,'practice');},
   yes:b=>{ const x=YESX&&YESX.sets.find(t=>t.id===b.dataset.id); if(!x) return; const ids=x.ids.filter(id=>byId[id]); const nx=ids.filter(id=>!store.ans[id]); start(nx.length?nx:ids.slice(),'예상문제지 · '+x.name,'practice'); },
+  g8:()=>{ if(!G8X) return; const ids=G8X.ids.filter(id=>byId[id]); const nx=ids.filter(id=>!store.ans[id]); start(nx.length?nx:ids.slice(),'기출문제(경상환자 8주초과)','practice'); },
+  g8wrong:()=>{ if(!G8X) return; const ids=G8X.ids.filter(id=>store.ans[id]&&!store.ans[id].ok); if(ids.length) start(shuffle(ids),'경상환자 8주초과 · 틀린 문제','practice',{mix:true,loop:true}); },
   yeswrong:()=>{ const ids=yesIds().filter(id=>store.ans[id]&&!store.ans[id].ok); if(ids.length) start(shuffle(ids),'예상문제지 · 틀린 문제','practice',{mix:true,loop:true}); },
   pastgo:()=>{ const ids=pastIds(), nx=ids.filter(id=>!store.ans[id]); start(nx.length?nx:shuffle(ids),'사내 기출','practice',nx.length?{}:{mix:true}); },
   pastwrong:()=>{ const ids=pastIds().filter(id=>store.ans[id]&&!store.ans[id].ok); if(ids.length) start(shuffle(ids),'틀린 기출','practice',{mix:true,loop:true}); },
@@ -224,7 +227,7 @@ function quickGrid(st){
 }
 function practiceBlock(){
   const best=Object.keys(store.best||{}).length?Math.max(...Object.values(store.best)):null;
-  return `<div class="label">실전 대비<small>실제 시험 형식 그대로</small></div>`+pastCard()+yesCard()+`<button class="mockc anim" data-act="exam"><span class="pc-ic">⏱️</span><span class="pc-tx"><b>실전 모의고사</b><small>${EXAM.n}문항 · ${EXAM.min}분 · 매일 오전 9시 새 시험지${best!=null?` · 최고 ${best}점`:''}</small></span><span class="hc-go">응시 ›</span></button>`;
+  return `<div class="label">실전 대비<small>실제 시험 형식 그대로</small></div>`+pastCard()+g8Card()+yesCard()+`<button class="mockc anim" data-act="exam"><span class="pc-ic">⏱️</span><span class="pc-tx"><b>실전 모의고사</b><small>${EXAM.n}문항 · ${EXAM.min}분 · 매일 오전 9시 새 시험지${best!=null?` · 최고 ${best}점`:''}</small></span><span class="hc-go">응시 ›</span></button>`;
 }
 function home(){
   clearInterval(tick); showTabs('home');
@@ -253,7 +256,7 @@ function study(){
   const st=stats();
   let h=`<header class="top-h"><div><span class="eyebrow">과목별 연습</span><h1 class="title">무엇을 풀어볼까요?</h1></div></header>`;
   h+=searchBox();
-  h+=`<div class="label">실전 대비</div>`+pastCard()+yesCard();
+  h+=`<div class="label">실전 대비</div>`+pastCard()+g8Card()+yesCard();
   h+=flashEntry();
   h+=`<div class="list anim">`+SUBJECTS.map((sub,k)=>{
     const qs=activeQuestions.filter(q=>sub.secs.includes(q.sec)), d=qs.filter(q=>store.ans[q.id]), o=d.filter(q=>store.ans[q.id].ok).length, nh=qs.filter(isHard).length;
@@ -650,6 +653,11 @@ function yesCard(){
   return `<section class="yesc anim"><span class="pc-top"><span class="pc-ic">📝</span><span class="pc-tx"><b>예상문제지 ${ids.length}문항</b><small>${done.length?`${done.length}문항 풀이 · 정답 ${ok} · 오답 ${wr}`:'실제 시험처럼 간결한 기본 문제 · 과목별'}</small></span><span class="pc-pct">${done.length?Math.round(ok/done.length*100)+'%':''}</span></span><span class="yc-grid">${YESX.sets.map(pill).join('')}</span><span class="pc-btns"><button class="pc-b" data-act="yeswrong" ${wr?'':'disabled'}>틀린 문제 ${wr}</button><a class="pc-b" href="${YESX.pdf}" target="_blank" rel="noopener">문제지 PDF</a><a class="pc-b" href="${YESX.ans}" target="_blank" rel="noopener">정답 PDF</a></span></section>`;
 }
 function pastIds(){ return PASTX?(PASTX.uniqA||[]).concat(PASTX.uniqL||[]).filter(id=>byId[id]):[]; }
+function g8Card(){
+  if(!G8X) return '';
+  const ids=G8X.ids.filter(id=>byId[id]), done=ids.filter(id=>store.ans[id]), ok=done.filter(id=>store.ans[id].ok).length, wr=done.length-ok, todo=ids.length-done.length;
+  return `<section class="pastc anim"><span class="pc-top"><span class="pc-ic">🩹</span><span class="pc-tx"><b>${esc(G8X.name)}</b><small>${done.length?`${done.length}/${ids.length}문항 풀이 · 정답 ${ok} · 오답 ${wr}`:`${ids.length}문항 · 8주 초과 검토제도 · 2023 제도개선`}</small></span><span class="pc-pct">${done.length?Math.round(ok/done.length*100)+'%':''}</span></span><span class="pc-btns"><button class="pc-b pri" data-act="g8">${todo&&done.length?`이어 풀기 · ${todo}문항`:done.length?'다시 풀기':'풀기'}</button><button class="pc-b" data-act="g8wrong" ${wr?'':'disabled'}>틀린 문제 ${wr}</button><a class="pc-b" href="${G8X.pdf}" target="_blank" rel="noopener">문제지 PDF</a><a class="pc-b" href="${G8X.ans}" target="_blank" rel="noopener">정답 PDF</a></span></section>`;
+}
 function pastCard(){
   const ids=pastIds(); if(!ids.length) return '';
   const done=ids.filter(id=>store.ans[id]), ok=done.filter(id=>store.ans[id].ok).length, wr=done.length-ok, todo=ids.length-done.length;
