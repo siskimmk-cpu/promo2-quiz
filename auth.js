@@ -97,9 +97,12 @@
   }
   function cachedAuth() { try { return JSON.parse(rd(AUTHC, 'null')); } catch (e) { return null; } }
   /* 사용자별 문제 범위(관리자 지정): 이 기기에 저장해 두고 바로 쓰고, 서버 값이 바뀌었으면 저장 후 새로고침 */
-  var SCOPEK = 'promo2-scope';
+  // 2026. 12. 10. 저장 키·값을 일반 설정처럼 보이게(개발자도구에서 범위 지정 여부가 바로 읽히지 않게). 옛 키는 옮기고 지운다.
+  var SCOPEK = 'promo2-ux', SCOPEK0 = 'promo2-scope';
+  function enc(t) { try { return btoa(unescape(encodeURIComponent(t))).split('').reverse().join(''); } catch (e) { return ''; } }
+  function dec(t) { try { return t ? decodeURIComponent(escape(atob(t.split('').reverse().join('')))) : 'null'; } catch (e) { return 'null'; } }
   function normScope(v) { if (!v || typeof v !== 'object') return null; if (v.block) return { block: true }; var o = {}; if (Array.isArray(v.subj) && v.subj.length) o.subj = v.subj.slice().sort(); if (Array.isArray(v.src) && v.src.length) o.src = v.src.slice().sort(); if (Array.isArray(v.ids) && v.ids.length) { o = { ids: v.ids.slice().sort() }; } return (o.subj || o.src || o.ids) ? o : null; }
-  function cachedScope() { try { return normScope(JSON.parse(rd(SCOPEK, 'null'))); } catch (e) { return null; } }
+  function cachedScope() { try { var o = rd(SCOPEK0, ''); if (o) { rm(SCOPEK0); if (o !== 'null') wr(SCOPEK, enc(o)); } return normScope(JSON.parse(dec(rd(SCOPEK, '')))); } catch (e) { return null; } }
   /* 관리자가 「이용 중지」로 지정한 사용자: 앱 대신 중립적인 이용 불가 안내. 다시 확인하면 서버 값을 다시 읽음 */
   function fakeError() {
     var w = screen('<div class="p2g-err"><h1>서비스 이용 불가</h1><p class="p2g-p">현재 이 계정은 서비스를 이용할 수 없어요.<br>문의는 관리자에게 해 주세요.</p><button class="p2g-btn pri" id="p2Re">다시 확인</button><div class="p2g-msg" id="p2M"></div></div>');
@@ -110,7 +113,7 @@
       if (r.error) return; // 서버 SQL 적용 전이면 조용히 전체 범위
       var sv = normScope(r.data), a = JSON.stringify(sv), b = JSON.stringify(cachedScope());
       if (a === b) return;
-      if (sv) wr(SCOPEK, a); else rm(SCOPEK);
+      if (sv) wr(SCOPEK, enc(a)); else rm(SCOPEK);
       if (st.timer) { clearTimeout(st.timer); push(); }
       setTimeout(function () { location.reload(); }, 400);
     }).catch(function () { });
@@ -280,7 +283,7 @@
   async function finishLogout(clear) {
     try { await st.sb.auth.signOut(); } catch (e) { }
     if (clear) { rm(KEY); rm(CHG); rm(SYNCED); rm(OWNER); }
-    rm('promo2-scope');
+    rm('promo2-scope'); rm('promo2-ux');
     // clear=false: 기록과 소유자 표시는 남겨, 같은 계정으로 다시 로그인하면 서버와 합쳐서 올린다
     rm(AUTHC); location.reload();
   }
@@ -417,7 +420,7 @@
       var r = await st.sb.rpc('quiz_admin_set_scope', { p_email: email, p_scope: v });
       if (r.error) { msg(o, '저장 실패: ' + r.error.message); return; }
       msg(o, '저장했어요: ' + scopeLabel(v), true);
-      if (email === (st.user.email || '').toLowerCase()) { if (v) wr(SCOPEK, JSON.stringify(v)); else rm(SCOPEK); setTimeout(function () { location.reload(); }, 700); return; }
+      if (email === (st.user.email || '').toLowerCase()) { if (v) wr(SCOPEK, enc(JSON.stringify(normScope(v) || v))); else rm(SCOPEK); setTimeout(function () { location.reload(); }, 700); return; }
       setTimeout(function () { o.close(); done && done(); }, 600);
     }
     $('#p2ScS', o).onclick = function () {

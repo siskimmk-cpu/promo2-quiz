@@ -5,7 +5,7 @@ const EXAM={date:'2026-12-18', label:'2026. 12. 18.(금) 11:00', min:90, n:50};
 const ALL0=QUESTIONS.concat((typeof window!=='undefined'&&window.PAST&&window.PAST.qs)||[]); // 기출 원본(past.js)도 연습·통계에 포함
 const DRILLX=(typeof window!=='undefined'&&window.DRILL)||null; if(DRILLX) DRILLX.qs.forEach(q=>ALL0.push(q)); // 보내준 예상문제(drill.js, user:1)
 // 2026. 11. 27. 사용자별 문제 범위: 관리자가 사용자 관리에서 지정(auth.js → window.P2SCOPE = {subj:[F,E,D,Y,G], src:[site,user,past]}). 없으면 전부.
-let SCOPE=(typeof window!=='undefined'&&window.P2SCOPE)||null;
+let SCOPE=(typeof window!=='undefined'&&window.P2SCOPE)||null; try{ if(typeof window!=='undefined') delete window.P2SCOPE; }catch(_){} // 읽은 뒤 전역에서 지움(콘솔에서 바로 안 보이게)
 const srcOf=q=>q.past?'past':q.user?'user':'site';
 // 손해사정사 시험 기출 원문: 보내준 문제 중 「제N회(연도) 기출」 세트 + 발문에 (제N회 기출) 표시가 있는 문제
 const ADJ=new Set(); if(DRILLX){ (DRILLX.sets||[]).filter(x=>/회\(\d{4}\) 기출/.test(x.name)).forEach(x=>x.ids.forEach(i=>ADJ.add(i))); DRILLX.qs.filter(q=>/제\s*\d+\s*회[^)]*기출/.test(q.q)).forEach(q=>ADJ.add(q.id)); }
