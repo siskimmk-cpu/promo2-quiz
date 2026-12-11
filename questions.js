@@ -15038,7 +15038,7 @@ const QUESTIONS = [
  "ref": "상법 제651조, 민법 제110조, 대법원 1991. 12. 27. 선고 91다1165 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://www.nepla.ai/case/대법원/91다1165",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G50",
@@ -15057,10 +15057,10 @@ const QUESTIONS = [
   "기회비용"
  ],
  "ans": 3,
- "exp": "이미 지출되어 회수할 수 없는 비용은 매몰비용이다.",
+ "exp": "선택으로 포기한 대안 중 가장 가치가 큰 것의 가치는 기회비용이다. 이미 지출되어 회수할 수 없는 비용은 매몰비용이다.",
  "ref": "시사상식(경제 용어: 기회비용·매몰비용·구축효과·유동성 함정·낙수효과)",
  "reviewedAt": "2026-11-11",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "F178",
@@ -22316,7 +22316,7 @@ const QUESTIONS = [
  "exp": "특정적 위험은 개인이 스스로 책임지고 민영보험 등으로 대처하는 위험이고, 정부나 사회보험의 대처가 필요한 것은 근본적 위험이다.",
  "ref": "손해사정이론(위험과 보험 — 위험의 분류: 근본적 위험·특정적 위험)",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "F305",
@@ -22339,7 +22339,7 @@ const QUESTIONS = [
  "ref": "민법 제756조 제1항~제3항",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c756%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "F306",
@@ -22362,7 +22362,9 @@ const QUESTIONS = [
  "ref": "민법 제760조 제1항~제3항",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c760%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11",
+ "off": 1,
+ "offReason": "2026-12-11 검증: 복제(F375와 정답 쟁점 동일 — 가해자 불명의 공동 아닌 수인도 연대책임, 민법 제760조 제2항)"
 },
 {
  "id": "F307",
@@ -22386,7 +22388,7 @@ const QUESTIONS = [
  "ref": "자배법 제26조 제1항~제3항",
  "sourceUrl": "https://korea.legal/wiki/%ec%9e%90%eb%8f%99%ec%b0%a8%ec%86%90%ed%95%b4%eb%b0%b0%ec%83%81-%eb%b3%b4%ec%9e%a5%eb%b2%95-%ec%a0%9c26%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "D344",
@@ -22409,7 +22411,7 @@ const QUESTIONS = [
  "ref": "상법 제665조·제668조·제680조 제1항·제730조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c730%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "F308",
@@ -22432,7 +22434,7 @@ const QUESTIONS = [
  "ref": "민법 제766조 제1항·제2항",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c766%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "D345",
@@ -22455,7 +22457,7 @@ const QUESTIONS = [
  "ref": "상법 제719조·제720조 제1항·제721조·제724조 제2항",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c721%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "E313",
@@ -22476,7 +22478,9 @@ const QUESTIONS = [
  "exp": "정태적 위험은 사회·경제 변동과 무관하게 개인에게 우연히 생기는 위험으로 대체로 순수위험이고 규칙성이 있어 보험으로 관리하기 쉽다. 동태적 위험은 경기변동·기술변화 등 사회·경제의 변동에서 생긴다.",
  "ref": "손해사정이론(위험과 보험 – 정태적·동태적 위험)",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11",
+ "off": 1,
+ "offReason": "2026-12-11 검증: 복제(E336과 정답 쟁점 동일 — 정태적 위험의 정의)"
 },
 {
  "id": "E314",
@@ -22500,7 +22504,9 @@ const QUESTIONS = [
  "ref": "손해사정이론(과실상계·손익상계), 대법원 2021. 3. 18. 선고 2018다287935 전원합의체 판결",
  "sourceUrl": "https://korea.legal/wiki/2018%eb%8b%a4287935/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11",
+ "off": 1,
+ "offReason": "2026-12-11 검증: 복제(E385와 정답 쟁점 동일 — 건보공단 대위는 공단부담금 중 가해자 책임비율 부분, 2018다287935)"
 },
 {
  "id": "B119",
@@ -22523,7 +22529,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 공제조합이 보상하지 않는 사항 1.(6) 차량공제 ⑥·⑦·⑨·⑪",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "B120",
@@ -22546,7 +22552,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 공제조합이 보상하지 않는 사항 1.(1)~(6)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "C159",
@@ -22569,7 +22575,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제·무보험차상해공제 지급기준 부상 4. 간병비",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "A98",
@@ -22591,7 +22597,7 @@ const QUESTIONS = [
  "ref": "공제약관 17 공제금 또는 손해배상의 청구 1.(4) 가지급금의 지급",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "C160",
@@ -22614,7 +22620,9 @@ const QUESTIONS = [
  "ref": "공제약관 27 대물공제 지급기준 3. 대차료 다. 인정기간",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11",
+ "off": 1,
+ "offReason": "2026-12-11 검증: 복제(C165와 정답 쟁점 동일 — 수리 불가능 시 대차료 인정기간 10일)"
 },
 {
  "id": "A99",
@@ -22636,7 +22644,7 @@ const QUESTIONS = [
  "ref": "공제약관 22 청약 철회 1.~5.",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "F309",
@@ -22659,7 +22667,7 @@ const QUESTIONS = [
  "ref": "민법 제760조, 판례(부진정연대채무자 1인에 대한 채무면제의 상대적 효력 — 대법원 96다50896 등)",
  "sourceUrl": "https://www.nepla.ai/wiki/민사/계약/부진정연대채무의-법률관계-1509xgdgmnol",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "F311",
@@ -22678,11 +22686,11 @@ const QUESTIONS = [
   "사고 당시 예견할 수 없었던 후유증 손해는 그 사유가 판명된 때부터 시효가 진행한다."
  ],
  "ans": 0,
- "exp": "피해자가 미성년자이면 특별한 사정이 없는 한 법정대리인이 손해 및 가해자를 안 때부터 단기소멸시효가 진행한다.",
+ "exp": "피해자가 미성년자이면 특별한 사정이 없는 한 법정대리인이 손해 및 가해자를 안 때부터 단기소멸시효가 진행한다. 성년이 될 때까지 시효가 진행하지 않는 것은 미성년자 성적 침해의 경우(민법 제766조 제3항)뿐이다.",
  "ref": "민법 제766조, 판례(대법원 2010. 2. 11. 선고 2009다79897 판결, 대법원 2001. 9. 4. 선고 2001다9496 판결)",
  "sourceUrl": "https://www.nepla.ai/wiki/민사/불법행위-부당이득/불법행위-손해배상청구권의-소멸시효-6349gpv349zx",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "F312",
@@ -22705,7 +22713,7 @@ const QUESTIONS = [
  "ref": "자배법 제5조, 자배법 시행령 제3조 제1항·제2항",
  "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290659&efYd=20261002&chrClsCd=010202&ancYnChk=0",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "E315",
@@ -22727,7 +22735,9 @@ const QUESTIONS = [
  "ref": "민법 제393조·제394조·제763조 / 손해사정이론(손해배상의 범위)",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c763%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11",
+ "off": 1,
+ "offReason": "2026-12-11 검증: 복제(F69와 정답 쟁점 동일 — 불법행위 손해배상은 금전배상 원칙)"
 },
 {
  "id": "E316",
@@ -22748,7 +22758,7 @@ const QUESTIONS = [
  "exp": "위험을 발생시키는 활동 자체를 하지 않는 것은 위험회피다. 보험 가입은 위험전가, 안전장치 설치는 위험감소에 해당한다.",
  "ref": "손해사정이론(위험과 보험 — 위험관리 방법)",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "E317",
@@ -22771,7 +22781,9 @@ const QUESTIONS = [
  "ref": "판례(대법원 1998. 11. 24. 선고 98다25061 판결), 민법 제763조 / 손해사정이론(손익상계)",
  "sourceUrl": "https://www.nepla.ai/case/%EB%8C%80%EB%B2%95%EC%9B%90/98%EB%8B%A425061",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11",
+ "off": 1,
+ "offReason": "2026-12-11 검증: 복제(E420·E450과 정답 쟁점 동일 — 피해자 상해보험금은 손익상계 대상 아님)"
 },
 {
  "id": "E318",
@@ -22792,7 +22804,7 @@ const QUESTIONS = [
  "exp": "중복보험의 비례보상은 보험금 합계가 손해액을 넘지 않게 하는 실손보상 원칙의 구현이다. 기평가보험·신가보험·정액의 생명보험은 실손보상 원칙의 예외다.",
  "ref": "손해사정이론(보험제도 기초이론 — 실손보상 원칙과 예외) / 상법 제670조·제672조",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "E319",
@@ -22838,7 +22850,9 @@ const QUESTIONS = [
  "ref": "상법 제720조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c720%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11",
+ "off": 1,
+ "offReason": "2026-12-11 검증: 복제(EN13과 정답 쟁점 동일 — 보험자 지시 방어비용은 보험금액 초과분도 보험자 부담)"
 },
 {
  "id": "D347",
@@ -22861,7 +22875,9 @@ const QUESTIONS = [
  "ref": "상법 제723조 제3항",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c723%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11",
+ "off": 1,
+ "offReason": "2026-12-11 검증: 복제(D447·EN08과 정답 쟁점 동일 — 보험자 동의 없는 화해도 현저히 부당하지 않으면 면책 불가)"
 },
 {
  "id": "E320",
@@ -22883,7 +22899,7 @@ const QUESTIONS = [
  "ref": "상법 제682조 / 손해사정이론(보험자의 대위)",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c682%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "E321",
@@ -22904,7 +22920,7 @@ const QUESTIONS = [
  "exp": "대수의 법칙은 동질적 위험을 많이 모을수록 실제 손해율이 예상 손해율에 가까워진다는 원리로, 보험이 성립하는 기초다.",
  "ref": "손해사정이론(위험과 보험 — 보험 성립 메커니즘)",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "E322",
@@ -22924,10 +22940,12 @@ const QUESTIONS = [
  ],
  "ans": 1,
  "exp": "피해자의 부주의를 이용하여 고의로 불법행위를 저지른 자가 그 부주의를 이유로 책임 감경을 주장하는 것은 허용되지 않는다.",
- "ref": "민법 제763조·제396조, 판례(대법원 2016. 4. 12. 선고 2013다31137 판결, 대법원 1996. 10. 25. 선고 96다30113 판결, 대법원 2009. 7. 9. 선고 2008다91180 판결)",
+ "ref": "민법 제763조·제396조, 판례(대법원 2016. 4. 12. 선고 2013다31137 판결, 대법원 1996. 10. 25. 선고 96다30113 판결, 대법원 2009. 7. 9. 선고 2008다91180 판결, 대법원 1993. 5. 25. 선고 92다54753 판결)",
  "sourceUrl": "https://korea.legal/wiki/2013%eb%8b%a431137/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11",
+ "off": 1,
+ "offReason": "2026-12-11 검증: 복제(F268과 정답 쟁점 동일 — 피해자 부주의를 이용한 고의 불법행위자의 과실상계 주장 불허)"
 },
 {
  "id": "D348",
@@ -22950,7 +22968,9 @@ const QUESTIONS = [
  "ref": "상법 제651조·제655조, 판례(대법원 1979. 10. 30. 선고 79다1234 판결)",
  "sourceUrl": "https://www.nepla.ai/case/대법원/79다1234",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11",
+ "off": 1,
+ "offReason": "2026-12-11 검증: 복제(DH2와 정답 쟁점 동일 — 보험설계사에게 알린 것은 고지가 아님)"
 },
 {
  "id": "D349",
