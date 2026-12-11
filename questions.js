@@ -3495,7 +3495,7 @@ const QUESTIONS = [
   "of": 17
  },
  "rev": 1,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "B24",
@@ -3521,7 +3521,7 @@ const QUESTIONS = [
   "of": 17
  },
  "rev": 1,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "B25",
@@ -3547,7 +3547,7 @@ const QUESTIONS = [
   "of": 17
  },
  "rev": 3,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "B26",
@@ -3568,7 +3568,7 @@ const QUESTIONS = [
  "exp": "엔진 내부나 연료탱크에 이물질을 넣은 경우는 '물체'로 보지 않아 충돌·접촉 사고로 보상하지 않는다.",
  "ref": "자동차공제약관(25.8.12.) 14 1.(1), 용어정의⑨",
  "rev": 3,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "B27",
@@ -3590,7 +3590,7 @@ const QUESTIONS = [
  "exp": "통상 붙어 있거나 장치된 것이 아닌 부속품은 공제증서에 기재한 것에 한하여 공제계약자동차의 일부로 본다.",
  "ref": "자동차공제약관(25.8.12.) 14 1.(1)·(2)④",
  "rev": 3,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "B29",
@@ -3611,7 +3611,7 @@ const QUESTIONS = [
  "exp": "타이어 교체는 예비타이어가 있는 경우에 한하고, 새 타이어가 필요하면 실비를 받는다.",
  "ref": "자동차공제약관(25.8.12.) 15 2.(3)~(5)·3.",
  "rev": 1,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "GH1",
@@ -3632,7 +3632,7 @@ const QUESTIONS = [
  "exp": "진로변경 방법 위반과 안전거리 미확보는 12개 중과실 항목에 없다.",
  "ref": "교통사고처리특례법 제3조 제2항 단서",
  "rev": 3,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "GH2",
@@ -3653,7 +3653,7 @@ const QUESTIONS = [
  "exp": "5억 원 이상 50억 원 미만은 3년 이상 유기징역, 50억 원 이상은 무기 또는 5년 이상 징역으로 가중처벌한다.",
  "ref": "보험사기방지 특별법 제11조",
  "rev": 1,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G13",
@@ -3674,7 +3674,7 @@ const QUESTIONS = [
  "exp": "슈링크플레이션은 용량 축소, 스킴플레이션은 품질 저하, 그리드플레이션은 기업의 과도한 가격 인상이다.",
  "ref": "시사 경제 용어",
  "rev": 3,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G14",
@@ -3695,7 +3695,7 @@ const QUESTIONS = [
  "exp": "그린워싱은 위장 환경주의를 말한다.",
  "ref": "시사 경제 용어",
  "rev": 1,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G15",
@@ -3716,7 +3716,7 @@ const QUESTIONS = [
  "exp": "회색코뿔소는 예상되지만 방치되는 위험이고, 블랙스완은 예측하기 어려운 극단적 사건이다.",
  "ref": "시사 경제 용어",
  "rev": 3,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G16",
@@ -3737,7 +3737,7 @@ const QUESTIONS = [
  "exp": "프렌드쇼어링은 우방국 중심 공급망 재편이고, 인접국 이전은 니어쇼어링이다.",
  "ref": "시사 경제 용어",
  "rev": 3,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G17",
@@ -3758,7 +3758,7 @@ const QUESTIONS = [
  "exp": "스놉(속물) 효과는 대중화되면 수요가 줄어드는 현상이고, 유행 추종은 밴드왜건 효과다.",
  "ref": "시사 경제 용어",
  "rev": 3,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G18",
@@ -3779,7 +3779,7 @@ const QUESTIONS = [
  "exp": "0.25%p는 베이비스텝, 0.5%p는 빅스텝, 0.75%p는 자이언트스텝이다.",
  "ref": "시사 경제 용어",
  "rev": 3,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G19",
@@ -3800,7 +3800,7 @@ const QUESTIONS = [
  "exp": "도넛 현상은 도심 공동화, 스프롤은 무질서한 외곽 확산, 젠트리피케이션은 원주민이 밀려나는 현상이다.",
  "ref": "시사 사회 용어",
  "rev": 3,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G20",
@@ -3821,7 +3821,7 @@ const QUESTIONS = [
  "exp": "게리맨더링은 자의적 선거구 획정, 필리버스터는 합법적 의사진행 방해, 레임덕은 임기 말 권력 누수다.",
  "ref": "시사 정치 용어",
  "rev": 1,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G21",
@@ -3843,7 +3843,7 @@ const QUESTIONS = [
  "exp": "감사원은 대통령 소속이며 원장을 포함한 5인 이상 11인 이하의 감사위원으로 구성한다(헌법 제97조·제98조).",
  "ref": "대한민국헌법 제42조·제70조·제97조·제98조·제111조",
  "rev": 1,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G22",
@@ -3864,7 +3864,7 @@ const QUESTIONS = [
  "exp": "할루시네이션(환각)은 생성형 AI가 사실이 아닌 정보를 그럴듯하게 생성하는 현상이다.",
  "ref": "시사 IT 용어",
  "rev": 1,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G23",
@@ -3885,7 +3885,7 @@ const QUESTIONS = [
  "exp": "파밍은 가짜 사이트 유도, 스미싱은 문자 악성 링크, 메모리해킹은 PC 메모리에서 이체 정보를 바꾸는 수법이다.",
  "ref": "시사 IT 용어",
  "rev": 3,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G24",
@@ -3906,7 +3906,7 @@ const QUESTIONS = [
  "exp": "RE100은 사용 전력 100% 재생에너지 전환 캠페인이다. CBAM은 EU 탄소국경조정제도다.",
  "ref": "시사 환경·경제 용어",
  "rev": 1,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G25",
@@ -3927,7 +3927,7 @@ const QUESTIONS = [
  "exp": "ESG는 Environment(환경)·Social(사회)·Governance(지배구조)이다.",
  "ref": "시사 경제 용어",
  "rev": 1,
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "G26",
@@ -14788,7 +14788,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-10",
  "sourceUrl": "https://korea.legal/wiki/2020%eb%8b%a4230857/",
  "fmtAt": "2026-11-18",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "F171",
@@ -14814,7 +14814,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조 제2호, 대법원 2017. 7. 18. 선고 2016다216953 판결",
  "reviewedAt": "2026-11-10",
  "sourceUrl": "https://korea.legal/wiki/2016%eb%8b%a4216953/",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "F172",
@@ -14839,7 +14839,7 @@ const QUESTIONS = [
  "ref": "민법 제756조, 대법원 2007. 6. 28. 선고 2007다26929 판결",
  "reviewedAt": "2026-11-10",
  "sourceUrl": "https://korea.legal/wiki/2007%eb%8b%a426929/",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "F173",
@@ -14864,7 +14864,7 @@ const QUESTIONS = [
  "ref": "자배법 제30조, 자배법 시행령 제19조, 대법원 2003. 7. 25. 선고 2002다2454 판결",
  "reviewedAt": "2026-11-10",
  "sourceUrl": "https://www.nepla.ai/case/대법원/2002다2454",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "E172",
@@ -14888,7 +14888,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(노동능력상실률·손해확대방지), 민법 제750조, 대법원 2023. 3. 16. 선고 2022다283305 판결",
  "reviewedAt": "2026-11-10",
  "sourceUrl": "https://korea.legal/wiki/2022%eb%8b%a4283305/",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "D199",
@@ -14913,7 +14913,7 @@ const QUESTIONS = [
  "ref": "상법 제731조·제739조, 대법원 2024. 11. 14. 선고 2024다238392 판결",
  "reviewedAt": "2026-11-10",
  "sourceUrl": "https://www.shinkim.com/kor/media/lawinfo/276",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "F174",
@@ -14939,7 +14939,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조, 대법원 1995. 1. 12. 선고 94다38212 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://www.nepla.ai/case/대법원/94다38212",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "F175",
@@ -14964,7 +14964,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조, 대법원 1988. 3. 22. 선고 87다카1011 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://www.nepla.ai/case/대법원/87다카1011",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "F176",
@@ -14989,7 +14989,7 @@ const QUESTIONS = [
  "ref": "민법 제760조, 민법 제763조, 대법원 2016. 4. 12. 선고 2013다31137 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://korea.legal/wiki/2013%eb%8b%a431137/",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-11"
 },
 {
  "id": "F177",
