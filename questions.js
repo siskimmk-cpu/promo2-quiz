@@ -106,7 +106,7 @@ const QUESTIONS = [
  "exp": "제1회 분담금 등을 납입하지 않은 경우에는 공제증서를 교부하지 않는다. 낙부통지 기간은 약관 15일, 상법 30일이다.",
  "ref": "약관 3 공제계약의 성립 1~4 / 상법 제638조의2",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "A02",
@@ -131,7 +131,7 @@ const QUESTIONS = [
   "of": 17
  },
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "A03",
@@ -152,7 +152,7 @@ const QUESTIONS = [
  "exp": "약정 납입일자부터 30일간 납입최고기간을 두며 그 기간 안의 사고는 보상한다. 최고기간 안에 내지 않으면 최고기간이 끝나는 날 24시부터 해지된다.",
  "ref": "약관 4 공제분담금의 납입방법 1.(3)·(4), 2.(3)",
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "A04",
@@ -173,7 +173,7 @@ const QUESTIONS = [
  "exp": "공제약관은 안 날부터 1월, 계약을 맺은 날부터 6개월이 지나면 해지하지 못한다. 상법은 계약 체결일부터 3년이다.",
  "ref": "상법 제651조 / 약관 19 1.(3)①가.㈂·㈃",
  "rev": 2,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "A05",
@@ -193,7 +193,7 @@ const QUESTIONS = [
  "exp": "위반 사실과 사고 사이에 인과관계가 없다는 점은 조합원이 증명해야 보상받는다.",
  "ref": "약관 19 1.(3)①가·나 / 상법 제655조",
  "rev": 2,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "A06",
@@ -218,7 +218,7 @@ const QUESTIONS = [
   "of": 17
  },
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "A07",
@@ -243,7 +243,7 @@ const QUESTIONS = [
   "of": 17
  },
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "A10",
@@ -22993,7 +22993,9 @@ const QUESTIONS = [
  "ref": "상법 제679조, 제726조의4",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c726%ec%a1%b0%ec%9d%984/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12",
+ "off": 1,
+ "offReason": "2026-12-12 검증: 복제(D190·DS2·D396과 정답 쟁점 동일 — 자동차 양도 낙부통지 10일)"
 },
 {
  "id": "D350",
@@ -23016,7 +23018,7 @@ const QUESTIONS = [
  "ref": "상법 제648조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c648%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "C162",
@@ -23038,7 +23040,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제·무보험차상해공제 지급기준 【사망】 3. 라. 취업가능월수",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "C163",
@@ -23060,7 +23062,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제·무보험차상해공제 지급기준 【사망】 3. 나. 현실소득액의 산정방법",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "E323",
@@ -23081,7 +23083,7 @@ const QUESTIONS = [
  "exp": "순수위험은 손실 대상에 따라 인적 위험(사망·상해·질병 등)·재산 위험(재물의 멸실·훼손)·배상책임 위험으로 나눈다. 시장가격 변동 위험은 이익 가능성도 있는 투기적 위험이다.",
  "ref": "손해사정이론(위험과 보험 — 순수위험의 분류)",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "E324",
@@ -23102,7 +23104,7 @@ const QUESTIONS = [
  "exp": "실제현금가치는 같은 물건을 새로 마련하는 데 드는 재조달가액에서 사용에 따른 감가상각액을 뺀 금액이다. 신가보험은 감가상각을 빼지 않은 재조달가액으로 보상한다.",
  "ref": "손해사정이론(재물보험 손해사정 — 보험가액의 평가)",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "E325",
@@ -23123,7 +23125,7 @@ const QUESTIONS = [
  "exp": "보험수익자는 보험자·보험계약자·피보험자와 함께 인적 요소이다. 물적 요소는 보험의 목적·보험사고·보험기간·보험금액·보험료 등이다.",
  "ref": "손해사정이론(보험계약의 요소 — 인적 요소·물적 요소)",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "E326",
@@ -23168,7 +23170,7 @@ const QUESTIONS = [
  "ref": "상법 제737조, 제739조, 제739조의3",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c739%ec%a1%b0%ec%9d%983/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "D352",
@@ -23191,7 +23193,7 @@ const QUESTIONS = [
  "ref": "상법 제731조, 제732조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c731%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "B121",
@@ -23214,7 +23216,7 @@ const QUESTIONS = [
  "ref": "공제약관 18 공제금의 분담 및 공제조합의 대위 2. (2) ②",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "C164",
@@ -23236,7 +23238,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제·무보험차상해공제 지급기준 【부상】 1. 적극손해",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "E327",
@@ -23257,7 +23259,7 @@ const QUESTIONS = [
  "exp": "같은 건물이라도 소유자·담보권자·임차인처럼 이해관계에 따라 피보험이익이 달라 각각 별개의 보험계약을 맺을 수 있다. 손해보험계약의 목적은 금전으로 산정할 수 있는 이익에 한한다(상법 제668조).",
  "ref": "상법 제668조, 손해사정이론(보험의 목적과 피보험이익)",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "E328",
@@ -23279,7 +23281,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(배상책임보험 손해사정 — 법률상 배상책임), 공제약관 16 공제조합이 보상하지 않는 사항 1. (2) 대인공제Ⅱ ⑤",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "B122",
@@ -23302,7 +23304,7 @@ const QUESTIONS = [
  "ref": "공제약관 11 배상책임 1. (2) ①·②·③",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "D353",
@@ -23324,7 +23326,7 @@ const QUESTIONS = [
  "ref": "상법 제657조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c657%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "D354",
@@ -23346,7 +23348,9 @@ const QUESTIONS = [
  "ref": "상법 제682조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c682%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12",
+ "off": 1,
+ "offReason": "2026-12-12 검증: 복제(E320·D337과 정답 쟁점 동일 — 생계를 같이하는 가족에 대한 대위 제한과 고의 예외, 상법 제682조 제2항)"
 },
 {
  "id": "D355",
@@ -23368,7 +23372,7 @@ const QUESTIONS = [
  "ref": "상법 제733조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c733%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "E329",
@@ -23432,7 +23436,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조",
  "sourceUrl": "https://korea.legal/wiki/%ec%9e%90%eb%8f%99%ec%b0%a8%ec%86%90%ed%95%b4%eb%b0%b0%ec%83%81-%eb%b3%b4%ec%9e%a5%eb%b2%95-%ec%a0%9c3%ec%a1%b0/",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "C165",
@@ -23455,7 +23459,7 @@ const QUESTIONS = [
  "ref": "공제약관 27 대물공제 지급기준 3. 대차료 다. 인정기간",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "C166",
@@ -23477,7 +23481,7 @@ const QUESTIONS = [
  "ref": "공제약관 27 대물공제 지급기준 3. 대차료",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "A100",
@@ -23499,7 +23503,7 @@ const QUESTIONS = [
  "ref": "공제약관 5 공제유효기간",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "A101",
@@ -23512,7 +23516,7 @@ const QUESTIONS = [
  "rel": "2026-11-26",
  "q": "공제약관상 사고발생 시 조합원의 의무에 관한 설명으로 옳지 않은 것은?",
  "opts": [
-  "손해배상청구 소송을 제기하거나 제기당한 때에는 지체 없이 서면으로 알려야 한다.",
+  "손해배상청구 소송을 제기하려 하거나 제기당한 때에는 지체 없이 서면으로 알려야 한다.",
   "피해자의 응급치료나 호송 등 긴급조치는 공제조합의 동의 없이 할 수 있다.",
   "사고에 증인이 있으면 그 성명, 주소, 전화번호를 공제조합에 알려야 한다.",
   "공제계약자동차를 도난당한 경우 공제금을 청구할 때까지만 경찰관서에 신고하면 된다."
@@ -23522,7 +23526,7 @@ const QUESTIONS = [
  "ref": "공제약관 6 조합원 등의 의무사항 3. 사고발생시의 의무",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "B123",
@@ -23544,7 +23548,7 @@ const QUESTIONS = [
  "ref": "공제약관 14 차량공제 1. (3)·(4)·(5), 2. 조합원의 범위",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-21"
+ "verifiedAt": "2026-12-12"
 },
 {
  "id": "D356",
