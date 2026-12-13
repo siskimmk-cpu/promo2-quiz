@@ -1660,7 +1660,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 4,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E11",
@@ -1680,7 +1680,7 @@ const QUESTIONS = [
  "exp": "손실 확률이 너무 높으면 보험료가 지나치게 커져 부보할 수 없다.",
  "ref": "손해사정이론 — 보험가능 위험",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E12",
@@ -1705,7 +1705,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 4,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E13",
@@ -1730,7 +1730,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 4,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E20",
@@ -1755,7 +1755,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 2,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E21",
@@ -9936,7 +9936,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290659&efYd=20261002&chrClsCd=010202&ancYnChk=0",
  "rev": 2,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "F77",
@@ -9960,7 +9960,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c761%ec%a1%b0/",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "F78",
@@ -9985,7 +9985,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.law.go.kr/법령/민법/제756조",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "F79",
@@ -10009,7 +10009,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290659&efYd=20261002&chrClsCd=010202&ancYnChk=0",
  "rev": 2,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "F81",
@@ -10033,7 +10033,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c763%ec%a1%b0/",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "F82",
@@ -10057,7 +10057,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.law.go.kr/법령/민법/제757조",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E81",
@@ -10081,7 +10081,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.nepla.ai/case/대법원/98다7735",
  "rev": 2,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E83",
@@ -10105,7 +10105,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%ED%94%BC%ED%95%B4%EC%9E%90%EC%B8%A1-%EA%B3%BC%EC%8B%A4/",
  "rev": 2,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E84",
@@ -10129,7 +10129,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.nepla.ai/case/대법원/2009다103950",
  "rev": 2,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E85",
@@ -10153,7 +10153,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/92%eb%8b%a46112/",
  "rev": 2,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E86",
@@ -10177,7 +10177,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c763%ec%a1%b0/",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E88",
@@ -10223,7 +10223,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c719%ec%a1%b0/",
  "rev": 2,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D112",
@@ -10249,7 +10249,7 @@ const QUESTIONS = [
  "sourceUrl": "https://korea.legal/wiki/2023%eb%8b%a4228244/",
  "rev": 1,
  "fmtAt": "2026-11-18",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D113",
@@ -10275,7 +10275,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.nepla.ai/case/대법원/97다47255",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D114",
@@ -10300,7 +10300,7 @@ const QUESTIONS = [
  "sourceUrl": "https://korea.legal/wiki/2023%eb%8b%a4280945/",
  "rev": 2,
  "fmtAt": "2026-11-18",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D116",
@@ -10324,7 +10324,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c724%ec%a1%b0/",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "A38",
@@ -10348,7 +10348,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 2,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "B44",
@@ -10372,7 +10372,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "B45",
@@ -10396,7 +10396,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "B47",
@@ -10419,7 +10419,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 2,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "G44",
@@ -10443,7 +10443,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.law.go.kr/법령/대한민국헌법",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "G45",
@@ -10892,7 +10892,7 @@ const QUESTIONS = [
  "ref": "공제약관 29 과실상계 등(과실상계의 방법)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "C50",
@@ -10916,7 +10916,7 @@ const QUESTIONS = [
  "ref": "공제약관 27 대물공제 지급기준(대차료)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "C51",
@@ -10942,7 +10942,7 @@ const QUESTIONS = [
  "ref": "공제약관 27 대물공제 지급기준(수리비용·교환가액)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "C52",
@@ -10965,7 +10965,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 지급기준(간병비)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "C53",
