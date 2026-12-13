@@ -934,7 +934,7 @@ const QUESTIONS = [
  "exp": "수족지 관절 염좌는 14급이다. 척추 염좌는 12급, 뇌진탕은 11급, 단순 고막 파열은 13급이다.",
  "ref": "자배법 시행령 별표1 11~14급",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "C21",
@@ -960,7 +960,7 @@ const QUESTIONS = [
   "of": 17
  },
  "rev": 2,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "C22",
@@ -986,7 +986,7 @@ const QUESTIONS = [
   "of": 17
  },
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D01",
@@ -1012,7 +1012,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D02",
@@ -1037,7 +1037,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D03",
@@ -1063,7 +1063,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D04",
@@ -1088,7 +1088,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 4,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D05",
@@ -1113,7 +1113,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D06",
@@ -1133,7 +1133,7 @@ const QUESTIONS = [
  "exp": "위험변경·증가를 이유로 한 해지는 보험사고 발생 후에도 할 수 있다(제655조).",
  "ref": "상법 제652조·제653조·제655조",
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D07",
@@ -1156,7 +1156,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D10",
@@ -1182,7 +1182,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D11",
@@ -1207,7 +1207,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D12",
@@ -1233,7 +1233,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E01",
@@ -1258,7 +1258,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E02",
@@ -1278,7 +1278,7 @@ const QUESTIONS = [
  "exp": "대위는 이득금지(실손보상) 원칙을 실현하는 제도다. 최대선의 원칙은 고지·은폐 금지·보증으로 구현된다.",
  "ref": "손해사정이론 — 보험의 원칙",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E03",
@@ -1303,7 +1303,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 4,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E04",
@@ -1329,7 +1329,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 2,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E05",
@@ -1354,7 +1354,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E08",
@@ -1379,7 +1379,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D14",
@@ -1405,7 +1405,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D15",
@@ -1430,7 +1430,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D16",
@@ -1455,7 +1455,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D17",
@@ -1475,7 +1475,7 @@ const QUESTIONS = [
  "exp": "보험계약자가 그 타인에게 손해를 배상한 때에는 타인의 권리를 해하지 않는 범위에서 보험금을 청구할 수 있다(제639조 제2항 단서).",
  "ref": "상법 제639조",
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D18",
@@ -1495,7 +1495,7 @@ const QUESTIONS = [
  "exp": "계약자·피보험자·수익자는 사고를 안 때 지체 없이 통지해야 하며, 위반 효과는 증가 손해 불보상이다(제657조).",
  "ref": "상법 제657조",
  "rev": 4,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D19",
@@ -1515,7 +1515,7 @@ const QUESTIONS = [
  "exp": "타인의 사망보험 서면동의는 계약 체결 시까지 얻어야 한다(제731조).",
  "ref": "상법 제731조·제732조·제732조의2",
  "rev": 4,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D20",
@@ -1535,7 +1535,7 @@ const QUESTIONS = [
  "exp": "지정권 행사 전 보험사고가 생기면 피보험자 또는 그 상속인을 보험수익자로 한다(제733조 제4항).",
  "ref": "상법 제733조",
  "rev": 4,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D22",
@@ -1560,7 +1560,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 4,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D24",
@@ -1585,7 +1585,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "D25",
@@ -1610,7 +1610,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 3,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E09",
@@ -1635,7 +1635,7 @@ const QUESTIONS = [
   "of": 10
  },
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-13"
 },
 {
  "id": "E10",
