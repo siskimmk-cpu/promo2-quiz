@@ -10988,7 +10988,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 지급기준(휴업손해)",
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F92",
@@ -11038,7 +11038,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.nepla.ai/wiki/민사/불법행위-부당이득/불법행위-손해배상청구권의-소멸시효-6349gpv349zx",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F96",
@@ -12010,7 +12010,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "C61",
@@ -15014,7 +15014,7 @@ const QUESTIONS = [
  "ref": "민법 제756조, 대법원 2000. 2. 11. 선고 99다47297 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://korea.legal/wiki/99%eb%8b%a447297/",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "D201",
@@ -15084,7 +15084,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조·제4조, 자배법 시행령 제3조 제1항 제2호, 대법원 2020. 1. 30. 선고 2016다267890 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://www.law.go.kr/LSW//precInfoP.do?precSeq=226023",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F179",
@@ -15100,17 +15100,17 @@ const QUESTIONS = [
  "rel": "2026-11-25",
  "q": "근로복지공단의 책임보험자에 대한 대위 범위로 옳은 것은?(판례에 의함)",
  "opts": [
-  "유족급여 범위에서 위자료도 대위한다.",
+  "위자료를 포함한 유족급여 상당액",
   "한도와 관계없이 지급한 급여 전액",
   "사망 책임보험금 한도액 전액",
   "책임보험 한도 내 위자료를 뺀 실제 손해액"
  ],
  "ans": 3,
- "exp": "위자료는 산재 보험급여로 전보되지 않으므로 대위할 수 없다(2017다231119).",
+ "exp": "공단은 책임보험금 한도 내에서 피해자의 손해액 중 위자료를 제외한 부분만 대위한다. 위자료는 산재 보험급여로 전보되지 않기 때문이다(2017다231119).",
  "ref": "자배법 제5조·제10조, 대법원 2017. 10. 12. 선고 2017다231119 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://korea.legal/wiki/2017%eb%8b%a4231119/",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F180",
@@ -15135,7 +15135,9 @@ const QUESTIONS = [
  "ref": "민법 제758조 제1항, 대법원 2024. 2. 15. 선고 2019다208724 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://korea.legal/wiki/2019%eb%8b%a4208724/",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14",
+ "off": 1,
+ "offReason": "2026-12-14 검증: 지엽(비교통 부동산 판례 — 투자신탁 건물 화재의 공작물 점유자 판단, 2019다208724)"
 },
 {
  "id": "E181",
@@ -15160,7 +15162,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(손해액의 산정), 대법원 2021. 10. 14. 선고 2020다277306 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://korea.legal/wiki/2020%eb%8b%a4277306/",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "E182",
@@ -15210,7 +15212,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(과실상계), 민법 제763조·제396조, 대법원 2008. 12. 24. 선고 2008다51649 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://www.nepla.ai/case/대법원/2008다51649",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "D208",
@@ -15260,7 +15262,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 1.(6) 차량공제 ⑫",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "B70",
@@ -15284,7 +15286,7 @@ const QUESTIONS = [
  "ref": "공제약관 13 1.(1), 16 1.(5) 무보험차상해공제 ⑨",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "B72",
@@ -15308,7 +15310,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 1.(6) 차량공제 ⑥·⑧·⑨·⑪",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F183",
@@ -15333,7 +15335,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조, 대법원 1997. 11. 14. 선고 95다37391 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/95다37391",
  "reviewedAt": "2026-11-11",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "D209",
@@ -15358,7 +15360,7 @@ const QUESTIONS = [
  "ref": "상법 제651조, 대법원 2011. 4. 14. 선고 2009다103349, 103356 판결",
  "sourceUrl": "https://korea.legal/wiki/2009%eb%8b%a4103349/",
  "reviewedAt": "2026-11-11",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "G51",
@@ -15381,7 +15383,7 @@ const QUESTIONS = [
  "exp": "예상보다 크게 나쁜 실적은 어닝 쇼크다. 회색 코뿔소는 예견되지만 간과되는 위험이다.",
  "ref": "시사상식 — 경제·IT·정치 용어",
  "reviewedAt": "2026-11-11",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F184",
@@ -15479,7 +15481,7 @@ const QUESTIONS = [
  "ref": "공제약관 19 2.(5) 운휴·(6)",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "A64",
@@ -15502,7 +15504,7 @@ const QUESTIONS = [
  "ref": "공제약관 6 2.(1), 19 1.(3)② 계약 후 알릴 의무 위반에 따른 해지",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "D211",
@@ -23393,7 +23395,7 @@ const QUESTIONS = [
  "exp": "보험가능위험은 손실이 대재해적이지 않아야 한다. 다수가 동시에 손실을 입으면 대수의 법칙에 의한 위험분산이 어렵기 때문이다.",
  "ref": "손해사정이론(보험가능위험의 요건)",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "E330",
@@ -23414,7 +23416,7 @@ const QUESTIONS = [
  "exp": "실제 사고를 기회로 손해를 부풀리는 것은 연성 보험사기이다. 고의 사고 유발이나 허위 사고 조작은 경성 보험사기이다.",
  "ref": "손해사정이론(보험사기의 유형 — 경성·연성)",
  "reviewedAt": "2026-11-21",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F313",
@@ -23571,7 +23573,7 @@ const QUESTIONS = [
  "ref": "대법원 2018. 7. 12. 선고 2017다235647 판결, 상법 제733조",
  "sourceUrl": "https://korea.legal/wiki/2017%eb%8b%a4235647/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "E331",
@@ -23592,7 +23594,7 @@ const QUESTIONS = [
  "exp": "공동보험조항은 보험가액의 약정 비율 이상을 부보하도록 하고, 이에 미달한 경우에만 그 부족 비율만큼 보험금을 줄인다. 약정 비율 이상 부보하면 보험금액 한도에서 손해 전액을 보상한다.",
  "ref": "손해사정이론(재물보험 손해사정이론 — 보험금 결정요소: 공동보험조항·공제조항·타보험조항)",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "C167",
@@ -23614,7 +23616,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제·무보험차상해공제 지급기준 【사망】 3. 마. 호프만 계수",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F315",
@@ -23637,7 +23639,7 @@ const QUESTIONS = [
  "ref": "자배법 시행령 제11조 제1항 제5호, 제11조의2 제1항·제2항",
  "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290659&efYd=20261002&chrClsCd=010202&ancYnChk=0",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F316",
@@ -23659,7 +23661,7 @@ const QUESTIONS = [
  "ref": "자배법 제11조 제1항~제5항, 자배법 시행규칙 제6조",
  "sourceUrl": "https://korea.legal/wiki/%ec%9e%90%eb%8f%99%ec%b0%a8%ec%86%90%ed%95%b4%eb%b0%b0%ec%83%81-%eb%b3%b4%ec%9e%a5%eb%b2%95-%ec%8b%9c%ed%96%89%ea%b7%9c%ec%b9%99-%ec%a0%9c6%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "E332",
@@ -23703,7 +23705,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제·무보험차상해공제 지급기준 【사망】 3. 나. 현실소득액의 산정방법",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F317",
@@ -23725,7 +23727,7 @@ const QUESTIONS = [
  "ref": "자배법 제2조 제1호, 자배법 시행령 제2조",
  "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290659&efYd=20261002&chrClsCd=010202&ancYnChk=0",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "E333",
@@ -23746,7 +23748,7 @@ const QUESTIONS = [
  "exp": "자배법 제3조의 운행자책임은 운행자가 면책요건을 증명하지 못하면 책임을 지는 사실상 무과실책임으로, 피해자가 과실을 증명할 필요가 없다. 사용자책임은 증명책임이 전환된 중간책임, 공작물 소유자 책임은 무과실책임이다.",
  "ref": "손해사정이론(배상책임보험 손해사정이론 — 법률상 배상책임·과실책임 원칙), 민법 제750조·제756조·제758조, 자배법 제3조",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "D357",
@@ -23768,7 +23770,7 @@ const QUESTIONS = [
  "ref": "상법 제646조, 제646조의2 제1항~제3항",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c646%ec%a1%b0%ec%9d%982/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "D358",
@@ -23790,7 +23792,7 @@ const QUESTIONS = [
  "ref": "상법 제649조 제2항·제3항",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c649%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "E335",
@@ -23811,7 +23813,7 @@ const QUESTIONS = [
  "exp": "수지상등의 원칙은 보험단체 전체로 보아 보험자가 받는 순보험료 총액과 지급하는 보험금 총액이 같아지도록 해야 한다는 원칙이다. 급부·반대급부 균등의 원칙은 개별 계약자의 보험료가 위험률에 보험금을 곱한 금액과 같아야 한다는 원칙이다.",
  "ref": "손해사정이론(보험제도 기초이론 — 보험의 기본원리: 수지상등·급부반대급부 균등)",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "D359",
