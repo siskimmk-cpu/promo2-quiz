@@ -23835,7 +23835,7 @@ const QUESTIONS = [
  "ref": "상법 제672조 제1항·제2항",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c672%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "D360",
@@ -23857,7 +23857,7 @@ const QUESTIONS = [
  "ref": "상법 제729조 단서, 제732조의2, 제737조, 제739조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c739%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F318",
@@ -23879,7 +23879,7 @@ const QUESTIONS = [
  "ref": "자배법 제5조, 자배법 시행령 제3조 제3항·제4조·제5조",
  "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290659&efYd=20261002&chrClsCd=010202&ancYnChk=0",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F319",
@@ -23902,7 +23902,7 @@ const QUESTIONS = [
  "ref": "자배법 제2조 제3호·제4호",
  "sourceUrl": "https://korea.legal/wiki/%ec%9e%90%eb%8f%99%ec%b0%a8%ec%86%90%ed%95%b4%eb%b0%b0%ec%83%81-%eb%b3%b4%ec%9e%a5%eb%b2%95-%ec%a0%9c2%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F321",
@@ -23924,7 +23924,7 @@ const QUESTIONS = [
  "ref": "민법 제760조 제1항~제3항",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c760%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "D361",
@@ -23947,7 +23947,7 @@ const QUESTIONS = [
  "ref": "상법 제653조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c653%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "D362",
@@ -23969,7 +23969,7 @@ const QUESTIONS = [
  "ref": "상법 제657조, 제723조 제1항·제2항",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c723%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "E336",
@@ -23990,7 +23990,7 @@ const QUESTIONS = [
  "exp": "사회·경제 구조나 기술의 변화로 생기는 위험은 동태적 위험이다. 정태적 위험은 사회·경제가 변하지 않아도 자연재해·개인 과실 등으로 생기는 위험이다.",
  "ref": "손해사정이론(위험과 보험 — 위험의 분류: 순수·투기, 근본·특정, 동태·정태)",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "E337",
@@ -24011,7 +24011,7 @@ const QUESTIONS = [
  "exp": "보험사고는 우연성(불확정성)·가능성·보험기간 내 발생 등이 요건이다. 계약 당시 이미 발생했거나 발생할 수 없는 것이면 원칙적으로 계약은 무효다(상법 제644조).",
  "ref": "손해사정이론(보험사고 — 보험사고의 요건), 상법 제644조",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "C169",
@@ -24033,7 +24033,7 @@ const QUESTIONS = [
  "ref": "공제약관 27 대물공제 지급기준 4. 휴차료",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "C170",
@@ -24055,7 +24055,7 @@ const QUESTIONS = [
  "ref": "공제약관 27 대물공제 지급기준 1. 수리비용·2. 교환가액",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "D363",
@@ -24069,7 +24069,7 @@ const QUESTIONS = [
  "opts": [
   "보험계약자",
   "보험계약자의 상속인",
-  "피보험자 또는 그 상속인",
+  "피보험자 또는 보험수익자의 상속인",
   "보험자가 지정하는 자"
  ],
  "ans": 2,
@@ -24077,7 +24077,7 @@ const QUESTIONS = [
  "ref": "상법 제733조 제2항~제4항",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c733%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F323",
@@ -24099,7 +24099,7 @@ const QUESTIONS = [
  "ref": "자배법 제29조 제1항",
  "sourceUrl": "https://korea.legal/wiki/%ec%9e%90%eb%8f%99%ec%b0%a8%ec%86%90%ed%95%b4%eb%b0%b0%ec%83%81-%eb%b3%b4%ec%9e%a5%eb%b2%95-%ec%a0%9c29%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "E338",
@@ -24163,7 +24163,7 @@ const QUESTIONS = [
  "ref": "상법 제663조, 보험계약법 통칙(보험계약법의 특성)",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c663%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "D365",
@@ -24207,7 +24207,7 @@ const QUESTIONS = [
  "ref": "공제약관 11 배상책임 1. 보상내용 (1)·(2)①",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F324",
@@ -24229,7 +24229,7 @@ const QUESTIONS = [
  "ref": "민법 제762조",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c762%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "B126",
@@ -24251,7 +24251,7 @@ const QUESTIONS = [
  "ref": "공제약관 14 차량공제 1. (2)③·(4)·(5)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "C171",
@@ -24273,7 +24273,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제 지급기준 【부상】 1. 적극손해 나. 치료관계비",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "E340",
@@ -24295,7 +24295,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(손해의 개념), 대법원 1992. 6. 23. 선고 91다33070 전원합의체 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/91다33070",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "E341",
@@ -24401,7 +24401,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(배상책임 — 손해의 분류), 대법원 1992. 6. 23. 선고 91다33070 전원합의체 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/91다33070",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "E346",
@@ -24444,7 +24444,7 @@ const QUESTIONS = [
  "ref": "민법 제758조 제2항·제3항",
  "sourceUrl": "https://korea.legal/wiki/민법-제758조/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "D366",
@@ -24487,7 +24487,7 @@ const QUESTIONS = [
  "ref": "상법 제680조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c680%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "B127",
@@ -24509,7 +24509,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 면책사항 1. (3) 대물공제 ⑨·⑩",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "C172",
@@ -24531,7 +24531,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제 지급기준 【부상】 3. 휴업손해 나·다",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F326",
@@ -24554,7 +24554,7 @@ const QUESTIONS = [
  "ref": "민법 제763조·제396조, 판례(대법원 1993. 5. 25. 선고 92다54753 판결, 대법원 1997. 11. 14. 선고 97다35344 판결)",
  "sourceUrl": "https://korea.legal/wiki/97%eb%8b%a435344/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F327",
@@ -24579,7 +24579,7 @@ const QUESTIONS = [
  "ref": "자배법 시행령 제3조 제1항 제2호·별표1 상해 구분별 한도금액(공제약관 붙임)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F328",
@@ -24604,7 +24604,7 @@ const QUESTIONS = [
  "ref": "자배법 시행령 제3조 제1항 제3호·별표2 후유장애의 구분과 한도금액(공제약관 붙임)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "F329",
@@ -24628,7 +24628,7 @@ const QUESTIONS = [
  "ref": "민법 제757조, 제756조(구체적 지휘·감독을 한 도급인의 사용자책임 — 판례)",
  "sourceUrl": "https://korea.legal/wiki/%eb%af%bc%eb%b2%95-%ec%a0%9c757%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "A102",
@@ -24651,7 +24651,7 @@ const QUESTIONS = [
  "ref": "공제약관 20 공제계약의 승계 1. (1)~(4)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "B128",
@@ -24674,7 +24674,7 @@ const QUESTIONS = [
  "ref": "공제약관 12 자손공제 2. 조합원의 범위",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-14"
 },
 {
  "id": "B129",
