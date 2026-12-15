@@ -2469,7 +2469,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "updated": "2026-11-06",
  "rev": 3,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "CS4",
@@ -2568,7 +2568,7 @@ const QUESTIONS = [
  },
  "rev": 2,
  "sourceUrl": "https://law.go.kr/precInfoP.do?precSeq=117763",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "DS2",
@@ -4013,7 +4013,7 @@ const QUESTIONS = [
  "ref": "자배법 시행령·자동차보험 표준약관 개정(2026.9.10. 시행) / 전국개인택시공제조합 공지 / 이투데이·비즈워치 보도",
  "sourceUrl": "https://biz.sbs.co.kr/amp/article/20000332265",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "C24",
@@ -4720,7 +4720,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "updated": "2026-11-06",
  "rev": 3,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "D36",
@@ -5480,7 +5480,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "updated": "2026-11-06",
  "rev": 3,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "D51",
@@ -6537,7 +6537,7 @@ const QUESTIONS = [
  "q": "생명보험에 관한 현행 상법 규정으로 옳지 않은 것은?",
  "opts": [
   "사망·생존에 관한 사고 시 보험금을 지급한다.",
-  "손해보험이므로 일부보험 규정이 적용된다.",
+  "보험가액이 인정되어 일부보험 규정이 적용된다.",
   "보험금은 약정에 따라 분할 지급할 수 있다.",
   "보험계약자는 보험수익자를 지정하거나 변경할 수 있다."
  ],
@@ -6552,7 +6552,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://m.cafe.daum.net/insuranceprofit/Bo3P/215?listURI=%2Finsuranceprofit%2FBo3P",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "D69",
@@ -7233,7 +7233,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "updated": "2026-11-06",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "E64",
@@ -7667,7 +7667,7 @@ const QUESTIONS = [
  "ref": "상법 제724조 / 대법원 2006다43330·2003다6774",
  "sourceUrl": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=84909",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "rel": "2026-11-06",
@@ -7740,7 +7740,7 @@ const QUESTIONS = [
  "exp": "출고 후 5년 이하 자동차의 수리비가 사고 직전 가액의 20%를 초과하면 1년 이하 20%, 1~2년 15%, 2~5년 10%를 지급한다.",
  "ref": "공제약관 2025. 8. 12. 개정 27 대물공제 지급기준 6. 자동차시세 하락손해",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "rel": "2026-11-06",
@@ -7757,14 +7757,14 @@ const QUESTIONS = [
  "opts": [
   "수리비가 사고 직전 가액을 넘어 폐차 시 지급한다.",
   "피해물의 신품 가격을 기준으로 한다.",
-  "원상회복이 불가능해도 지급한다.",
+  "원상회복이 불가능한 경우에 지급한다.",
   "동종 대용품 취득 비용을 인정할 수 있다."
  ],
  "ans": 1,
  "exp": "교환가액은 사고 직전 피해물 가액을 기준으로 한다.",
  "ref": "공제약관 2025. 8. 12. 개정 27 대물공제 지급기준 2. 교환가액",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "rel": "2026-11-06",
@@ -7817,7 +7817,7 @@ const QUESTIONS = [
  "exp": "원상복구 기간(30일 한도)이며 합의 지연 등으로 늘어난 기간은 제외한다.",
  "ref": "공제약관 2025. 8. 12. 개정 27 대물공제 지급기준 5. 영업손실",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "rel": "2026-11-06",
@@ -7841,7 +7841,7 @@ const QUESTIONS = [
  "exp": "군 복무해당자도 현역병 보수가 아니라 일용근로자 임금을 인정한다.",
  "ref": "공제약관 2025. 8. 12. 개정 26 대인공제 지급기준 (사망) 현실소득액 (2)~(4)",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "rel": "2026-11-06",
@@ -7867,7 +7867,7 @@ const QUESTIONS = [
  "exp": "가족생계비는 1일 2만 원(입원 60일 한도, 복역 시 복역기간), 방어비용은 구속 시 정액 100만 원이다.",
  "ref": "공제약관 2025. 8. 12. 개정 28 자손공제 지급기준 4) / 보통약관 자손공제 (2)④",
  "rev": 3,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "rel": "2026-11-06",
@@ -7891,7 +7891,7 @@ const QUESTIONS = [
  "exp": "자력 이동이 불가하여 정비공장 등까지 운반하거나 임시수리한 필요타당한 비용을 지급한다.",
  "ref": "공제약관 2025. 8. 12. 개정 27 대물공제 지급기준 7. 견인비용",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "rel": "2026-11-06",
@@ -7916,7 +7916,7 @@ const QUESTIONS = [
  "exp": "인명보호장구는 1인당 200만 원 한도로 실손 보상하고, 의류·휴대품, 분실·도난 소지품, 적재 물품은 보상하지 않는다.",
  "ref": "공제약관 2025. 8. 12. 개정 보통약관 대물공제 보상하지 않는 손해 ⑨~⑪",
  "rev": 3,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "rel": "2026-11-06",
@@ -7940,7 +7940,7 @@ const QUESTIONS = [
  "exp": "경찰 신고 후 30일이 지나야 청구하고, 그 후 회수되면 조합원 의사에 따른다.",
  "ref": "공제약관 2025. 8. 12. 개정 17 공제금 또는 손해배상의 청구 1.(1) 차량공제",
  "rev": 4,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "rel": "2026-11-06",
@@ -8175,7 +8175,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "A37",
@@ -8199,7 +8199,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "C45",
@@ -8223,7 +8223,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "C46",
@@ -8246,7 +8246,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "D106",
@@ -8615,7 +8615,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.law.go.kr/법령/자동차손해배상보장법",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "FN02",
@@ -8639,7 +8639,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.law.go.kr/법령/자동차손해배상보장법",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "FN05",
@@ -8688,7 +8688,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.law.go.kr/법령/자동차손해배상보장법",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "FN12",
@@ -8712,7 +8712,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.law.go.kr/법령/자동차손해배상보장법",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "FN13",
@@ -8736,7 +8736,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.law.go.kr/법령/자동차손해배상보장법",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "FN14",
@@ -24697,7 +24697,7 @@ const QUESTIONS = [
  "ref": "공제약관 14 차량공제 1. (2)①가·③, (4), (5)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "D368",
@@ -24720,7 +24720,7 @@ const QUESTIONS = [
  "ref": "상법 제682조, 제729조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c729%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "D369",
@@ -24743,7 +24743,7 @@ const QUESTIONS = [
  "ref": "상법 제722조, 제723조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c723%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "D370",
@@ -24766,7 +24766,7 @@ const QUESTIONS = [
  "ref": "상법 제732조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c732%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "E347",
@@ -24874,7 +24874,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(재물보험 손해사정이론 — 일부보험과 비례보상), 상법 제674조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c674%ec%a1%b0/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-22"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "E352",
