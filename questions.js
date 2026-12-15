@@ -8785,7 +8785,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.law.go.kr/법령/자동차손해배상보장법",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "FN22",
@@ -8809,7 +8809,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.law.go.kr/법령/자동차손해배상보장법",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "FN23",
@@ -8827,13 +8827,13 @@ const QUESTIONS = [
   "양수인이 새 계약을 맺어도 신청기간 끝까지 승계된다."
  ],
  "ans": 3,
- "exp": "양수인이 새 책임보험 계약을 체결하면 그 계약의 효력 발생 전날까지만 승계된다.",
+ "exp": "이전등록 신청기간이 끝나기 전에 양수인이 새 책임보험 계약을 체결하면 그 계약 체결일까지만 승계된다(제26조 제1항).",
  "ref": "자배법 제26조",
  "rel": "2026-11-11",
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.law.go.kr/법령/자동차손해배상보장법",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "DN01",
@@ -8857,7 +8857,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.law.go.kr/법령/상법",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "DN04",
@@ -8881,7 +8881,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.law.go.kr/법령/상법",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "DN07",
@@ -8905,7 +8905,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.law.go.kr/법령/상법",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "DN10",
@@ -8929,7 +8929,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.law.go.kr/법령/상법",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "DN11",
@@ -8980,7 +8980,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=625287",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "DN15",
@@ -9005,7 +9005,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.nepla.ai/case/대법원/94다200",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "DN17",
@@ -9030,7 +9030,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.nepla.ai/case/대법원/2014다204178",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "DN18",
@@ -9055,7 +9055,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.nepla.ai/case/대법원/94다60615",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "DN19",
@@ -9080,7 +9080,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.nepla.ai/case/대법원/2000다25002",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "EN01",
@@ -9523,7 +9523,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "AN03",
@@ -9541,13 +9541,13 @@ const QUESTIONS = [
   "범죄행위 사고 – 3점"
  ],
  "ans": 2,
- "exp": "주취한계 미만 음주 사고는 3점 항목이 아니다.",
+ "exp": "주취한계 미만 사고와 중대법규 위반 사고는 1점이다. 주취한계 이상·약물중독·무면허, 조치의무 위반, 범죄행위 사고는 3점이다.",
  "ref": "공제약관(2025. 8. 12.) 8 사고원인별 점수",
  "rel": "2026-11-08",
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "AN04",
@@ -9571,7 +9571,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "AN05",
@@ -9595,7 +9595,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "AN06",
@@ -9619,7 +9619,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "AN07",
@@ -9643,7 +9643,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "AN09",
@@ -9667,7 +9667,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "BN01",
@@ -9691,7 +9691,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "BN02",
@@ -9716,7 +9716,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "BN03",
@@ -9741,7 +9741,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "BN05",
@@ -9765,7 +9765,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "CN01",
@@ -9789,7 +9789,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "CN02",
@@ -9813,7 +9813,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "CN03",
@@ -9838,7 +9838,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "CN04",
@@ -9862,7 +9862,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "CN05",
@@ -9887,7 +9887,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "CN06",
@@ -9912,7 +9912,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-06",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "rev": 1,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "F76",
@@ -11013,7 +11013,7 @@ const QUESTIONS = [
  "reviewedAt": "2026-11-07",
  "sourceUrl": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290659&efYd=20261002&chrClsCd=010202&ancYnChk=0",
  "rev": 2,
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-15"
 },
 {
  "id": "F94",
