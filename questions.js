@@ -32885,7 +32885,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "A114",
+ "id": "A114", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "A",
  "style": "기출형",
  "tags": [
@@ -32907,7 +32907,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "A115",
+ "id": "A115", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "A",
  "style": "기출형",
  "tags": [
@@ -32930,7 +32930,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "B165",
+ "id": "B165", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "B",
  "style": "기출형",
  "tags": [
@@ -32953,7 +32953,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "B166",
+ "id": "B166", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "B",
  "style": "기출형",
  "tags": [
@@ -32976,7 +32976,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "B167",
+ "id": "B167", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "B",
  "style": "기출형",
  "tags": [
@@ -32999,7 +32999,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "C194",
+ "id": "C194", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "C",
  "style": "기출형",
  "tags": [
@@ -33021,7 +33021,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "C195",
+ "id": "C195", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "C",
  "style": "기출형",
  "tags": [
@@ -33043,7 +33043,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "C196",
+ "id": "C196", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "C",
  "style": "기출형",
  "tags": [
@@ -33066,7 +33066,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "F427",
+ "id": "F427", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "F",
  "style": "기출형",
  "tags": [
@@ -33088,7 +33088,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "F428",
+ "id": "F428", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "F",
  "style": "기출형",
  "tags": [
@@ -33110,7 +33110,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "D435",
+ "id": "D435", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "D",
  "style": "기출형",
  "tags": [
@@ -33132,7 +33132,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "D436",
+ "id": "D436", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "D",
  "style": "기출형",
  "tags": [
@@ -33154,7 +33154,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "E446",
+ "id": "E446", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "E",
  "style": "기출형",
  "tags": [
@@ -33177,7 +33177,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "E447",
+ "id": "E447", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "E",
  "style": "기출형",
  "tags": [
@@ -33199,7 +33199,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-04"
 },
 {
- "id": "G79",
+ "id": "G79", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "G",
  "style": "기출형",
  "tags": [
@@ -33290,7 +33290,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "F429",
+ "id": "F429", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "F",
  "tags": [
   "판례",
@@ -33313,7 +33313,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "F430",
+ "id": "F430", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "F",
  "tags": [
   "시행령",
@@ -33336,7 +33336,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "F431",
+ "id": "F431", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "F",
  "tags": [
   "판례",
@@ -33357,7 +33357,7 @@ const QUESTIONS = [
  "verifiedAt": "2026-12-05"
 },
 {
- "id": "F432",
+ "id": "F432", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "F",
  "style": "기출형",
  "reviewedAt": "2026-12-05",
@@ -33382,7 +33382,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "F433",
+ "id": "F433", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "F",
  "tags": [
   "판례",
@@ -33405,7 +33405,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "D438",
+ "id": "D438", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "D",
  "tags": [
   "상법",
@@ -33428,7 +33428,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "D439",
+ "id": "D439", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "D",
  "tags": [
   "상법",
@@ -33450,7 +33450,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "D440",
+ "id": "D440", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "D",
  "tags": [
   "상법",
@@ -33473,7 +33473,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "D441",
+ "id": "D441", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "D",
  "tags": [
   "상법",
@@ -33495,7 +33495,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "D442",
+ "id": "D442", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "D",
  "tags": [
   "상법",
@@ -33517,7 +33517,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "E448",
+ "id": "E448", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "E",
  "tags": [
   "위험관리"
@@ -33538,7 +33538,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "E449",
+ "id": "E449", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "E",
  "tags": [
   "판례",
@@ -33560,7 +33560,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "E450",
+ "id": "E450", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "E",
  "tags": [
   "판례",
@@ -33582,7 +33582,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "E451",
+ "id": "E451", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "E",
  "tags": [
   "피보험이익"
@@ -33603,7 +33603,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "E452",
+ "id": "E452", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "E",
  "tags": [
   "보험자대위"
@@ -33624,7 +33624,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "F434",
+ "id": "F434", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "F",
  "tags": [
   "조문",
@@ -33646,7 +33646,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "F435",
+ "id": "F435", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "F",
  "tags": [
   "조문",
@@ -33668,7 +33668,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "F436",
+ "id": "F436", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "F",
  "tags": [
   "판례",
@@ -33691,7 +33691,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "D443",
+ "id": "D443", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "D",
  "tags": [
   "상법",
@@ -33737,7 +33737,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "D445",
+ "id": "D445", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "D",
  "tags": [
   "상법",
@@ -33759,7 +33759,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "E453",
+ "id": "E453", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "E",
  "tags": [
   "위험관리"
@@ -33780,7 +33780,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "E454",
+ "id": "E454", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "E",
  "tags": [
   "손해배상 방법",
@@ -33802,7 +33802,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "E455",
+ "id": "E455", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "E",
  "tags": [
   "위험의 분류"
@@ -33823,7 +33823,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "B168",
+ "id": "B168", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "B",
  "tags": [
   "면책",
@@ -33846,7 +33846,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "C197",
+ "id": "C197", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "C",
  "tags": [
   "부상",
@@ -33869,7 +33869,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "C198",
+ "id": "C198", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "C",
  "tags": [
   "후유장애",
@@ -33892,7 +33892,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "F437",
+ "id": "F437", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "F",
  "tags": [
   "조문",
@@ -33916,7 +33916,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "F438",
+ "id": "F438", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "F",
  "tags": [
   "판례",
@@ -33938,7 +33938,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "D446",
+ "id": "D446", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "D",
  "tags": [
   "소멸시효",
@@ -33960,7 +33960,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "D447",
+ "id": "D447", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "D",
  "tags": [
   "상법",
@@ -33982,7 +33982,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "D448",
+ "id": "D448", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "D",
  "tags": [
   "상법",
@@ -34004,7 +34004,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "E456",
+ "id": "E456", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "E",
  "tags": [
   "위험관리"
@@ -34025,7 +34025,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "E457",
+ "id": "E457", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "E",
  "tags": [
   "손해배상자의 대위"
@@ -34046,7 +34046,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "E458",
+ "id": "E458", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "E",
  "tags": [
   "중간이자 공제"
@@ -34067,7 +34067,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "E459",
+ "id": "E459", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "E",
  "tags": [
   "위험의 측정"
@@ -34088,7 +34088,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "B169",
+ "id": "B169", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "B",
  "tags": [
   "대물공제",
@@ -34112,7 +34112,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "B170",
+ "id": "B170", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "B",
  "tags": [
   "고의",
@@ -34135,7 +34135,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "C199",
+ "id": "C199", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "C",
  "tags": [
   "사망",
@@ -34158,7 +34158,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "C200",
+ "id": "C200", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "C",
  "tags": [
   "외국인",
@@ -34181,7 +34181,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-05",
- "id": "G80",
+ "id": "G80", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "G",
  "tags": [
   "교통상식"
@@ -34202,7 +34202,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-06",
- "id": "F439",
+ "id": "F439", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "F",
  "tags": [
   "시행령",
@@ -34227,7 +34227,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-06",
- "id": "F440",
+ "id": "F440", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "F",
  "tags": [
   "판례",
@@ -34251,7 +34251,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-06",
- "id": "D449",
+ "id": "D449", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "D",
  "tags": [
   "상법",
@@ -34274,7 +34274,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-06",
- "id": "B171",
+ "id": "B171", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "B",
  "tags": [
   "고의",
@@ -34324,7 +34324,7 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "reviewedAt": "2026-12-09",
- "id": "D450",
+ "id": "D450", "off": 1, "offReason": "2026-12-15 사용자 지시: 새 문제 공개 중단(요약본 학습으로 전환)",
  "sec": "D",
  "tags": [
   "상법",

@@ -211,6 +211,7 @@ const ACTS={
   yes:b=>{ const x=YESX&&YESX.sets.find(t=>t.id===b.dataset.id); if(!x) return; const ids=x.ids.filter(id=>byId[id]); const nx=ids.filter(id=>!store.ans[id]); start(nx.length?nx:ids.slice(),'예상문제지 · '+x.name,'practice'); },
   g8:()=>{ if(!G8X) return; const ids=G8X.ids.filter(id=>byId[id]); const nx=ids.filter(id=>!store.ans[id]); start(nx.length?nx:ids.slice(),'기출문제(경상환자 8주초과)','practice'); },
   g8wrong:()=>{ if(!G8X) return; const ids=G8X.ids.filter(id=>store.ans[id]&&!store.ans[id].ok); if(ids.length) start(shuffle(ids),'경상환자 8주초과 · 틀린 문제','practice',{mix:true,loop:true}); },
+  sumbook:b=>{ const st=bkSt(); st.open=null; st.sm=1; if(b&&b.dataset&&b.dataset.sub) st.sub=b.dataset.sub; save(); go('book'); },
   yeswrong:()=>{ const ids=yesIds().filter(id=>store.ans[id]&&!store.ans[id].ok); if(ids.length) start(shuffle(ids),'예상문제지 · 틀린 문제','practice',{mix:true,loop:true}); },
   pastgo:()=>{ const ids=pastIds(), nx=ids.filter(id=>!store.ans[id]); start(nx.length?nx:shuffle(ids),'사내 기출','practice',nx.length?{}:{mix:true}); },
   pastwrong:()=>{ const ids=pastIds().filter(id=>store.ans[id]&&!store.ans[id].ok); if(ids.length) start(shuffle(ids),'틀린 기출','practice',{mix:true,loop:true}); },
@@ -241,7 +242,7 @@ function home(){
       :allDone?`<button class="cta warm" data-act="newround">다 풀었어요! 보기 섞어서 ${store.round+1}회독</button>`
       :`<button class="cta" data-act="go">안 푼 문제 풀기 · ${st.newIds.length}문제</button>`}</section>`;
   h+=practiceBlock();
-  h+=freshCard()+releaseStatus();
+  h+=sumCard()+freshCard()+releaseStatus();
   const tn=(store.log[today()]||{n:0}).n, due=dueIds().length, stk=streak();
   h+=`<div class="label">오늘의 학습${stk?`<small class="streak">${ico('flame')} ${stk}일 연속</small>`:''}</div><div class="daily anim"><div class="goal"><div class="ring" style="--p:${Math.min(100,tn/store.goal*100)}"><b>${tn}</b><span>/${store.goal}</span></div><div class="gtx"><b>${tn>=store.goal?'오늘 목표 달성! 🎉':`목표까지 ${store.goal-tn}문제`}</b><span>틀리면 1일 뒤 → 맞히면 3일 뒤 → 7일 뒤 복습</span></div></div><button class="cta ${due?'':'ghost'}" data-act="review" ${due?'':'disabled'}>${due?`오늘의 복습 ${due}문제`:'오늘 복습할 문제가 없어요'}</button></div>`;
   h+=`<div class="label">빠르게 풀기</div>`+quickGrid(st);
@@ -671,6 +672,12 @@ function hotCard(){
   const pct=Math.round(done/HOT_IDS.length*100);
   return `<div class="label">손해사정사 빈출 쟁점<small>손해사정사 1차 기출에 자주 나온 주제</small></div><button class="hotc anim" data-act="hot"><span class="hc-top"><span class="hc-ic">🔥</span><span class="hc-tx"><b>빈출 ${HOT_IDS.length}문제</b><small>${done?`${done}문제 풀었어요 · 정답 ${ok}개`:'자주 나오는 쟁점부터 잡아요'}</small></span><span class="hc-go">${done>=HOT_IDS.length?'다시':'풀기'} ›</span></span><span class="hc-bar"><i style="width:${pct}%"></i></span></button>`;
 }
+// 2026. 12. 15. 사용자 지시: 새 문제 공개 중단 → 시험 전까지 과목별 요약본(교재의 핵심·숫자·함정·판례·표만 모은 것)으로 정리
+function sumCard(){
+  const bk=(typeof BOOK!=='undefined'?BOOK:[]).filter(b=>!SCOPE||SUBJECTS.some(s=>s.id===b.sub)); // BK는 아래에서 정의돼 홈 첫 렌더 땐 아직 못 씀
+  if(!bk.length) return '';
+  return `<div class="label">과목별 요약본<small>시험 전 마지막 정리 · 핵심·숫자·함정·판례만</small></div><section class="pastc anim"><span class="pc-top"><span class="pc-ic">📒</span><span class="pc-tx"><b>과목별 요약본</b><small>${bk.map(b=>esc(sname(b.name))).join(' · ')}${G8X?' · 경상환자 8주':''}</small></span></span><span class="pc-btns">${bk.map(b=>`<button class="pc-b" data-act="sumbook" data-sub="${b.sub}">${b.ic} ${esc(sname(b.name))}</button>`).join('')}${G8X?`<a class="pc-b" href="pdf/g8_sum.pdf" target="_blank" rel="noopener">🩹 경상환자 8주 요약</a>`:''}</span></section>`;
+}
 function freshCard(){
   if(!FRESH_IDS.length) return '';
   const done=FRESH_IDS.filter(id=>store.ans[id]).length, all=done>=FRESH_IDS.length;
@@ -678,7 +685,7 @@ function freshCard(){
 }
 function releaseSummary(){
   const next=ALL_QUESTIONS.filter(q=>q.rel&&q.rel>REL_DAY).map(q=>q.rel).sort()[0];
-  return `오늘 공개 ${FRESH_IDS.length}개 · ${next?`다음 공개 ${next.slice(5).replace('-','.')} 오전 9시`:'다음 공개분 준비 중'}`;
+  return `오늘 공개 ${FRESH_IDS.length}개 · ${next?`다음 공개 ${next.slice(5).replace('-','.')} 오전 9시`:'새 문제 공개는 끝났어요 · 요약본으로 정리하세요'}`;
 }
 function releaseStatus(){
   const build=String(window.BUILD||'');
@@ -1279,11 +1286,14 @@ function bookView(){
   if(bms.length||hls.length) h+=`<div class="bk-quick anim">${bms.length?`<button data-bkl="bm">${ico('bmk')}<b>북마크</b><small>${bms.length}절</small></button>`:''}${hls.length?`<button data-bkl="hl">${ico('pen')}<b>형광펜 모아보기</b><small>${hls.reduce((a,c)=>a+st.hl[c.id].length,0)}곳</small></button>`:''}</div>`;
   h+=`<div class="bk-shelf anim" role="tablist">${BK.map(b=>{const n=b.ch.length,r=b.ch.filter(c=>st.read[c.id]).length;return `<button role="tab" class="s-${b.sub}" aria-selected="${b.sub===cur}" data-bks="${b.sub}"><span class="bk-cover s-${b.sub}"><b>${b.ic}</b><i style="--p:${n?r/n*100:0}%"></i></span><b>${esc(sname(b.name).replace('자동차공제약관','공제약관'))}</b><small>${r}/${n}절</small></button>`;}).join('')}</div>`;
   const B=BK.find(b=>b.sub===cur);
-  if(B){ h+=`<p class="bk-desc">${esc(B.desc)} · 전체 약 ${B.ch.reduce((a,c)=>a+bkMin(c),0)}분</p><div class="list anim bk-toc">`+B.ch.map((c,i)=>{const done=st.read[c.id], n=bkRel(c).length;
+  h+=`<div class="bk-seg anim" role="tablist"><button role="tab" aria-selected="${!st.sm}" data-bksm="0">목차</button><button role="tab" aria-selected="${!!st.sm}" data-bksm="1">📒 요약본</button></div>`;
+  if(B&&st.sm){ h+=`<p class="bk-desc">핵심·숫자·함정·판례·표만 모았어요. 제목을 누르면 그 절 전체를 읽어요.${SCOPE?'':` · <a href="pdf/sum_${B.sub}.pdf" target="_blank" rel="noopener">PDF</a>`}</p><div class="bk-sumall anim">`+B.ch.map((c,i)=>`<section class="bk-art s-${B.sub}" style="padding:14px 16px;margin:0 0 12px"><button class="linkbtn" data-bk="${c.id}" style="text-align:left;padding:0"><h2 class="bk-h" style="font-size:18px;margin:0 0 6px">${i+1}. ${esc(c.t)}</h2></button><div class="bk-sum"><i>한 줄 요약</i><p>${bkInline(c.s)}</p></div>${c.b.map((r,j)=>'htkwfnj'.includes(r[0])?bkBlock(r,j,[]):'').join('')}<p class="bk-ref">근거 · ${esc(c.r)}</p></section>`).join('')+`</div>`; }
+  else if(B){ h+=`<p class="bk-desc">${esc(B.desc)} · 전체 약 ${B.ch.reduce((a,c)=>a+bkMin(c),0)}분</p><div class="list anim bk-toc">`+B.ch.map((c,i)=>{const done=st.read[c.id], n=bkRel(c).length;
     return `<button class="row" data-bk="${c.id}"><span class="bk-no ${done?'on':''}">${done?'✓':i+1}</span><span class="tx"><span class="nm">${esc(c.t)}${st.bm[c.id]?' <i class="bk-bmi">🔖</i>':''}</span><span class="meta">${esc(c.s)}</span><span class="bk-tags"><em>약 ${bkMin(c)}분</em>${n?`<em class="q">관련 문제 ${n}개</em>`:''}${(st.hl[c.id]||[]).length?`<em class="h">형광펜 ${st.hl[c.id].length}</em>`:''}</span></span>${ico('chev','chev')}</button>`;}).join('')+`</div>`; }
   h+=`<p class="bk-foot">근거: 공제약관(2025. 8. 12.) · 자배법·시행령(2026. 9. 15.) · 상법 제4편 · 민법 · 대법원 판례. 시험 직전엔 원문 조항도 한 번씩 확인하세요.</p>`;
   app.innerHTML=h;
   app.querySelectorAll('[data-bks]').forEach(b=>b.onclick=()=>{ bkSt().sub=b.dataset.bks; save(); bookView(); });
+  app.querySelectorAll('[data-bksm]').forEach(b=>b.onclick=()=>{ bkSt().sm=b.dataset.bksm==='1'?1:0; save(); bookView(); });
   app.querySelectorAll('[data-bk]').forEach(b=>b.onclick=()=>bkOpen(b.dataset.bk));
   app.querySelectorAll('[data-bkl]').forEach(b=>b.onclick=()=>bkCollect(b.dataset.bkl));
   const inp=$('#bkS'), out=$('#bkSR');
