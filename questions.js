@@ -14073,7 +14073,7 @@ const QUESTIONS = [
  "ref": "공제약관 13 무보험차상해공제 1.(2)①③",
  "reviewedAt": "2026-11-09",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "B63",
@@ -15408,7 +15408,7 @@ const QUESTIONS = [
  "ref": "민법 제763조·제396조, 대법원 2014. 11. 27. 선고 2011다68357 판결",
  "sourceUrl": "https://korea.legal/wiki/2011%eb%8b%a468357/",
  "reviewedAt": "2026-11-11",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "E186",
@@ -15433,7 +15433,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(기왕증 기여도), 대법원 1996. 9. 10. 선고 94다59677 판결",
  "sourceUrl": "https://www.nepla.ai/case/%EB%8C%80%EB%B2%95%EC%9B%90/94%EB%8B%A459677",
  "reviewedAt": "2026-11-11",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "E187",
@@ -15458,7 +15458,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(일실수입·개호비), 대법원 1995. 2. 28. 선고 94다31334 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/94다31334",
  "reviewedAt": "2026-11-11",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "A62",
@@ -15528,7 +15528,7 @@ const QUESTIONS = [
  "ref": "상법 제733조·제734조 제1항, 대법원 2020. 2. 27. 선고 2019다204869 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://korea.legal/wiki/2019%eb%8b%a4204869/",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "D212",
@@ -15549,12 +15549,12 @@ const QUESTIONS = [
   "미필적 고의 제외"
  ],
  "ans": 2,
- "exp": "고의는 미필적 고의를 포함하나 실제 발생한 결과에 대한 인식·용인이 필요하다.",
- "ref": "상법 제659조, 대법원 2024. 7. 25. 선고 2020다289743 판결",
+ "exp": "고의는 미필적 고의를 포함하나 실제 발생한 결과에 대한 인식·용인이 필요하다. 상해만 인식·용인했다면 사망 손해에는 고의면책이 적용되지 않는다(2018다276799).",
+ "ref": "상법 제659조, 대법원 2020. 7. 23. 선고 2018다276799 판결, 대법원 2024. 7. 25. 선고 2020다289743 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://korea.legal/wiki/2020%eb%8b%a4289743/",
  "fmtAt": "2026-11-18",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "F185",
@@ -15578,7 +15578,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조, 대법원 2021. 4. 15. 선고 2020다281329 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://korea.legal/wiki/2020%eb%8b%a4281329/",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "F186",
@@ -15603,7 +15603,9 @@ const QUESTIONS = [
  "ref": "민법 제760조 제3항, 대법원 2022. 9. 7. 선고 2022다237098 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://www.scourt.go.kr/sjudge/1663226094949_161454.pdf",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16",
+ "off": 1,
+ "offReason": "2026-12-16 검증: 지엽(교통과 무관한 민법 방조책임 판례 세부)"
 },
 {
  "id": "E188",
@@ -15627,7 +15629,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(과실상계), 대법원 2022. 7. 28. 선고 2017다16747 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://www.scourt.go.kr/sjudge/1659484979675_090259.pdf",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "E190",
@@ -15652,7 +15654,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(기왕증·노동능력상실), 대법원 2019. 5. 30. 선고 2015다8902 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://law.go.kr/LSW/precInfoP.do?precSeq=207541",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "G52",
@@ -15674,7 +15676,7 @@ const QUESTIONS = [
  "exp": "지역구 선심성 예산을 따내는 행태는 포크배럴이고, 서로의 법안에 찬성표를 주고받는 투표 거래는 로그롤링이다.",
  "ref": "시사상식 — 정치 용어",
  "reviewedAt": "2026-11-11",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "D213",
@@ -15698,7 +15700,7 @@ const QUESTIONS = [
  "ref": "상법 제663조·제720조 제1항, 대법원 2002. 6. 28. 선고 2002다22106 판결, 대법원 94다27076 판결",
  "sourceUrl": "https://korea.legal/wiki/2002%eb%8b%a422106/",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "D215",
@@ -15723,7 +15725,7 @@ const QUESTIONS = [
  "ref": "상법 제724조 제2항, 민법 제741조, 대법원 2000. 12. 8. 선고 99다37856 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/99다37856",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "D216",
@@ -15736,9 +15738,9 @@ const QUESTIONS = [
  "rel": "2026-11-26",
  "q": "보험자대위(제682조)에 관한 설명으로 옳지 않은 것은?(판례에 의함)",
  "opts": [
-  "피보험자에 포함된 고용 운전사에게는 대위 불가",
+  "피보험자에 포함된 고용 운전사에게는 대위할 수 없다.",
   "지급 전 피보험자가 받은 부분도 전부 대위한다.",
-  "일부 지급 시 피보험자 권리를 해치지 않는 범위",
+  "일부 지급 시 피보험자의 권리를 해치지 않는 범위에서 대위한다.",
   "지급한 보험금의 한도에서 제3자에 대한 권리를 취득한다."
  ],
  "ans": 1,
@@ -15746,7 +15748,7 @@ const QUESTIONS = [
  "ref": "상법 제682조 제1항, 대법원 1981. 7. 7. 선고 80다1643 판결, 대법원 1991. 11. 26. 선고 90다10063 판결",
  "sourceUrl": "https://korea.legal/wiki/80%eb%8b%a41643/",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "F187",
@@ -15771,7 +15773,7 @@ const QUESTIONS = [
  "ref": "민법 제760조, 대법원 2010. 9. 16. 선고 2008다97218 전원합의체 판결, 대법원 2011. 4. 14. 선고 2010다91886 판결, 대법원 1993. 5. 27. 선고 93다6560 판결",
  "sourceUrl": "https://www.nepla.ai/wiki/민사/계약/부진정연대채무의-법률관계-1509xgdgmnol",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "F189",
@@ -15796,7 +15798,7 @@ const QUESTIONS = [
  "ref": "자배법 제2조 제2호·제3조, 대법원 1994. 8. 23. 선고 93다59595 판결, 대법원 1993. 11. 23. 선고 93다25127 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/93다59595",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "F191",
@@ -15809,19 +15811,19 @@ const QUESTIONS = [
   "제766조"
  ],
  "rel": "2026-11-27",
- "q": "단기소멸시효의 '손해를 안 날'의 의미는?(판례에 의함)",
+ "q": "단기소멸시효 기산점인 '손해 및 가해자를 안 날'의 의미는?(판례에 의함)",
  "opts": [
   "손해 발생 사실만 안 날",
   "가해자가 누구인지 안 날",
   "불법행위로 배상청구할 수 있음을 안 날",
-  "소를 제기할 수 있게 된 날"
+  "가해자의 형사판결이 확정된 날"
  ],
  "ans": 2,
  "exp": "손해 발생, 가해자, 가해행위가 불법행위라는 사실을 현실적·구체적으로 인식해 배상청구가 가능함을 안 날을 말한다. 손해 발생만 알았거나 가해자만 안 것으로는 부족하다.",
  "ref": "민법 제766조 제1항, 대법원 1999. 3. 23. 선고 98다30285 판결, 대법원 1989. 9. 12. 선고 89다카2285 판결, 대법원 2010. 2. 11. 선고 2009다79897 판결, 대법원 2026. 1. 22. 선고 2023다285162 전원합의체 판결",
  "sourceUrl": "https://korea.legal/wiki/2023%eb%8b%a4285162/",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "E192",
@@ -15847,7 +15849,7 @@ const QUESTIONS = [
  "ref": "민법 제750조·제766조 제1항, 대법원 2001. 9. 14. 선고 99다42797 판결",
  "sourceUrl": "https://korea.legal/wiki/99%eb%8b%a442797/",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "E193",
@@ -15873,7 +15875,7 @@ const QUESTIONS = [
  "ref": "민법 제763조·제393조, 대법원 2004. 3. 18. 선고 2001다82507 전원합의체 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/2001다82507",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "A65",
@@ -15897,7 +15899,7 @@ const QUESTIONS = [
  "ref": "공제약관 20 1.(1)~(3)·2.(3) 공제계약의 승계",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "B74",
@@ -15921,7 +15923,7 @@ const QUESTIONS = [
  "ref": "공제약관 17 공제금 또는 손해배상의 청구 1.(1)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "A66",
@@ -15944,7 +15946,7 @@ const QUESTIONS = [
  "ref": "공제약관 22 청약 철회",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "G53",
@@ -15969,7 +15971,7 @@ const QUESTIONS = [
  "ref": "대한민국헌법 제54조 제2항, 제55조 제2항, 제57조",
  "sourceUrl": "https://www.nepla.ai/wiki/국가와-민주주의/국회-선거-정당/국회의-예산-심의-확정권/예산의-성립-0vyn5l0o8d7p",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "D219",
@@ -15993,7 +15995,7 @@ const QUESTIONS = [
  "ref": "상법 제658조, 제683조, 대법원 2007. 2. 22. 선고 2006다72093 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/2006다72093",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "D220",
@@ -16018,7 +16020,7 @@ const QUESTIONS = [
  "ref": "상법 제662조, 제723조 제1항·제2항, 대법원 2012. 1. 12. 선고 2009다8581 판결",
  "sourceUrl": "https://korea.legal/wiki/2009%eb%8b%a48581/",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "E194",
@@ -16042,7 +16044,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(일실수입·손익상계), 대법원 1992. 12. 22. 선고 92다31361 판결, 대법원 2023. 11. 30. 선고 2019다224238 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/92다31361",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "E195",
@@ -16065,7 +16067,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(위자료 산정), 대법원 2005. 6. 23. 선고 2004다66001 판결",
  "sourceUrl": "https://korea.legal/wiki/2004%eb%8b%a466001/",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "id": "E196",
@@ -16089,7 +16091,7 @@ const QUESTIONS = [
  "ref": "대법원 1997. 11. 14. 선고 97다35344 판결, 민법 제763조·제396조",
  "sourceUrl": "https://korea.legal/wiki/97%eb%8b%a435344/",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "style": "기출형",
@@ -16424,7 +16426,7 @@ const QUESTIONS = [
  "sourceUrl": "https://m.seoul.co.kr/news/2022/10/17/20221017500082",
  "rel": "2026-11-28",
  "reviewedAt": "2026-11-12",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "style": "기출형",
@@ -16518,7 +16520,7 @@ const QUESTIONS = [
  "ref": "시사상식(경제 용어)",
  "sourceUrl": "https://rebornday.tistory.com/30",
  "reviewedAt": "2026-11-13",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-16"
 },
 {
  "style": "기출형",
