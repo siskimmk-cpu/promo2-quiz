@@ -15187,7 +15187,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(손해배상의 범위·휴업손해), 민법 제393조·제763조, 대법원 2022. 11. 30. 선고 2016다26662 판결",
  "reviewedAt": "2026-11-11",
  "sourceUrl": "https://korea.legal/wiki/2016%eb%8b%a426662/",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "E184",
@@ -16973,7 +16973,7 @@ const QUESTIONS = [
  "ref": "상법 제679조 제1항, 대법원 92다8552 판결",
  "sourceUrl": "https://korea.legal/wiki/%eb%b3%b4%ed%97%98%eb%aa%a9%ec%a0%81%ec%9d%98-%ec%96%91%eb%8f%84%ec%99%80-%eb%b3%b4%ed%97%98%ea%b3%84%ec%95%bd%ec%83%81-%ea%b6%8c%eb%a6%ac%ec%9d%98-%ec%8a%b9%ea%b3%84/",
  "reviewedAt": "2026-11-13",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -16997,7 +16997,7 @@ const QUESTIONS = [
  "ref": "상법 제680조 제1항, 대법원 2018. 9. 13. 선고 2015다209347 판결",
  "sourceUrl": "https://korea.legal/wiki/%eb%b3%b4%ed%97%98%ea%b3%84%ec%95%bd%ec%9d%98-%ec%86%90%ed%95%b4%eb%b0%a9%ec%a7%80%ec%9d%98%eb%ac%b4/",
  "reviewedAt": "2026-11-13",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17021,7 +17021,7 @@ const QUESTIONS = [
  "ref": "상법 제733조, 대법원 2020. 2. 6. 선고 2017다215728 판결",
  "sourceUrl": "https://korea.legal/wiki/%eb%b3%b4%ed%97%98%ec%88%98%ec%9d%b5%ec%9e%90-%eb%b3%80%ea%b2%bd%ec%9d%98-%ed%9a%a8%eb%a0%a5/",
  "reviewedAt": "2026-11-13",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17045,7 +17045,7 @@ const QUESTIONS = [
  "ref": "상법 제680조 제1항, 대법원 1995. 12. 8. 선고 94다27076 판결",
  "sourceUrl": "https://korea.legal/wiki/%eb%b3%b4%ed%97%98%ea%b3%84%ec%95%bd%ec%9d%98-%ec%86%90%ed%95%b4%eb%b0%a9%ec%a7%80%ec%9d%98%eb%ac%b4/",
  "reviewedAt": "2026-11-13",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17091,7 +17091,7 @@ const QUESTIONS = [
  "ref": "시사상식(경제 용어)",
  "sourceUrl": "https://sgsg.hankyung.com/article/2017090128881",
  "reviewedAt": "2026-11-14",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -25345,7 +25345,7 @@ const QUESTIONS = [
  "ref": "공제약관 16 공제조합이 보상하지 않는 사항(1) 대인공제Ⅰ, (2) 대인공제Ⅱ ⑥·⑦·⑧",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "C173",
@@ -25368,7 +25368,7 @@ const QUESTIONS = [
  "ref": "공제약관 27 대물공제 지급기준(3. 대차료, 4. 휴차료, 5. 영업손실, 7. 견인비용)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "D373",
@@ -25392,7 +25392,7 @@ const QUESTIONS = [
  "ref": "상법 제651조·제652조·제657조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c651%ec%a1%b0/",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "D374",
@@ -25415,7 +25415,7 @@ const QUESTIONS = [
  "ref": "상법 제651조·제652조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c652%ec%a1%b0/",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "F337",
@@ -25438,7 +25438,7 @@ const QUESTIONS = [
  "ref": "민법 제750조, 판례(대법원 2003. 4. 11. 선고 2003다3607 판결, 대법원 2001다40732 판결, 대법원 1995. 10. 13. 선고 95다29369 판결)",
  "sourceUrl": "https://korea.legal/wiki/2003%eb%8b%a43607/",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "F338",
@@ -25462,7 +25462,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조, 판례(대법원 1998. 7. 10. 선고 98다1072 판결, 대법원 2017. 7. 11. 선고 2017다222665 판결)",
  "sourceUrl": "https://korea.legal/wiki/2017%eb%8b%a4222665/",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "F339",
@@ -25486,7 +25486,7 @@ const QUESTIONS = [
  "ref": "민법 제763조·제396조, 판례(대법원 2002. 9. 4. 선고 2001다80778 판결)",
  "sourceUrl": "https://www.law.go.kr/LSW/precInfoP.do?mode=0&precSeq=81842",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "F340",
@@ -25509,7 +25509,7 @@ const QUESTIONS = [
  "ref": "자배법 시행령 제3조 제1항~제3항",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "F341",
@@ -25533,7 +25533,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조, 판례(대법원 2009. 5. 28. 선고 2007다87221 판결)",
  "sourceUrl": "https://www.law.go.kr/LSW//precInfoP.do?precSeq=135836",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "F342",
@@ -25557,7 +25557,7 @@ const QUESTIONS = [
  "ref": "자배법 제3조, 판례(대법원 1995. 2. 17. 선고 94다21856 판결)",
  "sourceUrl": "https://www.nepla.ai/case/%EB%8C%80%EB%B2%95%EC%9B%90/94%EB%8B%A421856",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "E362",
@@ -25581,7 +25581,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(손해배상액 산정·일실수입), 판례(대법원 1991. 8. 13. 선고 91다8890 판결)",
  "sourceUrl": "https://www.law.go.kr/LSW/precInfoP.do?precSeq=204801",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "E363",
@@ -25604,7 +25604,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(과실상계), 판례(대법원 2005. 7. 8. 선고 2005다8125 판결)",
  "sourceUrl": "https://www.nepla.ai/case/%EB%8C%80%EB%B2%95%EC%9B%90/2005%EB%8B%A48125",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "G69",
@@ -25627,7 +25627,7 @@ const QUESTIONS = [
  "ref": "도로교통법 제2조 제23호·제11조 제1항",
  "sourceUrl": "https://korea.legal/wiki/%eb%8f%84%eb%a1%9c%ea%b5%90%ed%86%b5%eb%b2%95-%ec%a0%9c2%ec%a1%b0/",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "E364",
@@ -25649,7 +25649,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(보험계약의 소멸 — 기타 소멸사유) / 상법 제651조, 제654조",
  "sourceUrl": "https://m.cafe.daum.net/insuranceprofit/Bo3P/215?listURI=%2Finsuranceprofit%2FBo3P",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "B132",
@@ -25671,7 +25671,7 @@ const QUESTIONS = [
  "ref": "공제약관 17 공제금 또는 손해배상의 청구 1. (1)·(2)④",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "A104",
@@ -25693,7 +25693,7 @@ const QUESTIONS = [
  "ref": "공제약관 19 공제계약의 소멸과 분담금의 환급 1. (3)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "B133",
@@ -25716,7 +25716,9 @@ const QUESTIONS = [
  "ref": "공제약관 16 공제조합이 보상하지 않는 사항 2. (1)·(2)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17",
+ "off": 1,
+ "offReason": "2026-12-17 검증: 중복(B147과 정답 쟁점·정답 동일) — 정답 오류 아님"
 },
 {
  "id": "A105",
@@ -25738,7 +25740,7 @@ const QUESTIONS = [
  "ref": "공제약관 22 청약 철회 3·4·7",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "C174",
@@ -25761,7 +25763,7 @@ const QUESTIONS = [
  "ref": "공제약관 29 과실상계 등 1. 나, 2, 3(동승자 감액비율표 수정요소)",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "C175",
@@ -25785,7 +25787,7 @@ const QUESTIONS = [
  "ref": "공제약관 27 대물공제 지급기준 6. 자동차시세 하락손해",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "B134",
@@ -25807,7 +25809,7 @@ const QUESTIONS = [
  "ref": "공제약관 13 무보험차상해공제 1. (1)·(2), 29 과실상계 등 1. 가",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "F343",
@@ -25830,7 +25832,7 @@ const QUESTIONS = [
  "ref": "민법 제756조 제3항, 대법원 1987. 9. 8. 선고 86다카1045 판결, 대법원 1996. 4. 9. 선고 95다52611 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/95다52611",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "F344",
@@ -25853,7 +25855,7 @@ const QUESTIONS = [
  "ref": "자배법 제2조 제2호·제3조, 대법원 1996. 9. 20. 선고 96다24675 판결, 대법원 1997. 1. 21. 선고 96다42314 판결, 대법원 1993. 4. 27. 선고 92다8101 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/96다24675",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "B135",
@@ -25876,7 +25878,7 @@ const QUESTIONS = [
  "ref": "공제약관 11 배상책임, 16 공제조합이 보상하지 않는 사항 1. (3) 대물공제 ⑦·⑨·⑩",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-23"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "D375",
