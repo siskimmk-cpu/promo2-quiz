@@ -17160,11 +17160,13 @@ const QUESTIONS = [
  "sourceUrl": "https://korea.legal/wiki/%ec%b1%85%ec%9e%84%eb%b3%b4%ed%97%98-%ed%94%bc%ed%95%b4%ec%9e%90-%ec%a7%81%ec%a0%91%ec%b2%ad%ea%b5%ac%ea%b6%8c%ec%9d%98-%eb%b2%95%ec%a0%81-%ec%84%b1%ec%a7%88/",
  "rel": "2026-12-01",
  "reviewedAt": "2026-11-14",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
  "id": "E223",
+  "off": 1,
+  "offReason": "2026-12-17 검증: 중복(D135와 정답 쟁점·정답 동일: 타인을 위한 보험의 계약자에 대한 대위 가능)",
  "sec": "E",
  "tags": [
   "판례",
@@ -17188,6 +17190,8 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "id": "E224",
+  "off": 1,
+  "offReason": "2026-12-17 검증: 중복(E107·E398과 정답 쟁점 동일: 부모가 면한 양육비는 손익상계 불가)",
  "sec": "E",
  "tags": [
   "판례",
@@ -17229,7 +17233,7 @@ const QUESTIONS = [
  "sourceUrl": "https://korea.legal/wiki/%ea%b3%bc%ec%8b%a4%ec%83%81%ea%b3%84/",
  "rel": "2026-12-01",
  "reviewedAt": "2026-11-14",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17280,6 +17284,8 @@ const QUESTIONS = [
 {
  "style": "기출형",
  "id": "D252",
+  "off": 1,
+  "offReason": "2026-12-17 검증: 중복(DN19와 정답 쟁점 동일: 보통우편 발송만으로 도달 추정 안 됨)",
  "sec": "D",
  "tags": [
   "판례",
@@ -17324,7 +17330,7 @@ const QUESTIONS = [
  "rel": "2026-12-01",
  "sourceUrl": "https://korea.legal/wiki/2021%eb%8b%a4243362/",
  "reviewedAt": "2026-11-14",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17348,7 +17354,7 @@ const QUESTIONS = [
  "rel": "2026-12-02",
  "sourceUrl": "https://korea.legal/wiki/2024%eb%8b%a4272941/",
  "reviewedAt": "2026-11-14",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17371,7 +17377,7 @@ const QUESTIONS = [
  "rel": "2026-12-02",
  "sourceUrl": "https://sgsg.hankyung.com/article/2013101816781",
  "reviewedAt": "2026-11-14",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17473,7 +17479,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/2004다28245",
  "rel": "2026-12-02",
  "reviewedAt": "2026-11-14",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17497,7 +17503,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/2003다7302",
  "rel": "2026-12-02",
  "reviewedAt": "2026-11-14",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17521,7 +17527,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/95다48728",
  "rel": "2026-12-02",
  "reviewedAt": "2026-11-14",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17546,7 +17552,7 @@ const QUESTIONS = [
  "sourceUrl": "https://korea.legal/wiki/98%eb%8b%a432564/",
  "rel": "2026-12-02",
  "reviewedAt": "2026-11-14",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17570,7 +17576,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/95다45828",
  "rel": "2026-12-02",
  "reviewedAt": "2026-11-14",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17594,7 +17600,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/2003다24147",
  "rel": "2026-12-02",
  "reviewedAt": "2026-11-14",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17618,7 +17624,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/94다30065",
  "rel": "2026-12-02",
  "reviewedAt": "2026-11-14",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17666,7 +17672,7 @@ const QUESTIONS = [
  "ref": "상법 제650조의2·제638조의2",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c650%ec%a1%b0%ec%9d%982/",
  "reviewedAt": "2026-11-15",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17812,7 +17818,7 @@ const QUESTIONS = [
  "ref": "민법 제766조 / 대법원 2019. 7. 25. 선고 2016다1687 판결",
  "sourceUrl": "https://www.lawtimes.co.kr/news/articleView.html?idxno=156308",
  "reviewedAt": "2026-11-15",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17837,7 +17843,7 @@ const QUESTIONS = [
  "ref": "자배법 제30조, 자배법 시행령 제19조·제20조 / 대법원 2009. 3. 26. 선고 2008다93964 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/2008다93964",
  "reviewedAt": "2026-11-15",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17887,7 +17893,7 @@ const QUESTIONS = [
  "ref": "상법 제651조·제652조·제653조 / 대법원 1997. 9. 5. 선고 95다25268 판결",
  "sourceUrl": "https://www.nepla.ai/case/대법원/95다25268",
  "reviewedAt": "2026-11-15",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17911,7 +17917,7 @@ const QUESTIONS = [
  "ref": "상법 제652조·제653조·제655조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c655%ec%a1%b0/",
  "reviewedAt": "2026-11-15",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -17936,7 +17942,7 @@ const QUESTIONS = [
  "ref": "상법 제680조·제720조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c720%ec%a1%b0/",
  "reviewedAt": "2026-11-15",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -18109,7 +18115,7 @@ const QUESTIONS = [
  "ref": "시사상식(경제 용어: 유동성 함정)",
  "sourceUrl": "https://sgsg.hankyung.com/article/2024062878761",
  "reviewedAt": "2026-11-15",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -18185,7 +18191,7 @@ const QUESTIONS = [
  "sourceUrl": "https://korea.legal/wiki/2005%eb%8b%a459383/",
  "rel": "2026-12-04",
  "reviewedAt": "2026-11-16",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -18211,7 +18217,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/2005다60017",
  "rel": "2026-12-04",
  "reviewedAt": "2026-11-16",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -18237,7 +18243,7 @@ const QUESTIONS = [
  "sourceUrl": "https://korea.legal/wiki/2005%eb%8b%a465463/",
  "rel": "2026-12-04",
  "reviewedAt": "2026-11-16",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "style": "기출형",
@@ -18392,7 +18398,7 @@ const QUESTIONS = [
  "sourceUrl": "https://korea.legal/wiki/2020%eb%8b%a4247268/",
  "rel": "2026-12-05",
  "reviewedAt": "2026-11-16",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "F247",
@@ -18712,7 +18718,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/98다14191",
  "rel": "2026-12-06",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "D281",
@@ -18738,7 +18744,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.law.go.kr/LSW//precInfoP.do?precSeq=240283",
  "rel": "2026-12-06",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "D282",
@@ -18764,7 +18770,7 @@ const QUESTIONS = [
  "sourceUrl": "https://korea.legal/wiki/87%eb%8b%a4%ec%b9%b42973/",
  "rel": "2026-12-06",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "D284",
@@ -18790,7 +18796,7 @@ const QUESTIONS = [
  "sourceUrl": "https://korea.legal/wiki/95%eb%8b%a453942/",
  "rel": "2026-12-06",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-17"
 },
 {
  "id": "D286",
