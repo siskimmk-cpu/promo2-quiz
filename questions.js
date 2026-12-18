@@ -18822,7 +18822,7 @@ const QUESTIONS = [
  "sourceUrl": "https://scourt.go.kr/sjudge/1626942858241_173418.pdf",
  "rel": "2026-12-06",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "E265",
@@ -18846,7 +18846,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(손해의 분류: 적극적 손해·소극적 손해·정신적 손해), 민법 제750조·제751조",
  "rel": "2026-12-06",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "B101",
@@ -18899,7 +18899,7 @@ const QUESTIONS = [
  "sourceUrl": "https://korea.legal/wiki/99%eb%8b%a468577/",
  "rel": "2026-12-06",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "F260",
@@ -18926,7 +18926,7 @@ const QUESTIONS = [
  "rel": "2026-12-07",
  "reviewedAt": "2026-11-17",
  "fmtAt": "2026-11-18",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "F261",
@@ -18952,7 +18952,7 @@ const QUESTIONS = [
  "rel": "2026-12-07",
  "reviewedAt": "2026-11-17",
  "fmtAt": "2026-11-18",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "F262",
@@ -19109,7 +19109,7 @@ const QUESTIONS = [
  "sourceUrl": "https://m.cafe.daum.net/insuranceprofit/Bo3P/215?listURI=%2Finsuranceprofit%2FBo3P",
  "rel": "2026-12-07",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "A85",
@@ -19209,7 +19209,7 @@ const QUESTIONS = [
  "sourceUrl": "https://m.cafe.daum.net/insuranceprofit/Bo3P/215?listURI=%2Finsuranceprofit%2FBo3P",
  "rel": "2026-12-07",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "D294",
@@ -19235,7 +19235,7 @@ const QUESTIONS = [
  "sourceUrl": "https://korea.legal/wiki/2013%eb%8b%a4217108/",
  "rel": "2026-12-07",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "F268",
@@ -19260,7 +19260,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/2005다32197",
  "rel": "2026-12-08",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "F269",
@@ -19286,7 +19286,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/2006다41471",
  "rel": "2026-12-08",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "F270",
@@ -19312,7 +19312,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/%EB%8C%80%EB%B2%95%EC%9B%90/2019%EB%8B%A4297137",
  "rel": "2026-12-08",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "D296",
@@ -19338,7 +19338,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/94다28093",
  "rel": "2026-12-08",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "D297",
@@ -19364,7 +19364,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/97다6308",
  "rel": "2026-12-08",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "D298",
@@ -19390,7 +19390,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/96다46613",
  "rel": "2026-12-08",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "D299",
@@ -19416,7 +19416,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/2000다33089",
  "rel": "2026-12-08",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "D300",
@@ -19443,7 +19443,7 @@ const QUESTIONS = [
  "sourceUrl": "https://www.nepla.ai/case/대법원/96다37848",
  "rel": "2026-12-08",
  "reviewedAt": "2026-11-17",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "D301",
@@ -25085,7 +25085,7 @@ const QUESTIONS = [
  "ref": "민법 제750조·제751조, 판례(대법원 1999. 6. 22. 선고 99다7046 판결, 대법원 1999. 4. 23. 선고 98다41377 판결)",
  "sourceUrl": "https://www.nepla.ai/wiki/%EB%AF%BC%EC%82%AC/%EA%B3%84%EC%95%BD/%EC%9C%84%EC%9E%90%EB%A3%8C-%EC%B2%AD%EA%B5%AC%EA%B6%8C%EC%9E%90-%EC%9C%84%EC%9E%90%EB%A3%8C%EB%A5%BC-%EC%B2%AD%EA%B5%AC%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%EC%82%AC%EB%9E%8C-vekno0r77n7q",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "D371",
@@ -25108,7 +25108,7 @@ const QUESTIONS = [
  "ref": "상법 제651조, 판례(대법원 1996. 12. 23. 선고 96다27971 판결, 대법원 2011. 4. 14. 선고 2009다103349 판결)",
  "sourceUrl": "https://korea.legal/wiki/2009%eb%8b%a4103349/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "D372",
@@ -25131,7 +25131,7 @@ const QUESTIONS = [
  "ref": "상법 제651조, 판례(대법원 2011. 4. 14. 선고 2009다103349 판결, 대법원 2001. 11. 27. 선고 99다33311 판결)",
  "sourceUrl": "https://korea.legal/wiki/2009%eb%8b%a4103349/",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "E355",
@@ -25152,7 +25152,7 @@ const QUESTIONS = [
  "exp": "손해보험계약은 금전으로 산정할 수 있는 이익에 한하여 보험계약의 목적으로 할 수 있다(경제성). 적법성은 법이 금지하지 않는 이익일 것, 확정성은 사고 때까지 확정될 수 있을 것이다.",
  "ref": "손해사정이론(보험제도 기초이론 — 피보험이익의 요건), 상법 제668조",
  "reviewedAt": "2026-11-22",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "F336",
@@ -25196,7 +25196,7 @@ const QUESTIONS = [
  "exp": "급부·반대급부 균등의 원칙은 개별 계약자의 순보험료가 '사고 발생 확률 × 보험금'과 같아야 한다는 개별 단위의 원칙이다. 수지상등의 원칙은 보험단체 전체의 순보험료 총액과 지급보험금 총액이 같아야 한다는 전체 단위의 원칙이다.",
  "ref": "손해사정이론(위험과 보험 — 보험의 성립 원리, 보험료 산정 원칙)",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "E357",
@@ -25239,7 +25239,7 @@ const QUESTIONS = [
  "exp": "빈도는 높고 심도는 낮은 위험은 스스로 감당(보유)하되 손실예방·감소(손실통제)를 함께 쓰는 것이 적합하다. 빈도·심도가 모두 낮으면 보유, 빈도는 낮고 심도가 높으면 보험(전가), 둘 다 높으면 회피가 적합하다.",
  "ref": "손해사정이론(위험과 보험 — 위험관리 기법의 선택)",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "E359",
@@ -25260,7 +25260,7 @@ const QUESTIONS = [
  "exp": "자동차보험은 민영 손해보험이다(책임보험은 법률로 가입이 강제되지만 사회보험은 아니다). 국민건강보험·고용보험·산업재해보상보험은 국민연금과 함께 4대 사회보험이다.",
  "ref": "손해사정이론(기타 — 사회보험의 기본)",
  "reviewedAt": "2026-11-23",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "E360",
@@ -25907,7 +25907,7 @@ const QUESTIONS = [
  "ref": "상법 제653조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c653%ec%a1%b0/",
  "reviewedAt": "2026-11-24",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "D376",
@@ -25930,7 +25930,7 @@ const QUESTIONS = [
  "ref": "상법 제657조·제658조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c657%ec%a1%b0/",
  "reviewedAt": "2026-11-24",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "D377",
@@ -25953,7 +25953,7 @@ const QUESTIONS = [
  "ref": "상법 제639조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c639%ec%a1%b0/",
  "reviewedAt": "2026-11-24",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "D378",
@@ -25976,7 +25976,7 @@ const QUESTIONS = [
  "ref": "상법 제680조",
  "sourceUrl": "https://korea.legal/wiki/%ec%83%81%eb%b2%95-%ec%a0%9c680%ec%a1%b0/",
  "reviewedAt": "2026-11-24",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "E366",
@@ -25999,7 +25999,7 @@ const QUESTIONS = [
  "ref": "손해사정이론(일실수입·일실퇴직금), 대법원 2005. 3. 25. 선고 2005다4208 판결",
  "sourceUrl": "https://korea.legal/wiki/2005%eb%8b%a44208/",
  "reviewedAt": "2026-11-24",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "F345",
@@ -26022,7 +26022,7 @@ const QUESTIONS = [
  "ref": "자배법 제2조 제3호·제4호",
  "sourceUrl": "https://www.nepla.ai/law/%EC%9E%90%EB%8F%99%EC%B0%A8%EC%86%90%ED%95%B4%EB%B0%B0%EC%83%81%20%EB%B3%B4%EC%9E%A5%EB%B2%95",
  "reviewedAt": "2026-11-24",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "C176",
@@ -26046,7 +26046,7 @@ const QUESTIONS = [
  "ref": "공제약관 26 대인공제·무보험차상해공제 지급기준 【부상】 4. 간병비",
  "sourceUrl": "https://www.kodt.or.kr/boards/guide_view/1116",
  "reviewedAt": "2026-11-24",
- "verifiedAt": "2026-11-24"
+ "verifiedAt": "2026-12-18"
 },
 {
  "id": "C177",
