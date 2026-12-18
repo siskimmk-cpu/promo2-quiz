@@ -104,6 +104,11 @@
   function normScope(v) { if (!v || typeof v !== 'object') return null; if (v.block) return { block: true }; var o = {}; if (Array.isArray(v.subj) && v.subj.length) o.subj = v.subj.slice().sort(); if (Array.isArray(v.src) && v.src.length) o.src = v.src.slice().sort(); if (Array.isArray(v.ids) && v.ids.length) { o = { ids: v.ids.slice().sort() }; } return (o.subj || o.src || o.ids) ? o : null; }
   function cachedScope() { try { var o = rd(SCOPEK0, ''); if (o) { rm(SCOPEK0); if (o !== 'null') wr(SCOPEK, enc(o)); } return normScope(JSON.parse(dec(rd(SCOPEK, '')))); } catch (e) { return null; } }
   /* 관리자가 「이용 중지」로 지정한 사용자: 앱 대신 중립적인 이용 불가 안내. 다시 확인하면 서버 값을 다시 읽음 */
+  // 2026. 12. 18. 사용자 지시: 진급시험 종료 → 관리자 외 전원 이용 중지. 다시 열려면 CLOSED를 false로.
+  var CLOSED = true;
+  function closedScreen() {
+    screen('<div class="p2g-err"><h1>서비스 종료</h1><p class="p2g-p">진급시험이 끝나 서비스를 종료했어요.<br>그동안 이용해 주셔서 고맙습니다.</p></div>');
+  }
   function fakeError() {
     var w = screen('<div class="p2g-err"><h1>서비스 이용 불가</h1><p class="p2g-p">현재 이 계정은 서비스를 이용할 수 없어요.<br>문의는 관리자에게 해 주세요.</p><button class="p2g-btn pri" id="p2Re">다시 확인</button><div class="p2g-msg" id="p2M"></div></div>');
     $('#p2Re', w).onclick = function () { msg(w, '확인 중…', true); setTimeout(function () { syncScope(); msg(w, '아직 이용할 수 없어요.'); }, 1200); };
@@ -126,6 +131,7 @@
     closeGate(); window.P2A.me = st.me;
     window.P2SCOPE = cachedScope();
     syncScope();
+    if (CLOSED && !(st.me && st.me.is_admin)) { closedScreen(); return; }
     if (window.P2SCOPE && window.P2SCOPE.block) { fakeError(); return; }
     var s = document.createElement('script'); s.src = 'app.js?v=' + (window.BUILD || ''); document.body.appendChild(s);
     hookSave();
